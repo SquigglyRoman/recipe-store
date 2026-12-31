@@ -9,5 +9,6 @@
     "breakfast"
   ],
   "pdf": "Apfeltasche.pdf",
-  "image": "thumbnail.webp"
+  "image": "thumbnail.webp",
+  "favorite": true
 }
