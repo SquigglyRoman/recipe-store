@@ -37,8 +37,6 @@ export interface Draft {
 	/** Pictures found in the source, as file names in the draft's folder. */
 	images: string[];
 	image?: string;
-	/** Pictures of the source's first pages, to compare with. */
-	previews: string[];
 }
 
 /** `drafts/<id>/job.json`, written by the app and updated by the Action. */

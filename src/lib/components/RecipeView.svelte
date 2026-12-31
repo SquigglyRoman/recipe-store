@@ -7,6 +7,7 @@
 	import { pageLines, type RecipePage } from '../recipePage';
 	import { fileUrl } from '../urls';
 	import AmountText from './AmountText.svelte';
+	import SourceButton from './SourceButton.svelte';
 
 	let { recipe, page }: { recipe: Recipe; page: RecipePage } = $props();
 
@@ -82,12 +83,12 @@
 	<div class="flex min-w-0 flex-col gap-1.5">
 		<h1 class="text-2xl leading-tight font-bold break-words hyphens-auto sm:text-3xl" lang={page.language}>{recipe.name}</h1>
 		{#if page.meta}<p class="text-sm text-stone-600" lang={page.language}>{page.meta.join(' · ')}</p>{/if}
-		<p class="flex flex-wrap gap-x-4 text-sm">
-			<a class="text-accent-800 underline" href={fileUrl(recipe.id, recipe.pdf)} target="_blank" rel="noopener">Original PDF</a>
+		<div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+			<SourceButton url={fileUrl(recipe.id, recipe.pdf)} pdf label="Original PDF" />
 			{#if recipe.url && /^https?:/i.test(recipe.url)}
 				<a class="text-accent-800 underline" href={recipe.url} target="_blank" rel="noopener noreferrer">Original page ↗</a>
 			{/if}
-		</p>
+		</div>
 	</div>
 	{#if recipe.image}
 		<img src={fileUrl(recipe.id, recipe.image)} alt="" class="aspect-square w-[28%] max-w-52 shrink-0 rounded-2xl object-cover" onerror={(event) => (event.currentTarget as HTMLImageElement).setAttribute('src', asset('placeholder.webp'))} />

@@ -5,12 +5,13 @@
 	import { onMount } from 'svelte';
 	import Compare from '../../lib/components/Compare.svelte';
 	import PageEditor from '../../lib/components/PageEditor.svelte';
+	import SourceButton from '../../lib/components/SourceButton.svelte';
 	import { cleanCategories } from '../../lib/models';
 	import { discardDraft, loadDrafts, loadRecipePage, publishDraft, type PageInput, type PendingDraft } from '../../lib/pageStore';
 	import type { RecipePage } from '../../lib/recipePage';
 	import { loadRecipes } from '../../lib/recipeStore';
 	import { editorToken, publishedRecipes } from '../../lib/session';
-	import { fileUrl } from '../../lib/urls';
+	import { draftFileUrl, fileUrl } from '../../lib/urls';
 	import type { Recipe } from '../../lib/models';
 
 	let token = $state<string | null>(null);
@@ -52,6 +53,15 @@
 		}
 	});
 
+	/** The web page, or the PDF: of the recipe, or uploaded with the draft. */
+	const source = $derived.by(() => {
+		if (!pending) return;
+		const { kind } = pending.job;
+		if (kind === 'url') return { url: pending.job.source, pdf: false };
+		const url = existing ? fileUrl(existing.recipe.id, existing.recipe.pdf) : draftFileUrl(pending.id, 'source.pdf');
+		return { url, pdf: true };
+	});
+
 	async function publish(input: PageInput) {
 		const { recipeId } = await publishDraft(token!, pending!, input);
 		await goto(`${resolve('/recipe')}?id=${encodeURIComponent(recipeId)}`);
@@ -80,10 +90,13 @@
 		<a class="text-sm text-stone-600 hover:text-stone-900" href={resolve('/')}>← All recipes</a>
 		{#if pending}<span class="text-sm text-stone-500">from {pending.job.source}</span>{/if}
 	</nav>
-	<h1 class="text-lg font-semibold">
-		{existing?.page && !reviewed ? `New reading of ${existing.recipe.name}` : 'Review draft'}
-		<span class="chip bg-accent-100 text-accent-800">New</span>
-	</h1>
+	<div class="flex flex-wrap items-center justify-between gap-3">
+		<h1 class="text-lg font-semibold">
+			{existing?.page && !reviewed ? `New reading of ${existing.recipe.name}` : 'Review draft'}
+			<span class="chip bg-accent-100 text-accent-800">New</span>
+		</h1>
+		{#if source}<SourceButton {...source} />{/if}
+	</div>
 
 	{#if error}
 		<p role="alert" class="text-red-600">{error}</p>

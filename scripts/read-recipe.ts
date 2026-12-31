@@ -173,7 +173,7 @@ async function pictures(files: string[], work: string): Promise<string[]> {
 
 // ---------------------------------------------------------------- Claude
 
-interface Result extends Omit<Draft, 'images' | 'previews' | 'image'> {
+interface Result extends Omit<Draft, 'images' | 'image'> {
 	image: string | null;
 }
 
@@ -289,13 +289,6 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 		...checkSteps(page, `${text}\n${pdfText}`)
 	];
 
-	// Small pictures of the first pages, to compare with during review.
-	const rendered = (await readdir(work)).filter((name) => /^page-\d+\.jpg$/.test(name)).sort().slice(0, 4);
-	const previews = rendered.map((name, i) => {
-		const preview = `preview-${i + 1}.jpg`;
-		run('convert', [join(work, name), '-resize', '900x1400>', '-quality', '75', join(folder, preview)]);
-		return preview;
-	});
 	for (const name of images) await copyFile(join(work, name), join(folder, name));
 	if (!recipe && job.kind === 'url') await copyFile(pdf, join(folder, 'source.pdf'));
 
@@ -307,8 +300,7 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 		page,
 		flags,
 		images,
-		image: result.image ?? undefined,
-		previews
+		image: result.image ?? undefined
 	};
 }
 

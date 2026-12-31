@@ -23,7 +23,7 @@
 		/** Address of the recipe's picture, if it has one. */
 		currentPicture?: string;
 		/** When reviewing a draft: what the reading found. */
-		draft?: { id: string; flags: Flag[]; images: string[]; image?: string; previews: string[] };
+		draft?: { id: string; flags: Flag[]; images: string[]; image?: string };
 		saveLabel?: string;
 		cancelLabel?: string;
 		/** Rejects if saving failed. */
@@ -40,7 +40,7 @@
 		start.currentPicture ? undefined : (start.draft?.image ?? null)
 	);
 	let upload = $state.raw<string>();
-	let tab = $state<'ingredients' | 'steps' | 'source'>('ingredients');
+	let tab = $state<'ingredients' | 'steps'>('ingredients');
 	let saving = $state(false);
 	let saved = false;
 	let error = $state('');
@@ -189,14 +189,12 @@
 	</p>
 
 	<div class="flex border-b border-accent-200 md:hidden">
-		{#each [['ingredients', 'Ingredients'], ['steps', 'Steps'], ['source', 'Source']] as const as [value, label] (value)}
-			{#if value !== 'source' || draft?.previews.length}
-				<button type="button" aria-pressed={tab === value} class={['h-12 flex-1 cursor-pointer border-b-[3px] font-semibold', tab === value ? 'border-accent-600' : 'border-transparent text-stone-500']} onclick={() => (tab = value)}>{label}</button>
-			{/if}
+		{#each [['ingredients', 'Ingredients'], ['steps', 'Steps']] as const as [value, label] (value)}
+			<button type="button" aria-pressed={tab === value} class={['h-12 flex-1 cursor-pointer border-b-[3px] font-semibold', tab === value ? 'border-accent-600' : 'border-transparent text-stone-500']} onclick={() => (tab = value)}>{label}</button>
 		{/each}
 	</div>
 
-	<div class={['grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]', draft?.previews.length && 'xl:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)_minmax(0,1fr)]']}>
+	<div class="grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
 		<section class={column('ingredients')}>
 			<h2 class="mb-2 text-xs font-bold tracking-wider text-stone-500 uppercase">Ingredients</h2>
 			{#each form.groups as group, g (group)}
@@ -238,15 +236,6 @@
 				<textarea class="field mt-1 font-normal [field-sizing:content]" rows="2" lang={form.language} bind:value={form.notes}></textarea>
 			</label>
 		</section>
-
-		{#if draft?.previews.length}
-			<aside class={['md:col-span-2 xl:col-span-1', column('source')]}>
-				<h2 class="mb-2 text-xs font-bold tracking-wider text-stone-500 uppercase">Source</h2>
-				{#each draft.previews as name, i (name)}
-					<img src={draftFileUrl(draft.id, name)} alt="Page {i + 1} of the source" class="mb-2 w-full rounded-lg border border-stone-300" />
-				{/each}
-			</aside>
-		{/if}
 	</div>
 
 	<div class="sticky bottom-0 z-10 -mx-4 flex flex-wrap items-center gap-3 border-t border-stone-300 bg-white px-4 py-3">
