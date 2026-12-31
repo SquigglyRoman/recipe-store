@@ -83,6 +83,11 @@
 			error = 'Please provide a title, at least one meal and at least one tag.';
 			return;
 		}
+		// Without a word for the pieces, the yield would be dropped silently.
+		if (form.yieldAmount.trim() && !form.yieldUnit.trim()) {
+			error = 'Please say what the pieces are called, for example Stück.';
+			return;
+		}
 		const problems = pageProblems(page);
 		if (problems.length) {
 			error = `Please correct: ${problems.join('; ')}`;
@@ -166,17 +171,27 @@
 		<input class="field mt-1 font-normal" required placeholder="Separated by commas" bind:value={form.tags} />
 	</label>
 
-	<div class="flex flex-wrap items-end gap-3 text-sm font-medium">
-		<label>Yield<input class="field mt-1 block !w-20" inputmode="decimal" placeholder="none" bind:value={form.yieldAmount} /></label>
-		<label>up to<input class="field mt-1 block !w-20" inputmode="decimal" bind:value={form.yieldMax} /></label>
-		<label>of<input class="field mt-1 block !w-36" bind:value={form.yieldUnit} /></label>
-		<label>
-			Language
-			<select class="field mt-1 block" bind:value={form.language}>
-				{#each LANGUAGES as language (language)}<option value={language}>{language}</option>{/each}
+	<fieldset>
+		<legend class="mb-1 text-sm font-medium">Yield</legend>
+		<div class="flex flex-wrap items-center gap-2 text-sm">
+			<input class="field !w-20" inputmode="decimal" aria-label="Yield from" placeholder="from" bind:value={form.yieldAmount} />
+			<input class="field !w-32" inputmode="decimal" aria-label="Yield to (optional)" placeholder="to (optional)" bind:value={form.yieldMax} />
+			<select class="field !w-auto" aria-label="Yield counts" bind:value={() => (form.yieldUnit === 'servings' ? 'servings' : 'pieces'), (kind) => (form.yieldUnit = kind === 'servings' ? 'servings' : '')}>
+				<option value="servings">servings</option>
+				<option value="pieces">pieces</option>
 			</select>
-		</label>
-	</div>
+			{#if form.yieldUnit !== 'servings'}
+				<input class="field !w-36" aria-label="Name of the pieces" placeholder="e.g. Stück" lang={form.language} bind:value={form.yieldUnit} />
+			{/if}
+		</div>
+	</fieldset>
+
+	<label class="self-start text-sm font-medium">
+		Recipe language
+		<select class="field mt-1 block" bind:value={form.language}>
+			{#each LANGUAGES as language (language)}<option value={language}>{language}</option>{/each}
+		</select>
+	</label>
 
 	<label class="block text-sm font-medium">
 		Facts, one per line
