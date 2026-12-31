@@ -104,14 +104,12 @@
 <header class="mb-4 flex flex-wrap items-center gap-3">
 	<img src={asset('logo.png')} alt="Recipe store" class="h-9" />
 	<input class="field order-last sm:order-none sm:w-80" type="search" placeholder="Search recipes..." aria-label="Search recipes" bind:value={query} />
-	<div class="ml-auto flex gap-2">
-		{#if token}
-			<button type="button" class="btn btn-primary" onclick={() => (dialog = { type: 'add' })}>Add recipe +</button>
-			<button type="button" class="btn btn-secondary" onclick={logOut}>Sign out</button>
-		{:else}
-			<button type="button" class="btn btn-secondary" onclick={() => (dialog = { type: 'login' })}>Sign in</button>
-		{/if}
-	</div>
+	{#if token}
+		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe +</button>
+		<button type="button" class="btn btn-secondary ml-auto" onclick={logOut}>Sign out</button>
+	{:else}
+		<button type="button" class="btn btn-secondary ml-auto" onclick={() => (dialog = { type: 'login' })}>Sign in</button>
+	{/if}
 </header>
 
 {#if tagFilters.length}
