@@ -1,0 +1,76 @@
+{
+  "name": "Chili sin Carne",
+  "tags": [
+    "Vegan",
+    "Bohnen",
+    "Tomaten",
+    "Reis"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "ingredients": [
+      {
+        "items": [
+          "{2} Zwiebeln",
+          "{1} Knoblauchzehe",
+          "{2} Chilischoten",
+          "{1 tsp} Kreuzkümmel",
+          "{800 g} veganes Hack",
+          "{3} Dosen Tomaten",
+          "{1 tbsp} Zimt",
+          "{2} Dosen Kidneybohnen",
+          "Salz und Pfeffer",
+          "Schmand als Topping"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Anbraten und würzen",
+        "text": [
+          "Zwiebeln {+2} und Knoblauch {+1} anbranten. Chilis {+2} und Kreuzkümmel {+1 tsp} hinzufügen. Hack {+800 g} in den Topf geben. Dosentomaten {+3} und Zimt {+1 tbsp} unterrühren. Würzen."
+        ]
+      },
+      {
+        "title": "Kochen und servieren",
+        "text": [
+          "90min kochen. Nach 60min Bohnen {+2} hinzufügen. Mit Schmand und Reis servieren."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "The source appears to read \"anbranten\", probably a typo for \"anbraten\". Kept as printed.",
+      "quote": "anbranten"
+    },
+    {
+      "message": "Rice is served with the dish but is not in the ingredient list, and no amount is given.",
+      "quote": "Mit Schmand und Reis servieren."
+    },
+    {
+      "message": "The recipe is called vegan-style (\"sin Carne\", vegan mince), but Schmand is a dairy product unless a vegan substitute is meant.",
+      "quote": "Schmand als Topping"
+    },
+    {
+      "message": "The photo shows corn, which appears in neither the ingredients nor the steps."
+    },
+    {
+      "message": "No image set: the only extracted picture is the whole book page, including the text, not just the dish."
+    },
+    {
+      "message": "The source has no readable text, so the steps could not be checked automatically."
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ],
+  "previews": [
+    "preview-1.jpg"
+  ]
+}

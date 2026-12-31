@@ -1,0 +1,123 @@
+{
+  "name": "Bibimbap",
+  "tags": [
+    "Reis",
+    "Asiatisch",
+    "Koreanisch",
+    "Chili",
+    "Vegan"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "page": {
+    "version": 1,
+    "language": "en",
+    "yield": {
+      "amount": 3,
+      "max": 4,
+      "unit": "servings"
+    },
+    "meta": [
+      "Prep Time: 35 mins",
+      "Cook Time: 55 mins",
+      "Total Time: 1 hr 30 mins",
+      "Author: Sue | My Korean Kitchen"
+    ],
+    "ingredients": [
+      {
+        "title": "Meat and meat sauce",
+        "items": [
+          "{100 g} beef mince (or other cuts)",
+          "{1 tbsp} soy sauce",
+          "{1 tbsp} sesame oil",
+          "{1 tsp} brown sugar",
+          "{1/4 tsp} minced garlic"
+        ]
+      },
+      {
+        "title": "Vegetables and other",
+        "items": [
+          "{250 g} spinach",
+          "{350 g} bean sprouts (you don’t have to use them up if you think it’s too much)",
+          "{100 g} shiitake mushroom",
+          "{120 g} carrots ({1} small)",
+          "{1/2 tsp} fine sea salt ({1/4 tsp} each will be used when cooking shiitake mushroom and carrots)",
+          "{3 cup} steamed rice ({3-4} serving portions)",
+          "{3} eggs (3 or 4 depending on the serving portion)",
+          "Some cooking oil (to cook the meat, mushroom, carrots and eggs – I used rice bran oil)",
+          "Some toasted seasoned seaweed shredded (long thin cut)"
+        ]
+      },
+      {
+        "title": "Bibimbap sauce",
+        "items": [
+          "{2 tbsp} gochujang",
+          "{1 tbsp} sesame oil",
+          "{1 tbsp} sugar - I used raw sugar",
+          "{1 tbsp} water",
+          "{1 tbsp} toasted sesame seeds",
+          "{1 tsp} vinegar - I used apple vinegar",
+          "{1 tsp} minced garlic"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare and cook the ingredients",
+        "text": [
+          "Prepare and cook ingredients as below.",
+          "For meat, mix the beef mince {+100 g} with the meat sauce listed above. Marinate the meat for about 30 mins while you are working on other ingredients to enhance the flavour. Add some cooking oil into a wok and cook the meat on medium high to high heat. It takes about 3 to 5 mins to thoroughly cook it.",
+          "Mix the bibimbap sauce ingredients in a bowl.",
+          "Cook spinach {+250 g} and bean sprouts {+350 g} per linked recipe.",
+          "Rinse, peel and julienne the carrots {+120 g}. Add some cooking oil and {1/4 tsp} of fine sea salt in a wok and cook the carrots on medium high to high heat for 2 to 3 mins.",
+          "Clean/rinse the shiitake mushrooms {+100 g} and thinly slice them. Add some cooking oil and {1/4 tsp} of fine sea salt in a wok and cook the mushrooms on medium high to high heat until they are all cooked. (It takes 2 to 3 mins.)",
+          "Make fried eggs {+3}. (While sunny side up is common, you can make them per your preference.)"
+        ]
+      },
+      {
+        "title": "Assemble the bowl",
+        "text": [
+          "Put the rice {+3 cup} into a bowl and add the meat, assorted vegetables, seasoned seaweed, bibimbap sauce, and the egg on top of the rice. Serve."
+        ]
+      },
+      {
+        "title": "Mix and eat",
+        "text": [
+          "To eat, mix the ingredients in the bowl, and enjoy!"
+        ]
+      }
+    ],
+    "notes": [
+      "The bibimbap sauce might be only enough for 3 servings if you like eating it spicy.",
+      "Other vegetable options - Daikon radish salad, Korean cucumber side dish, Gosari and Bellflower root",
+      "If you don't feel like preparing any of the above vegetable side dishes, you could use your choice of salad too.",
+      "1 Tbsp = 15 ml"
+    ]
+  },
+  "flags": [
+    {
+      "message": "The source refers to a linked recipe for the spinach and bean sprouts, but the printout does not include it, so their preparation and seasoning are missing.",
+      "quote": "Cook spinach and bean sprouts per linked recipe."
+    },
+    {
+      "message": "The source says the sauce might only be enough for 3 servings if you like it spicy, although the recipe yields 3 to 4.",
+      "quote": "The bibimbap sauce might be only enough for 3 servings if you like eating it spicy."
+    },
+    {
+      "message": "The existing entry is tagged \"Vegan\", but the recipe contains beef and eggs, so that tag was left out."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Prepare and cook ingredients as below."
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ],
+  "previews": [
+    "preview-1.jpg",
+    "preview-2.jpg"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Extra Creamy Cheesecake",
+  "tags": [
+    "Süß",
+    "Frischkäse",
+    "Schmand",
+    "Sahne",
+    "Boden",
+    "Shortbread",
+    "Keks"
+  ],
+  "categories": [
+    "dessert"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 1,
+      "unit": "Cheesecake"
+    },
+    "meta": [
+      "{=20 cm} Springform"
+    ],
+    "ingredients": [
+      {
+        "title": "Shortbread-Boden",
+        "items": [
+          "{150 g} Weizenmehl (Type 405)",
+          "{50 g} Puderzucker",
+          "{100 g} kalte Butter",
+          "{1} Prise Salz",
+          "Optional: etwas Vanille"
+        ]
+      },
+      {
+        "title": "Cheesecake-Füllung",
+        "items": [
+          "{535 g} Frischkäse (Doppelrahmstufe)",
+          "{95 ml} Schlagsahne",
+          "{190 g} Crème fraîche",
+          "{235 g} Zucker",
+          "{2} Eier",
+          "{1} Eigelb",
+          "{15 g} zusätzlich verquirltes Ei",
+          "Abrieb von {1} Zitrone",
+          "{18 ml} Zitronensaft",
+          "{9 ml} Vanillepaste",
+          "Ca. {1 g} Salz"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Shortbread-Boden",
+        "text": [
+          "Mehl {+150 g}, Puderzucker {+50 g} und Salz vermischen.",
+          "Butter {+100 g} in kleinen Stücken dazugeben und zügig zu einem Teig verkneten.",
+          "Teig gleichmäßig in die gefettete Springform drücken.",
+          "Mit einer Gabel mehrfach einstechen.",
+          "Bei {=175 °C} Ober-/Unterhitze ca. 18–22 Minuten goldgelb vorbacken.",
+          "Vollständig abkühlen lassen."
+        ]
+      },
+      {
+        "title": "Cheesecake-Füllung",
+        "text": [
+          "Frischkäse {+535 g} auf Zimmertemperatur bringen und mit dem Flachrührer glatt aufschlagen.",
+          "Zucker {+235 g} und Zitronenabrieb hinzufügen und ca. 3 Minuten verrühren.",
+          "Crème fraîche {+190 g} dazugeben und bei niedriger bis mittlerer Geschwindigkeit einarbeiten.",
+          "Sahne {+95 ml} und Zitronensaft {+18 ml} hinzufügen und verrühren.",
+          "Eier {+2}, Eigelb {+1}, zusätzliches Ei {+15 g}, Vanille {+9 ml} und Salz {+1 g} separat leicht verquirlen.",
+          "Eiermischung in vier Portionen unter die Frischkäsemasse rühren. Nur so lange mischen, bis alles gerade eben verbunden ist.",
+          "Schüssel abschaben und die Masse kurz fertig verrühren."
+        ]
+      },
+      {
+        "title": "Backen",
+        "text": [
+          "Backofen auf {=160 °C} Ober-/Unterhitze vorheizen.",
+          "Füllung auf den abgekühlten Boden geben.",
+          "Auf mittlerer Schiene ca. 75–95 Minuten backen.",
+          "Der Rand sollte fest sein, die Mitte darf noch leicht wackeln.",
+          "Backofen ausschalten, Tür einen Spalt öffnen und den Kuchen ca. 1 Stunde im Ofen abkühlen lassen.",
+          "Bei Raumtemperatur vollständig auskühlen lassen.",
+          "Mindestens 6–8 Stunden, idealerweise über Nacht, im Kühlschrank kühlen."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "The optional vanilla for the shortbread base is listed, but no step says when to add it.",
+      "quote": "Optional: etwas Vanille"
+    },
+    {
+      "message": "The step calls for a greased springform pan, but no fat for greasing is listed.",
+      "quote": "Teig gleichmäßig in die gefettete Springform drücken."
+    }
+  ],
+  "images": [],
+  "previews": [
+    "preview-1.jpg",
+    "preview-2.jpg"
+  ]
+}

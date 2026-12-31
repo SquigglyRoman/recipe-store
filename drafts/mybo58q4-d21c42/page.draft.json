@@ -1,0 +1,104 @@
+{
+  "name": "Rote Beete Falafel",
+  "tags": [
+    "Vegan",
+    "Rote Beete",
+    "Kichererbsen",
+    "Tahini",
+    "Arabisch"
+  ],
+  "categories": [
+    "dinner"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 4,
+      "unit": "servings"
+    },
+    "meta": [
+      "Backen: 30 Min.",
+      "Ruhen: 8 Std.",
+      "Dauer: 8 Std. 50 Min.",
+      "Niveau: Einfach"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "{460 g} gekochte Kichererbsen (aus dem Glas oder selbst gekocht – siehe Tipp)",
+          "{4} Knoblauchzehen",
+          "{1} Bd. Petersilie",
+          "{400 g} gekochte Rote Bete",
+          "{60 g} Tahin (Sesammus)",
+          "{4 tbsp} Zitronensaft",
+          "{2 tsp} Garam Masala (alternativ: Kreuzkümmel und Koriander – jeweils gemahlen)",
+          "{60 g} Semmelbrösel",
+          "Salz",
+          "Pfeffer",
+          "{2} Handvoll Minzblätter",
+          "{600 g} Joghurt (1,5 % Fett)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Kichererbsen vorbereiten",
+        "text": [
+          "Wenn getrocknete Kichererbsen verwendet werden, diese nach Packungsangabe zubereiten (siehe auch den Tipp dazu) und abtropfen lassen. Wenn Kichererbsen aus dem Glas verwendet werden, diese in einem Sieb abtropfen lassen."
+        ]
+      },
+      {
+        "title": "Knoblauch und Petersilie hacken",
+        "text": [
+          "Knoblauchzehen {+4} abziehen und fein hacken bzw. pressen. Petersilie abbrausen, trockenschütteln und grob hacken."
+        ]
+      },
+      {
+        "title": "Falafelmasse pürieren",
+        "text": [
+          "Rote Bete {+400 g} grob würfeln. Kichererbsen {+460 g}, Knoblauch, Petersilie, Rote Bete, Tahin {+60 g}, {1 tbsp} Zitronensaft und Garam Masala {+2 tsp} pürieren. Semmelbrösel {+60 g} untermischen, sodass eine homogene, gut formbare Masse entsteht. Alles mit Salz sowie Pfeffer abschmecken."
+        ]
+      },
+      {
+        "title": "Falafel formen und backen",
+        "text": [
+          "Backofen auf {=200 °C} Ober-/Unterhitze vorheizen. Mit angefeuchteten Händen 10 Falafel pro Portion formen und auf einem mit Backpapier ausgelegten Backblech verteilen. Falafel auf mittlerer Schiene 30 Minuten backen."
+        ]
+      },
+      {
+        "title": "Minz-Dip zubereiten",
+        "text": [
+          "In der Zwischenzeit den Dip zubereiten. Dafür Minzblätter abbrausen, trockenschütteln und fein hacken. Joghurt {+600 g} mit übrigem Zitronensaft ({1 tbsp}) sowie gehackter Minze mischen und mit Salz sowie Pfeffer abschmecken. Rote-Bete-Falafel mit Minz-Dip servieren."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "The lemon juice amounts don't add up: the ingredient list says 4 tbsp, but the steps use only 1 tbsp in the mixture and 1 tbsp in the dip (the small ingredient line above step 3 says 2 tbsp).",
+      "quote": "{4 tbsp} Zitronensaft"
+    },
+    {
+      "message": "The text refers to a tip about preparing dried chickpeas, but the tip is not included in the source.",
+      "quote": "(siehe auch den Tipp dazu)"
+    },
+    {
+      "message": "The source lists 8 hours of resting time, but no step mentions it. It is probably for soaking dried chickpeas, as explained in the missing tip.",
+      "quote": "Ruhen: 8 Std."
+    },
+    {
+      "message": "The existing recipe data tags this as \"Vegan\", but the dip is made with yogurt, so it was tagged \"Vegetarisch\" instead."
+    },
+    {
+      "message": "The source has no readable text, so the steps could not be checked automatically."
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ],
+  "image": "image-1.webp",
+  "previews": [
+    "preview-1.jpg"
+  ]
+}
