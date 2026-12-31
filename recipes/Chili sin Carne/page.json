@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "items": [
+        "{2} Zwiebeln",
+        "{1} Knoblauchzehe",
+        "{2} Chilischoten",
+        "{1 tsp} Kreuzkümmel",
+        "{800 g} veganes Hack",
+        "{3} Dosen Tomaten",
+        "{1 tbsp} Zimt",
+        "{2} Dosen Kidneybohnen",
+        "Salz und Pfeffer",
+        "Schmand als Topping"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Anbraten und würzen",
+      "text": [
+        "Zwiebeln {+2} und Knoblauch {+1} anbranten. Chilis {+2} und Kreuzkümmel {+1 tsp} hinzufügen. Hack {+800 g} in den Topf geben. Dosentomaten {+3} und Zimt {+1 tbsp} unterrühren. Würzen."
+      ]
+    },
+    {
+      "title": "Kochen und servieren",
+      "text": [
+        "90min kochen. Nach 60min Bohnen {+2} hinzufügen. Mit Schmand und Reis servieren."
+      ]
+    }
+  ]
+}
