@@ -63,7 +63,7 @@
 					notice = 'Could not read the latest recipes, showing the published list.';
 				}
 			}
-			const response = await fetch(resolve('/recipes.json'), { cache: 'no-cache' });
+			const response = await fetch(resolve('recipes.json'), { cache: 'no-cache' });
 			if (!response.ok) throw new Error(`Loading the list failed with ${response.status}`);
 			recipes = await response.json();
 		} catch (error) {
@@ -118,8 +118,7 @@
 	<div class="mb-5 flex flex-wrap items-center gap-2">
 		<span class="text-sm text-stone-500">Popular tags:</span>
 		{#each tagFilters as tag (tag)}
-			{@const selected = selectedTags.includes(tag)}
-			<button type="button" aria-pressed={selected} class={['chip cursor-pointer py-1', selected ? 'bg-orange-600 text-white' : 'bg-stone-200 text-stone-700 hover:bg-stone-300']} onclick={() => toggleTag(tag)}>{tag}</button>
+			<button type="button" aria-pressed={selectedTags.includes(tag)} class={['chip cursor-pointer py-1', selectedTags.includes(tag) ? 'bg-orange-600 text-white' : 'bg-stone-200 text-stone-700 hover:bg-stone-300']} onclick={() => toggleTag(tag)}>{tag}</button>
 		{/each}
 	</div>
 {/if}
