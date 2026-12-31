@@ -13,12 +13,12 @@
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
 	import { countViews, isInView, matches, popularTags, type View } from '../lib/filter';
-	import { loadDrafts, readAgain, type PendingDraft } from '../lib/pageStore';
+	import { countDrafts, loadDrafts, readAgain, type PendingDraft } from '../lib/pageStore';
 	import type { Recipe } from '../lib/models';
 	import { loadRecipes, setFavorite, type SaveResult } from '../lib/recipeStore';
 	import { isDark, setDark } from '../lib/theme';
 	import { editorToken, publishedRecipes } from '../lib/session';
-	import { clearToken } from '../lib/token';
+	import { clearToken, storedToken } from '../lib/token';
 	import type { Snapshot } from './$types';
 
 	type Dialog =
@@ -43,6 +43,9 @@
 
 	let drafts = $state.raw<PendingDraft[]>([]);
 	let now = $state(Date.now());
+	/** The drafts themselves are only read once asked for. */
+	let showDrafts = $state(false);
+	let draftCount = $state(0);
 
 	// Coming back from a recipe page keeps the search.
 	export const snapshot: Snapshot<{ query: string; selectedTags: string[]; view?: View }> = {
@@ -72,6 +75,9 @@
 	onMount(async () => {
 		accent = storedAccent();
 		dark = isDark();
+		// Asked before anything else, so that the button is there as soon as possible.
+		const stored = storedToken();
+		if (stored) checkDrafts(stored);
 		// Show the published list right away; reading the data branch takes a few seconds.
 		await showPublished();
 		try {
@@ -82,6 +88,24 @@
 		}
 	});
 
+	async function checkDrafts(editor: string) {
+		try {
+			const count = await countDrafts(editor);
+			if (storedToken() === editor) draftCount = count;
+		} catch (error) {
+			console.error(error);
+		}
+	}
+
+	let openingDrafts = $state(false);
+
+	async function openDrafts() {
+		showDrafts = true;
+		openingDrafts = !drafts.length;
+		await reloadDrafts();
+		openingDrafts = false;
+	}
+
 	async function reloadDrafts() {
 		if (!token) return void (drafts = []);
 		const editor = token;
@@ -89,6 +113,7 @@
 			const loaded = await loadDrafts(editor);
 			if (token !== editor) return;
 			drafts = loaded;
+			draftCount = loaded.length;
 			now = Date.now();
 		} catch (error) {
 			console.error(error);
@@ -118,7 +143,7 @@
 	/** Editors read the data branch directly; everyone else gets the published list. */
 	async function reload() {
 		if (!token) return showPublished();
-		const drafted = reloadDrafts();
+		const drafted = showDrafts ? reloadDrafts() : checkDrafts(token);
 		try {
 			recipes = await loadRecipes(token);
 			loadError = '';
@@ -177,12 +202,14 @@
 
 	async function convert(recipe: Recipe) {
 		if (!token || converting.has(recipe.id)) return;
+		converting.add(recipe.id);
+		if (draftCount) await openDrafts();
 		if (drafts.some((draft) => draft.job.recipe === recipe.id)) {
 			notice = `"${recipe.name}" already has a draft under "Not published yet".`;
 			scrollTo(0, 0);
+			converting.delete(recipe.id);
 			return;
 		}
-		converting.add(recipe.id);
 		notice = `Starting to read "${recipe.name}"…`;
 		try {
 			await readingStarted((await readAgain(token, recipe)).started);
@@ -196,7 +223,7 @@
 	async function readingStarted(started: boolean) {
 		dialog = undefined;
 		notice = started ? '' : 'The reading could not be started. Use "Try again" below.';
-		await reloadDrafts();
+		await openDrafts();
 		scrollTo(0, 0);
 	}
 
@@ -218,6 +245,8 @@
 		clearToken();
 		token = null;
 		drafts = [];
+		draftCount = 0;
+		showDrafts = false;
 		notice = '';
 		reload();
 	}
@@ -230,6 +259,18 @@
 	<input class="field order-last sm:order-none sm:w-80" type="search" placeholder="Search recipes..." aria-label="Search recipes" bind:value={query} />
 	{#if token}
 		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe +</button>
+		{#if draftCount}
+			<button type="button" class="btn btn-secondary relative order-last sm:order-none" aria-label="Drafts ({draftCount})" aria-expanded={showDrafts} aria-busy={openingDrafts} onclick={() => (showDrafts ? (showDrafts = false) : openDrafts())}>
+				Drafts
+				<span aria-hidden="true" class="absolute -top-2 -right-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-accent-600 px-1 text-xs font-bold text-accent-contrast">
+					{#if openingDrafts}
+						<span class="size-3 animate-spin rounded-full border-2 border-current border-t-transparent"></span>
+					{:else}
+						{draftCount > 9 ? '9+' : draftCount}
+					{/if}
+				</span>
+			</button>
+		{/if}
 	{/if}
 	<div class="ml-auto flex items-center gap-2">
 		{#if accent}
@@ -261,7 +302,7 @@
 	</p>
 {/if}
 
-{#if token && drafts.length}
+{#if token && showDrafts && drafts.length}
 	<DraftList
 		{token}
 		{drafts}

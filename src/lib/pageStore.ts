@@ -91,6 +91,12 @@ interface Tree {
 	entries?: { name: string; object: Tree & { text?: string | null } }[];
 }
 
+/** How many drafts there are, from a single listing: much less work than reading them. */
+export async function countDrafts(token: string): Promise<number> {
+	const entries = await unlessMissing(listDirectory(token, DRAFTS_ROOT, DATA_REF));
+	return entries?.filter((entry) => entry.type === 'dir').length ?? 0;
+}
+
 /** All drafts, newest first. */
 export async function loadDrafts(token: string): Promise<PendingDraft[]> {
 	const response = await github<{
