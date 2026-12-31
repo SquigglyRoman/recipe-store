@@ -184,8 +184,7 @@
 	</label>
 
 	<p class="text-xs text-stone-600">
-		Amounts are written in braces: <code>{'{128 g}'}</code> as in the source, <code>{'{+128 g}'}</code> added in brackets,
-		<code>{'{=180 °C}'}</code> never scaled. Units: g kg ml l tsp tbsp cup oz lb °C °F cm in.
+		Valid units: g kg ml l tsp tbsp cup oz lb °C °F cm in
 	</p>
 
 	<div class="flex border-b border-accent-200 md:hidden">
