@@ -1,0 +1,38 @@
+# Temporary: builds the migration branch without deploying it. Remove before merging.
+name: Preview build
+
+on:
+  push:
+    branches: [migrate-sveltekit]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: data-preview
+          path: data
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: if [ -f package-lock.json ]; then npm ci; else npm install; fi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: lockfile
+          path: package-lock.json
+      - run: npm audit || true
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
+        env:
+          BASE_PATH: /recipe-store
+          DATA_REF: data-preview
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: build
