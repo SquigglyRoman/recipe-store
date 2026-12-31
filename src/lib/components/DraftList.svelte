@@ -31,6 +31,8 @@
 	let busy = $state<string>();
 
 	const minutes = (draft: PendingDraft) => Math.max(0, Math.floor((now - Date.parse(draft.job.created)) / 60_000));
+	const isStale = (draft: PendingDraft) => draft.job.status === 'reading' && minutes(draft) >= STALE_MINUTES;
+	const reading = $derived(drafts.some((draft) => draft.job.status === 'reading' && !isStale(draft)));
 	const title = (draft: PendingDraft) =>
 		recipes.find((recipe) => recipe.id === draft.job.recipe)?.name ?? draft.draft?.name ?? draft.job.source;
 
@@ -49,11 +51,13 @@
 
 <section aria-label="Not published yet" class="mb-6">
 	<h2 class="mb-2 text-xs font-bold tracking-wider text-stone-500 uppercase">Not published yet</h2>
-	<p class="mb-3 text-sm text-stone-500">You can leave this page. Reading takes a minute or two.</p>
+	{#if reading}
+		<p class="mb-3 text-sm text-stone-500">You can leave this page. Reading takes a minute or two.</p>
+	{/if}
 	<ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
 		{#each drafts as draft (draft.id)}
 			{const ready = $derived(draft.job.status === 'ready' && draft.draft)}
-			{const stale = $derived(draft.job.status === 'reading' && minutes(draft) >= STALE_MINUTES)}
+			{const stale = $derived(isStale(draft))}
 			<li class={['flex flex-col gap-2 rounded-xl border-2 bg-white p-3', ready ? 'border-accent-600' : 'border-stone-200']}>
 				<div class="flex gap-3">
 					{#if draft.draft?.image}
