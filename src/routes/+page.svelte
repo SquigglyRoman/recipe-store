@@ -1,8 +1,10 @@
 <script lang="ts">
-	import { asset, resolve } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
+	import { DEFAULT_ACCENT, setAccent, storedAccent } from '../lib/accent';
 	import DeleteDialog from '../lib/components/DeleteDialog.svelte';
 	import LoginDialog from '../lib/components/LoginDialog.svelte';
+	import Logo from '../lib/components/Logo.svelte';
 	import MealBar from '../lib/components/MealBar.svelte';
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
@@ -24,6 +26,7 @@
 	let token = $state<string | null>(null);
 	let dialog = $state<Dialog>();
 	let notice = $state('');
+	let accent = $state<string | null>(null);
 
 	let query = $state('');
 	let selectedTags = $state<string[]>([]);
@@ -40,6 +43,7 @@
 	const mealCounts = $derived(countMeals(found));
 
 	onMount(async () => {
+		accent = storedAccent();
 		// Show the published list right away; reading the data branch takes a few seconds.
 		await showPublished();
 		const stored = storedToken();
@@ -82,6 +86,11 @@
 		}
 	}
 
+	function chooseAccent(color: string | null) {
+		accent = color;
+		setAccent(color);
+	}
+
 	function toggleTag(tag: string) {
 		selectedTags = selectedTags.includes(tag)
 			? selectedTags.filter((selected) => selected !== tag)
@@ -111,27 +120,35 @@
 </script>
 
 <header class="mb-4 flex flex-wrap items-center gap-3">
-	<img src={asset('logo.png')} alt="Recipe store" class="h-9" />
+	<Logo class="h-9" />
 	<input class="field order-last sm:order-none sm:w-80" type="search" placeholder="Search recipes..." aria-label="Search recipes" bind:value={query} />
 	{#if token}
 		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe +</button>
-		<button type="button" class="btn btn-secondary ml-auto" onclick={logOut}>Sign out</button>
-	{:else}
-		<button type="button" class="btn btn-secondary ml-auto" onclick={() => (dialog = { type: 'login' })}>Sign in</button>
 	{/if}
+	<div class="ml-auto flex items-center gap-2">
+		{#if accent}
+			<button type="button" class="cursor-pointer text-sm text-stone-500 hover:text-stone-900" onclick={() => chooseAccent(null)}>Reset color</button>
+		{/if}
+		<input type="color" class="size-9 cursor-pointer" aria-label="Accent color" title="Accent color" value={accent ?? DEFAULT_ACCENT} oninput={(event) => chooseAccent(event.currentTarget.value)} />
+		{#if token}
+			<button type="button" class="btn btn-secondary" onclick={logOut}>Sign out</button>
+		{:else}
+			<button type="button" class="btn btn-secondary" onclick={() => (dialog = { type: 'login' })}>Sign in</button>
+		{/if}
+	</div>
 </header>
 
 {#if tagFilters.length}
 	<div class="mb-5 flex flex-wrap items-center gap-2">
 		<span class="text-sm text-stone-500">Popular tags:</span>
 		{#each tagFilters as tag (tag)}
-			<button type="button" aria-pressed={selectedTags.includes(tag)} class={['chip cursor-pointer py-1', selectedTags.includes(tag) ? 'bg-orange-600 text-white' : 'bg-stone-200 text-stone-700 hover:bg-stone-300']} onclick={() => toggleTag(tag)}>{tag}</button>
+			<button type="button" aria-pressed={selectedTags.includes(tag)} class={['chip cursor-pointer py-1', selectedTags.includes(tag) ? 'bg-accent-600 text-accent-contrast' : 'bg-stone-200 text-stone-700 hover:bg-stone-300']} onclick={() => toggleTag(tag)}>{tag}</button>
 		{/each}
 	</div>
 {/if}
 
 {#if notice}
-	<p role="status" class="mb-4 flex justify-between gap-3 rounded-lg bg-orange-50 px-3 py-2 text-sm text-orange-900">
+	<p role="status" class="mb-4 flex justify-between gap-3 rounded-lg bg-accent-50 px-3 py-2 text-sm text-accent-900">
 		{notice}
 		<button type="button" class="cursor-pointer" aria-label="Dismiss" onclick={() => (notice = '')}>×</button>
 	</p>

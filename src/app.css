@@ -1,11 +1,30 @@
 @import 'tailwindcss';
 
+/* Set from the color picker, see src/lib/accent.ts. */
+:root {
+	--accent: #f54900;
+	--accent-contrast: white;
+}
+
+@theme {
+	--color-accent-50: color-mix(in oklab, var(--accent) 6%, white);
+	--color-accent-100: color-mix(in oklab, var(--accent) 14%, white);
+	--color-accent-200: color-mix(in oklab, var(--accent) 28%, white);
+	--color-accent-400: color-mix(in oklab, var(--accent) 75%, white);
+	--color-accent-500: color-mix(in oklab, var(--accent) 90%, white);
+	--color-accent-600: var(--accent);
+	--color-accent-700: color-mix(in oklab, var(--accent) 85%, black);
+	--color-accent-800: color-mix(in oklab, var(--accent) 60%, black);
+	--color-accent-900: color-mix(in oklab, var(--accent) 45%, black);
+	--color-accent-contrast: var(--accent-contrast);
+}
+
 @layer components {
 	.btn {
 		@apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-transparent px-4 py-2 text-sm font-medium transition-colors disabled:cursor-default disabled:opacity-60;
 	}
 	.btn-primary {
-		@apply bg-orange-600 text-white hover:bg-orange-700;
+		@apply bg-accent-600 text-accent-contrast hover:bg-accent-700;
 	}
 	.btn-secondary {
 		@apply border-stone-300 bg-white text-stone-700 hover:bg-stone-100;
@@ -14,7 +33,7 @@
 		@apply bg-red-600 text-white hover:bg-red-700;
 	}
 	.field {
-		@apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200;
+		@apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-200;
 	}
 	.chip {
 		@apply max-w-full truncate rounded-full px-2.5 py-0.5 text-xs font-medium select-none;

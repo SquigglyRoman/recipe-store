@@ -90,7 +90,7 @@
 			<span class="mb-1 block text-sm font-medium">Thumbnail</span>
 			<div class="flex w-48 flex-col gap-2">
 				<img src={preview} alt="Recipe thumbnail" class="rounded-lg" />
-				<label class="btn btn-secondary focus-within:ring-2 focus-within:ring-orange-400">
+				<label class="btn btn-secondary focus-within:ring-2 focus-within:ring-accent-400">
 					{processingImage ? 'Processing…' : 'Select image'}
 					<input type="file" accept="image/*" class="sr-only" onchange={selectImage} />
 				</label>
@@ -105,7 +105,7 @@
 			<div class="flex flex-wrap gap-x-4 gap-y-2">
 				{#each CATEGORIES as category (category)}
 					<label class="flex items-center gap-2 text-sm capitalize">
-						<input type="checkbox" class="size-4 accent-orange-600" value={category} bind:group={categories} />
+						<input type="checkbox" class="size-4 accent-accent-600" value={category} bind:group={categories} />
 						{category}
 					</label>
 				{/each}
@@ -115,7 +115,7 @@
 			<label class="block text-sm font-medium" for="tags">Tags</label>
 			<div class="my-2 flex flex-wrap gap-1">
 				{#each SUGGESTED_TAGS as tag (tag)}
-					<button type="button" class="chip cursor-pointer bg-orange-100 text-orange-800 hover:bg-orange-200" onclick={() => addTag(tag)}>{tag}</button>
+					<button type="button" class="chip cursor-pointer bg-accent-100 text-accent-800 hover:bg-accent-200" onclick={() => addTag(tag)}>{tag}</button>
 				{/each}
 			</div>
 			<input id="tags" class="field" required placeholder="Separated by commas" bind:value={tags} />

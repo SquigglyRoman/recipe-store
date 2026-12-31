@@ -21,7 +21,7 @@
 			<button
 				type="button"
 				aria-pressed={selected === category}
-				class={['min-w-0 flex-1 cursor-pointer py-2 text-xs', selected === category ? 'bg-orange-50 font-semibold text-orange-600' : 'text-stone-500 hover:bg-stone-100']}
+				class={['min-w-0 flex-1 cursor-pointer py-2 text-xs', selected === category ? 'bg-accent-50 font-semibold text-accent-600' : 'text-stone-500 hover:bg-stone-100']}
 				onclick={() => (selected = category)}
 			>
 				<span class="block text-xl" aria-hidden="true">{ICONS[key]}</span>

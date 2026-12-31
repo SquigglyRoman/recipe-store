@@ -1,8 +1,11 @@
 <script lang="ts">
-	import type { Snippet } from 'svelte';
+	import { onMount, type Snippet } from 'svelte';
 	import '../app.css';
+	import { applyAccent, storedAccent } from '../lib/accent';
 
 	let { children }: { children: Snippet } = $props();
+
+	onMount(() => applyAccent(storedAccent()));
 </script>
 
 <div class="min-h-screen bg-stone-50 text-stone-900">
