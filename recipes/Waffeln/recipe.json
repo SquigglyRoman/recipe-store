@@ -1,11 +1,13 @@
 {
   "name": "Grundrezept Waffeln",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Süß",
     "Mehl",
     "Grundrezept"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "recipe.pdf",
   "image": "thumbnail.webp"

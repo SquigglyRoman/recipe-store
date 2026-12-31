@@ -8,6 +8,10 @@
     "Vegetarisch",
     "Gemüse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Thai Pumpkin Curry - The Travel Bite.pdf",
   "image": "thumbnail.webp"
 }

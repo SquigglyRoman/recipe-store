@@ -7,6 +7,10 @@
     "Kräuter",
     "Nüsse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Pesto.pdf",
   "image": "thumbnail.webp"
 }

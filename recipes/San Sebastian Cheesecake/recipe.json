@@ -1,11 +1,13 @@
 {
   "name": "San Sebastian Cheesecake",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Schnell",
     "Frischkäse",
     "Käsekuchen"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "San Sebastian Cheesecake – Kikis Kitchen.pdf",
   "image": "thumbnail.webp"

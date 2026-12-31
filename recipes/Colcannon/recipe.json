@@ -2,10 +2,13 @@
   "name": "Colcannon",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Kartoffeln",
     "Vegan",
     "Kohl"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Colcannon - Savory Nothings.pdf",
   "image": "thumbnail.webp"

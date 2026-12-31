@@ -10,6 +10,10 @@
     "Doubanjang",
     "Pilze"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Vegan Tsukemen (Dipping Ramen) - Gastroplant.pdf",
   "image": "thumbnail.webp"
 }

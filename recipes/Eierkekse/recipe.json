@@ -1,10 +1,12 @@
 {
   "name": "Eierkekse",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Russisch",
     "Kekse"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Печенье _Айгуль_.pdf",
   "image": "thumbnail.webp"

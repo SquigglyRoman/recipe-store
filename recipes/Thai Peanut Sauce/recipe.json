@@ -5,6 +5,10 @@
     "Erdnüsse",
     "Thailändisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "unnamed.pdf",
   "image": "thumbnail.webp"
 }

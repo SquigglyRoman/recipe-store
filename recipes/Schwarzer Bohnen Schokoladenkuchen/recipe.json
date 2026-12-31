@@ -1,13 +1,15 @@
 {
   "name": "Schwarzer Bohnen Schokoladenkuchen",
   "tags": [
-    "Nachtisch",
     "Schnell",
     "Schokolade",
     "Bohnen",
     "Griechischer Joghurt",
     "Joghurt",
     "Brownie"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Flourless Black Bean Chocolate Cake (gluten-free!) - The Pancake Princess.pdf",
   "image": "thumbnail.webp"

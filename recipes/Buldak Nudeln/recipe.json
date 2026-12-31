@@ -1,12 +1,14 @@
 {
   "name": "Buldak Nudeln",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Gemüse",
     "Scharf",
     "Asiatisch",
     "Koreanisch"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "BuldakNudeln.pdf",
   "image": "thumbnail.webp"

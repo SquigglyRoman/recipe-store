@@ -9,6 +9,10 @@
     "Tomaten",
     "Türkei"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Manti Nudeln Gericht mit traditionellen Saucen _ Miras Food.pdf",
   "image": "thumbnail.webp"
 }

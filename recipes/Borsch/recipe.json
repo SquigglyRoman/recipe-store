@@ -1,11 +1,13 @@
 {
   "name": "Borsch",
   "tags": [
-    "Abendessen",
     "Eintopf",
     "Suppe",
     "Rote Beete",
     "Russisch"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Борщ .pdf",
   "image": "thumbnail.webp"

@@ -1,13 +1,15 @@
 {
   "name": "Tahini Kekse",
   "tags": [
-    "Nachtisch",
     "Weihnachten",
     "Plätzchen",
     "Kekse",
     "Tahini",
     "Vegan",
     "Süß"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "TahiniKekse.pdf",
   "image": "thumbnail.webp"

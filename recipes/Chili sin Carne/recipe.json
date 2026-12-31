@@ -7,6 +7,10 @@
     "Tomaten",
     "Reis"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "2024_10_27 14_34 Office Lens.pdf",
   "image": "thumbnail.webp"
 }

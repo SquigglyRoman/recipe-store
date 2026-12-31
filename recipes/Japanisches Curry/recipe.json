@@ -8,6 +8,10 @@
     "Gemüse",
     "Tofu"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "JapanischesCurry.pdf",
   "image": "thumbnail.webp"
 }

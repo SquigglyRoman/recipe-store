@@ -9,6 +9,9 @@
     "Sirup",
     "Hafermilch"
   ],
+  "categories": [
+    "dessert"
+  ],
   "pdf": "Strawberry Matcha Latte.pdf",
   "image": "thumbnail.webp"
 }

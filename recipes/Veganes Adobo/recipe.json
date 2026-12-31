@@ -7,6 +7,10 @@
     "Vegan",
     "Kokosmilch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Adobo.pdf",
   "image": "thumbnail.webp"
 }

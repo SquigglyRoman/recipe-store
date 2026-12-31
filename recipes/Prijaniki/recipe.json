@@ -1,10 +1,12 @@
 {
   "name": "Prijaniki",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Russisch",
     "Kekse"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Prijaniki.pdf",
   "image": "thumbnail.webp"

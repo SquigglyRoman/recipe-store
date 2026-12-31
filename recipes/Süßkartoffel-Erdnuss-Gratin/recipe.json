@@ -2,9 +2,12 @@
   "name": "Süßkartoffel-Erdnuss-Gratin",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Süßkartoffeln",
     "Erdnuss"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Gratin.pdf",
   "image": "thumbnail.webp"

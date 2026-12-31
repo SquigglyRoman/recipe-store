@@ -1,12 +1,14 @@
 {
   "name": "Himbeer-Schoko-Torte",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Himbeere",
     "Quark",
     "Mascarpone",
     "Schokolade"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "HimbeerSchokoTorte.pdf",
   "image": "thumbnail.webp"

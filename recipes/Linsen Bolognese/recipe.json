@@ -6,6 +6,10 @@
     "Linsen",
     "Tomaten"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "LinsenBolognese.pdf",
   "image": "thumbnail.webp"
 }

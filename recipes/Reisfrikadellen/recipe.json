@@ -2,9 +2,12 @@
   "name": "Reisfrikadellen",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Reis",
     "Frikadellen"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Reisfrikadellen.pdf",
   "image": "thumbnail.webp"

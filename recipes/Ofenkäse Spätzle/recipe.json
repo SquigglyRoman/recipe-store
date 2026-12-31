@@ -9,6 +9,10 @@
     "Spätzle",
     "Ofen"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Ofen-Käsespätzli.pdf",
   "image": "thumbnail.webp"
 }

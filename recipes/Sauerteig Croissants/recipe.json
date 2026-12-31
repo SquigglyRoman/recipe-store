@@ -2,9 +2,11 @@
   "name": "Sauerteig Croissants",
   "tags": [
     "Vegan",
-    "Frühstück",
     "Sauerteig",
     "Butter"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "SourdoughCroissants.pdf",
   "image": "thumbnail.webp"

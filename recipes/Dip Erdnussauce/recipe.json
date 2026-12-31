@@ -6,6 +6,10 @@
     "Erdnuss",
     "Vietnamesisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Erdnusssauce.pdf",
   "image": "thumbnail.webp"
 }

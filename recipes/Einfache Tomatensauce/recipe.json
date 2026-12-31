@@ -6,6 +6,10 @@
     "Tomaten",
     "Nudeln"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "2024_10_27 14_34 Office Lens (1).pdf",
   "image": "thumbnail.webp"
 }

@@ -7,6 +7,10 @@
     "Chinesisch",
     "Sichuan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "KungPaoTofu.pdf",
   "image": "thumbnail.webp"
 }

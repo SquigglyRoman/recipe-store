@@ -2,7 +2,6 @@
   "name": "Pilz-Maronen-Ragout",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Vegan",
     "Knödel",
     "Kartoffel",
@@ -11,6 +10,10 @@
     "Balsamico",
     "Walnüsse",
     "Weihnachten"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "🌱 Pilz.pdf",
   "image": "thumbnail.webp"

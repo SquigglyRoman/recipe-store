@@ -5,6 +5,10 @@
     "Dressing",
     "Schnell"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Saure Sahne Dressing.pdf",
   "image": "thumbnail.webp"
 }

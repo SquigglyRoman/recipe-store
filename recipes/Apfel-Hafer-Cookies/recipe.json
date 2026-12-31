@@ -1,12 +1,14 @@
 {
   "name": "Apfel-Hafer-Cookies",
   "tags": [
-    "Nachtisch",
     "Haferflocken",
     "Weihnachten",
     "Vegan",
     "Walnüsse",
     "Zimt"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "ApfelHaferCookies.pdf",
   "image": "thumbnail.webp"

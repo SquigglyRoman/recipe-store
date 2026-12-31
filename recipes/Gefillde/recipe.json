@@ -9,8 +9,11 @@
     "Sahne",
     "Speck",
     "Kartoffeln",
-    "Knödel",
-    "Abendessen"
+    "Knödel"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Vegetarische Gefillde.pdf",
   "image": "thumbnail.webp"

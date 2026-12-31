@@ -7,6 +7,9 @@
     "Käse",
     "Würzig"
   ],
+  "categories": [
+    "dinner"
+  ],
   "pdf": "CrackerCheese.pdf",
   "image": "thumbnail.webp"
 }

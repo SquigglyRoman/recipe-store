@@ -5,6 +5,10 @@
     "Gemüse",
     "Rosenkohl"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Rosenkohl.pdf",
   "image": "thumbnail.webp"
 }

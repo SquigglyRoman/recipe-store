@@ -1,11 +1,13 @@
 {
   "name": "Kichererbsensalat Bagel",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Herzhaft",
     "Kichererbsen",
     "Mayonnaise"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "KichererbsenBagel.pdf",
   "image": "thumbnail.webp"

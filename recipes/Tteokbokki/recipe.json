@@ -1,11 +1,13 @@
 {
   "name": "Tteokbokki",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Koreanisch",
     "Scharf",
     "Reiskuchen"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Tteokbokki.pdf",
   "image": "thumbnail.webp"

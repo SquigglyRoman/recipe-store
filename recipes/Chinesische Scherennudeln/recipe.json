@@ -8,6 +8,10 @@
     "Sichuan",
     "Mehl"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Scherenudeln.pdf",
   "image": "thumbnail.webp"
 }

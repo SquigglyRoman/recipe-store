@@ -1,12 +1,14 @@
 {
   "name": "Hot Sushi Muffin",
   "tags": [
-    "Abendessen",
     "Lachs",
     "Reis",
     "Japanisch",
     "Siracha",
     "Mayonnaise"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Hot Sushi Muffins.pdf",
   "image": "thumbnail.webp"

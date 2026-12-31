@@ -8,6 +8,9 @@
     "Dips",
     "Kochkurs"
   ],
+  "categories": [
+    "lunch"
+  ],
   "pdf": "Zwiebel und Kartoffel Pakoras.pdf",
   "image": "thumbnail.webp"
 }

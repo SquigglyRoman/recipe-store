@@ -6,6 +6,10 @@
     "Zwiebeln",
     "Öl"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Karottensalat.pdf",
   "image": "thumbnail.webp"
 }

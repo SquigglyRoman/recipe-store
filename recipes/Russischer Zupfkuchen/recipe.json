@@ -1,10 +1,12 @@
 {
   "name": "Russischer Zupfkuchen",
   "tags": [
-    "Nachtisch",
     "Käsekuchen",
     "Schokolade",
     "Kuchen"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Zupfkuchen.pdf",
   "image": "thumbnail.webp"

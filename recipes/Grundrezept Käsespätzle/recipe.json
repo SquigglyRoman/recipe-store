@@ -6,6 +6,10 @@
     "Nudeln",
     "Käse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Käsespätzle.pdf",
   "image": "thumbnail.webp"
 }

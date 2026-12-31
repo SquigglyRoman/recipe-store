@@ -7,6 +7,10 @@
     "Zitrone",
     "Erdnüsse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "PadThai.pdf",
   "image": "thumbnail.webp"
 }

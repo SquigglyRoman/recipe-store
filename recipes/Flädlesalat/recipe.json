@@ -1,10 +1,12 @@
 {
   "name": "Flädlesalat",
   "tags": [
-    "Abendesse",
     "Salat",
     "Pfannenkuchen",
     "Mayonnaise"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Flädlesala1.pdf",
   "image": "thumbnail.webp"

@@ -7,6 +7,10 @@
     "Vegan",
     "Asiatisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "SriLankaCurry.pdf",
   "image": "thumbnail.webp"
 }

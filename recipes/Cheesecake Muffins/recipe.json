@@ -1,10 +1,12 @@
 {
   "name": "Cheesecake Muffins",
   "tags": [
-    "Nachtisch",
     "Käsekuchen",
     "Süß",
     "Muffins"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Mini Cheesecake.pdf",
   "image": "thumbnail.webp"

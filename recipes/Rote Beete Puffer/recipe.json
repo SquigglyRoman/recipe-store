@@ -6,6 +6,10 @@
     "Puffer",
     "Rote Beete"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Rote Beete Puffer.pdf",
   "image": "thumbnail.webp"
 }

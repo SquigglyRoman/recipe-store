@@ -1,7 +1,6 @@
 {
   "name": "Fried Cheese Baguette",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Brot",
     "Baguette",
@@ -9,6 +8,9 @@
     "Sweet Chili",
     "Mayonnaise",
     "Käse"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Fried Cheese Baguette.pdf",
   "image": "thumbnail.webp"

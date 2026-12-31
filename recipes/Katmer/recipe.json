@@ -1,11 +1,13 @@
 {
   "name": "Katmer",
   "tags": [
-    "Abendessen",
     "Brot",
     "Pfanne",
     "Butter",
     "Mehl"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Katmer.pdf",
   "image": "thumbnail.webp"

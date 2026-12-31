@@ -3,12 +3,14 @@
   "tags": [
     "Vegan",
     "Süß",
-    "Nachtisch",
     "Karotten",
     "Möhren",
     "Joghurt",
     "Skyr",
     "Vanille"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Veganer KarottenCheesecake.pdf",
   "image": "thumbnail.webp"

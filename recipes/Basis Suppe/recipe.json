@@ -1,11 +1,13 @@
 {
   "name": "Basis Suppe",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Suppe",
     "Basisrezept",
     "Gemüse"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Schnelle Basis Suppe.pdf",
   "image": "thumbnail.webp"

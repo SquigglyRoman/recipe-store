@@ -1,7 +1,6 @@
 {
   "name": "Plov",
   "tags": [
-    "Abendessen",
     "Vegan",
     "Schnell",
     "Karotten",
@@ -10,6 +9,9 @@
     "Chunks",
     "Russisch",
     "Slavisch"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Veganer Plov - Veggie Einhorn.pdf",
   "image": "thumbnail.webp"

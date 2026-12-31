@@ -9,6 +9,10 @@
     "Knoblauch",
     "Hefe"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Naan.pdf",
   "image": "thumbnail.webp"
 }

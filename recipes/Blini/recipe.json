@@ -1,11 +1,13 @@
 {
   "name": "Blini",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Süß",
     "Pfannenkuchen",
     "Russisch"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Blini.pdf",
   "image": "thumbnail.webp"

@@ -7,6 +7,10 @@
     "Kohl",
     "Vegetarisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Wirsingspätzle.pdf",
   "image": "thumbnail.webp"
 }

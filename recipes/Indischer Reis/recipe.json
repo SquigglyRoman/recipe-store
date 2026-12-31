@@ -5,6 +5,10 @@
     "Basisrezept",
     "Kochkurs"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Gelber Muglai Reis.pdf",
   "image": "thumbnail.webp"
 }

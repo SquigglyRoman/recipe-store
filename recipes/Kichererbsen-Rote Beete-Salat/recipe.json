@@ -5,8 +5,10 @@
     "Kichererbsen",
     "Rote Beete",
     "Mayonnaise",
-    "Abendessen",
     "Beilage"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Kichererbsen.pdf",
   "image": "thumbnail.webp"

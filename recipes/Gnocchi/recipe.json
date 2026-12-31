@@ -9,6 +9,10 @@
     "Grundrezept",
     "Vegan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "recipe.pdf",
   "image": "thumbnail.webp"
 }

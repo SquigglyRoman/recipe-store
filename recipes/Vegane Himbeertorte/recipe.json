@@ -1,11 +1,13 @@
 {
   "name": "Vegane Himbeertorte",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Kuchen",
     "Himbeere",
     "Vegan"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Himbeer-Creme-Torte mit Schoko - Yogurette Kuchen (Vegan) - Bianca Zapatka Rezepte.pdf",
   "image": "thumbnail.webp"

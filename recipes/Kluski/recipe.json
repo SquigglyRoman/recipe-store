@@ -6,6 +6,10 @@
     "Polnisch",
     "Klöße"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Kluski.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,13 +1,15 @@
 {
   "name": "Döner Teller",
   "tags": [
-    "Mittagessen",
     "Reis",
     "Türkisch",
     "Vegan",
     "Tofu",
     "Joghurt",
     "Rotkraut"
+  ],
+  "categories": [
+    "lunch"
   ],
   "pdf": "Veganer Döner Teller.pdf",
   "image": "thumbnail.webp"

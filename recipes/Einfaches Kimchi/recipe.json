@@ -7,6 +7,10 @@
     "Chili",
     "Asiatisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Kimchi.pdf",
   "image": "thumbnail.webp"
 }

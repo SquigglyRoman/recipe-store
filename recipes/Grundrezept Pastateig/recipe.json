@@ -6,6 +6,10 @@
     "Nudeln",
     "Vegan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Pastateig.pdf",
   "image": "thumbnail.webp"
 }

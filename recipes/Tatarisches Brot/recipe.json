@@ -1,12 +1,14 @@
 {
   "name": "Tatarisches Brot",
   "tags": [
-    "Abendessen",
     "Brot",
     "Teig",
     "Mehl",
     "Füllung",
     "Russisch"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Tatarisches Brot.pdf",
   "image": "thumbnail.webp"

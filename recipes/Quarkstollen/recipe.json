@@ -1,11 +1,13 @@
 {
   "name": "Quarkstollen",
   "tags": [
-    "Nachtisch",
     "Weihnachten",
     "Stollen",
     "Zucker",
     "Schokolade"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "PXL_20241116_090027841.pdf",
   "image": "thumbnail.webp"

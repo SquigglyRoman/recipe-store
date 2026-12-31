@@ -1,13 +1,15 @@
 {
   "name": "Vanilletorte und Dekoration",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Grundrezept",
     "Basis",
     "Komplex",
     "Torte",
     "Fondant"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Tortenbackkurs_20260125.pdf",
   "image": "thumbnail.webp"

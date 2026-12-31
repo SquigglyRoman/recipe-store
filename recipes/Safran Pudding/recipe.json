@@ -3,9 +3,11 @@
   "tags": [
     "Indisch",
     "Kochkurs",
-    "Nachtisch",
     "Joghurt",
     "Süß"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Safran Creme Nachspeise.pdf",
   "image": "thumbnail.webp"

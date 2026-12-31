@@ -2,7 +2,6 @@
   "name": "Biang Biang Nudeln",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Vegan",
     "Nudeln",
     "Chinesisch",
@@ -10,6 +9,10 @@
     "Handpulled",
     "Mehl",
     "Basis"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "IngredientsBiang.pdf",
   "image": "thumbnail.webp"

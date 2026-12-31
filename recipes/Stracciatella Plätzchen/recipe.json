@@ -1,10 +1,12 @@
 {
   "name": "Stracciatella Plätzchen",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Schnell",
     "Weihnachten"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Stracciatella-Plätzchen – so einfach & lecker _ Einfach Backen.pdf",
   "image": "thumbnail.webp"

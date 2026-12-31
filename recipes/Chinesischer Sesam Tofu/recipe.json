@@ -11,6 +11,10 @@
     "Sichuan Pfeffer",
     "Chinesisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "SesameTofu.pdf",
   "image": "thumbnail.webp"
 }

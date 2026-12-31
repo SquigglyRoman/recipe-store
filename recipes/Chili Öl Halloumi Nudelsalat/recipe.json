@@ -1,13 +1,15 @@
 {
   "name": "Chili Öl Halloumi Nudelsalat",
   "tags": [
-    "Abendessen",
     "Chili Öl",
     "Käse",
     "Salat",
     "Parmesan",
     "Nudeln",
     "Joghurt"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "ChiliÖlNudelsalat.pdf",
   "image": "thumbnail.webp"

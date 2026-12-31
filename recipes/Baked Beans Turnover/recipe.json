@@ -1,11 +1,13 @@
 {
   "name": "Baked Beans Turnover",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Herzhaft",
     "Bohnen",
     "Schnell"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "2024_10_27 14_31 Office Lens (1).pdf",
   "image": "thumbnail.webp"

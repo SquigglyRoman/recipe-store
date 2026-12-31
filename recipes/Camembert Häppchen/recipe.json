@@ -9,6 +9,9 @@
     "Süß",
     "Herzhaft"
   ],
+  "categories": [
+    "dinner"
+  ],
   "pdf": "Blätterteig-Häppchen mit Camembert - rezept_blaetterteig-haeppchen-camembert.pdf",
   "image": "thumbnail.webp"
 }

@@ -2,10 +2,13 @@
   "name": "Modern Sushi - Kochkurs",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Japanisch",
     "Fisch",
     "Reis"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Rezept20004500.pdf",
   "image": "thumbnail.webp"

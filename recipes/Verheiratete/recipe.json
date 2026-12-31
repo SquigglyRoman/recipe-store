@@ -10,6 +10,10 @@
     "Kohl",
     "Saarland"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Chefkoch Rezept_ Verheiratete von Alexiel.pdf",
   "image": "thumbnail.webp"
 }

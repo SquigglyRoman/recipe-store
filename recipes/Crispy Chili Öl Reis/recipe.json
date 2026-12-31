@@ -1,12 +1,14 @@
 {
   "name": "Crispy Chili Öl Reis",
   "tags": [
-    "Frühstück",
     "Vegan",
     "Reis",
     "Herzhaft",
     "Gemüse",
     "Chili"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Crispy Chili Oil Reis.pdf",
   "image": "thumbnail.webp"

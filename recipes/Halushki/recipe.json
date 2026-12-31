@@ -7,6 +7,10 @@
     "Nudeln",
     "Teig"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Halushki Recipe (Traditional Ukrainian Dumplings) - Momsdish.pdf",
   "image": "thumbnail.webp"
 }

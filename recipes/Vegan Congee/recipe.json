@@ -2,11 +2,13 @@
   "name": "Vegan Congee",
   "tags": [
     "Vegan",
-    "Frühstück",
     "Reis",
     "Herzhaft",
     "Chili",
     "Chinesisch"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Vegan Congee (Instant Pot option) - Evergreen Kitchen.pdf",
   "image": "thumbnail.webp"

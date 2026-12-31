@@ -8,6 +8,10 @@
     "Mango",
     "Thai"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Mango Curry.pdf",
   "image": "thumbnail.webp"
 }

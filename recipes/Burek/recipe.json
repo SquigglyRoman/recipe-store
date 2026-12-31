@@ -1,11 +1,13 @@
 {
   "name": "Burek",
   "tags": [
-    "Abendessen",
     "Teig",
     "Kroatisch",
     "Käse",
     "Brot"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Burek.pdf",
   "image": "thumbnail.webp"

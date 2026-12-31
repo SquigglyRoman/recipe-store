@@ -6,6 +6,10 @@
     "Salat",
     "Tee"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Burmese-Style Tea Leaf Salad.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,9 +1,11 @@
 {
   "name": "Grundrezept Pfannenkuchen Julia",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Süß"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Pancakes.pdf",
   "image": "thumbnail.webp"

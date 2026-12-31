@@ -9,6 +9,10 @@
     "Asiatisch",
     "Japanisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "SesamDressing.pdf",
   "image": "thumbnail.webp"
 }

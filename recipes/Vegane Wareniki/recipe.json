@@ -8,6 +8,10 @@
     "Ukrainisch",
     "Polnisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Wareniki.pdf",
   "image": "thumbnail.webp"
 }

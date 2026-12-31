@@ -2,7 +2,6 @@
   "name": "Kundjumi",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Vegan",
     "Russisch",
     "Wareniki",
@@ -11,6 +10,10 @@
     "Karotten",
     "Zwiebeln",
     "Pelmeni"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Kundjumi.pdf",
   "image": "thumbnail.webp"

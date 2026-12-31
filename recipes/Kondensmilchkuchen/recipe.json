@@ -1,10 +1,12 @@
 {
   "name": "Kondensmilchkuchen",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Schnell",
     "Kondensmilch"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Condensed Milk Cake. Just stir and bake! - Rock Recipes.pdf",
   "image": "thumbnail.webp"

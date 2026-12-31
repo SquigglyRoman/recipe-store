@@ -1,12 +1,15 @@
 {
   "name": "Kimchi Reis",
   "tags": [
-    "Abendessen",
     "Hauptgang",
     "Reis",
     "Asiatisch",
     "Koreanisch",
     "Kimchi"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Kimchi Reis.pdf",
   "image": "thumbnail.webp"

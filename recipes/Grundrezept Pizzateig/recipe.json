@@ -2,9 +2,12 @@
   "name": "Grundrezept Pizzateig",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Pizza",
     "Mehl"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Pizzateig.pdf",
   "image": "thumbnail.webp"

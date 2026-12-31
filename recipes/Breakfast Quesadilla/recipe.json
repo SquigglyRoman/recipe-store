@@ -1,10 +1,12 @@
 {
   "name": "Breakfast Quesadilla",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Herzhaft",
     "Mexikanisch"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Quesadilla.pdf",
   "image": "thumbnail.webp"

@@ -9,6 +9,10 @@
     "Reis",
     "Nudeln"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "CHINESE TOMATO EGGS.pdf",
   "image": "thumbnail.webp"
 }

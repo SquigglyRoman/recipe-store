@@ -7,6 +7,10 @@
     "Parmesan",
     "Sahne"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Zitronennudeln.pdf",
   "image": "thumbnail.webp"
 }

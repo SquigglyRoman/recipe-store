@@ -9,6 +9,10 @@
     "Spinat",
     "Kochkurs"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Dal mit Spinat.pdf",
   "image": "thumbnail.webp"
 }

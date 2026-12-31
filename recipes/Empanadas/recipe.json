@@ -1,11 +1,13 @@
 {
   "name": "Empanadas",
   "tags": [
-    "Abendessen",
     "Teigtaschen",
     "Spanisch",
     "Gemüse",
     "Vegan"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Online BakeNight CLASSIC Empanadas.pdf",
   "image": "thumbnail.webp"

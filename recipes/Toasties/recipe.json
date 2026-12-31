@@ -1,10 +1,12 @@
 {
   "name": "Toasties",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Herzhaft",
     "Eier"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Toasties.pdf",
   "image": "thumbnail.webp"

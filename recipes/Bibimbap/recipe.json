@@ -8,6 +8,10 @@
     "Chili",
     "Vegan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Bimbimbap.pdf",
   "image": "thumbnail.webp"
 }

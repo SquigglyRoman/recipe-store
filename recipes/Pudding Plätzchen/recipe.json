@@ -1,13 +1,15 @@
 {
   "name": "Pudding Plätzchen",
   "tags": [
-    "Nachtisch",
     "Schnell",
     "Süß",
     "Vegan",
     "Pudding",
     "Vanille",
     "Weihnachten"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Puddingplätzchen – dein neues Lieblings-Rezept! _ Einfach Backen.pdf",
   "image": "thumbnail.webp"

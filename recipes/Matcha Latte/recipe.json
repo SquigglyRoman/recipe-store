@@ -6,6 +6,9 @@
     "Tee",
     "Milch"
   ],
+  "categories": [
+    "dessert"
+  ],
   "pdf": "MatchaLatte.pdf",
   "image": "thumbnail.webp"
 }

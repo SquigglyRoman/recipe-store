@@ -8,6 +8,10 @@
     "Indisch",
     "Cashews"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "ButterChicken.pdf",
   "image": "thumbnail.webp"
 }

@@ -12,6 +12,10 @@
     "Heftig",
     "Käse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Schnitzery Bowl.pdf",
   "image": "thumbnail.webp"
 }

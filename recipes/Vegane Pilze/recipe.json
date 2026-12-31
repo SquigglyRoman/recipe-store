@@ -2,11 +2,14 @@
   "name": "Vegane Pilze",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Pilze",
     "Vegan",
     "Schnell",
     "Cremig"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "VeganePilze.pdf",
   "image": "thumbnail.webp"

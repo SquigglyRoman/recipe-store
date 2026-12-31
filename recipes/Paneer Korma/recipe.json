@@ -11,6 +11,10 @@
     "Gemüse",
     "Kochkurs"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Paneer Korma.pdf",
   "image": "thumbnail.webp"
 }

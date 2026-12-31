@@ -1,11 +1,13 @@
 {
   "name": "Kimchi Thunfisch Sandwich",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Kimchi",
     "Fisch",
     "Käse"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "TunaMelt.pdf",
   "image": "thumbnail.webp"

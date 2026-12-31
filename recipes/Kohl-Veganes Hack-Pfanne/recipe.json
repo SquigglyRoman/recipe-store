@@ -7,6 +7,10 @@
     "Kohl",
     "Buldak"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Kohl.pdf",
   "image": "thumbnail.webp"
 }

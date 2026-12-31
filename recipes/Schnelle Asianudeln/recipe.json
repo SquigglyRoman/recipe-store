@@ -8,6 +8,10 @@
     "Gemüse",
     "Sojasauce"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Asianudeln.pdf",
   "image": "thumbnail.webp"
 }

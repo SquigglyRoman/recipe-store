@@ -1,11 +1,13 @@
 {
   "name": "Erdbeer Cookies",
   "tags": [
-    "Nachtisch",
     "Kekse",
     "Süß",
     "Erdbeeren",
     "Vegan"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "StrawberryCookies.pdf",
   "image": "thumbnail.webp"

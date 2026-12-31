@@ -1,13 +1,15 @@
 {
   "name": "Crispy Rice Salat",
   "tags": [
-    "Abendessen",
     "Huhn",
     "Avocado",
     "Edamame",
     "Sweet Chilli",
     "Vegan",
     "Schnell"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "CRISPY RICE SALAD WITH CREAMY SWEET CHILLI DRESSING.pdf",
   "image": "thumbnail.webp"

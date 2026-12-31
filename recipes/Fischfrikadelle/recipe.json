@@ -5,6 +5,10 @@
     "Fisch",
     "Frikadelle"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Fischfrikadelle.pdf",
   "image": "thumbnail.webp"
 }

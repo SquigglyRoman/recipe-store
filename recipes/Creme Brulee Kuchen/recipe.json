@@ -1,11 +1,13 @@
 {
   "name": "Creme Brulee Kuchen",
   "tags": [
-    "Nachtisch",
     "Flambiert",
     "Kuchen",
     "Mürbeteig",
     "Zimt"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "CremeBruleeKuchen.pdf",
   "image": "thumbnail.webp"

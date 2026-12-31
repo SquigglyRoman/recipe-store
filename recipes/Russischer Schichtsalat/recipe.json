@@ -1,10 +1,12 @@
 {
   "name": "Russischer Schichtsalat",
   "tags": [
-    "Abendessen",
     "Salat",
     "Mayonnaise",
     "Russisch"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Schichtsalat.pdf",
   "image": "thumbnail.webp"

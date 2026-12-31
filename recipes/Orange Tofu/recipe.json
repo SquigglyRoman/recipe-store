@@ -8,6 +8,10 @@
     "Chinesisch",
     "Asiatisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "OrangeTofu.pdf",
   "image": "thumbnail.webp"
 }

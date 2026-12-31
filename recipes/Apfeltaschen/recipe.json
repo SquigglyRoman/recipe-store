@@ -1,10 +1,12 @@
 {
   "name": "Apfeltaschen",
   "tags": [
-    "Frühstück",
     "Vegetarisch",
     "Apfel",
     "Blätterteig"
+  ],
+  "categories": [
+    "breakfast"
   ],
   "pdf": "Apfeltasche.pdf",
   "image": "thumbnail.webp"

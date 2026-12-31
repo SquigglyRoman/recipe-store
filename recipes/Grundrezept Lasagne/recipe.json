@@ -7,6 +7,10 @@
     "Italienisch",
     "Tomaten"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Lasagne.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,12 +1,14 @@
 {
   "name": "Sushi",
   "tags": [
-    "Mittagessen",
-    "Abendessen",
     "Japanisch",
     "Asiatisch",
     "Reis",
     "Fisch"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Sushi.pdf",
   "image": "thumbnail.webp"

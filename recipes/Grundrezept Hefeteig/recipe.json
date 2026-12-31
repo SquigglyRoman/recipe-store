@@ -3,8 +3,10 @@
   "tags": [
     "Grundrezept",
     "Süß",
-    "Nachtisch",
     "Hefe"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "HefeteigChefkochRegina.pdf",
   "image": "thumbnail.webp"

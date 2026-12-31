@@ -7,6 +7,10 @@
     "Chinesisch",
     "Sichuan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Dan Dan Noodles.pdf",
   "image": "thumbnail.webp"
 }

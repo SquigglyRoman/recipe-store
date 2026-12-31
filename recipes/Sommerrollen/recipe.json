@@ -7,6 +7,10 @@
     "Vietnamesisch",
     "Minze"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Sommerrollen.pdf",
   "image": "thumbnail.webp"
 }

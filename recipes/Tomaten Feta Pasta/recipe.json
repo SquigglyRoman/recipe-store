@@ -6,6 +6,10 @@
     "Tomaten",
     "Schnell"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "FetaPasta.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,11 +1,13 @@
 {
   "name": "Croissant Sauerteig Brot",
   "tags": [
-    "Abendessen",
     "Brot",
     "Sauerteig",
     "Butter",
     "Langsam"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Croissant Sourdough Bread.pdf",
   "image": "thumbnail.webp"

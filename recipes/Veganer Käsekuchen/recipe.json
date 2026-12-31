@@ -1,10 +1,12 @@
 {
   "name": "Veganer Käsekuchen",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Kuchen",
     "Vegan"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "VeganerKäsekuchen.pdf",
   "image": "thumbnail.webp"

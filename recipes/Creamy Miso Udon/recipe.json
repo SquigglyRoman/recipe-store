@@ -2,13 +2,16 @@
   "name": "Creamy Miso Udon",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Schnell",
     "Nudeln",
     "Japanisch",
     "Miso",
     "Japan",
     "Sahne"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Creamy Miso Udon - Bites of Beri.pdf",
   "image": "thumbnail.webp"

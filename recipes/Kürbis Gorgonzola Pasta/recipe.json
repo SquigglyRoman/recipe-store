@@ -7,6 +7,10 @@
     "Schnell",
     "Käse"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Kürbis Gorgonzola Nudeln.pdf",
   "image": "thumbnail.webp"
 }

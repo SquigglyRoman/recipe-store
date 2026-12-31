@@ -2,11 +2,14 @@
   "name": "Piraschki",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Frittiert",
     "Russisch",
     "Kartoffeln",
     "Hefe"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Chefkoch Rezept_ Russische Piraschki von Alir.pdf",
   "image": "thumbnail.webp"

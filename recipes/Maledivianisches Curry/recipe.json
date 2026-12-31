@@ -2,13 +2,16 @@
   "name": "Maledivianisches Curry",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Suppe",
     "Vegan",
     "Schnell",
     "Bohnen",
     "Thunfisch",
     "Tomate"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Baked Bean Curry _ Lonumedhu.pdf",
   "image": "thumbnail.webp"

@@ -3,15 +3,18 @@
   "tags": [
     "Hauptgang",
     "Vegan",
-    "Abendessen",
     "Süß",
-    "Nachtisch",
     "Kochkurs",
     "Kohlrabi",
     "Apfel",
     "Karotten",
     "Süßkartoffel",
     "Spinat"
+  ],
+  "categories": [
+    "lunch",
+    "dinner",
+    "dessert"
   ],
   "pdf": "Menufaktur_20260307",
   "image": "thumbnail.webp"

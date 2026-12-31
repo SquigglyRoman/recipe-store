@@ -7,6 +7,10 @@
     "Chili",
     "Asiatisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "KFC.pdf",
   "image": "thumbnail.webp"
 }

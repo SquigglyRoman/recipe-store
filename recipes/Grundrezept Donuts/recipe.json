@@ -1,10 +1,12 @@
 {
   "name": "Grundrezept Donuts",
   "tags": [
-    "Nachttisch",
     "Süß",
     "Hefe",
     "Amerikanisch"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Donuts.pdf",
   "image": "thumbnail.webp"

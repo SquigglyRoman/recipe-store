@@ -1,11 +1,13 @@
 {
   "name": "Funtchosa",
   "tags": [
-    "Abendessen",
     "Salat",
     "Asiatisch",
     "Russisch",
     "Glasnudeln"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "Funtchosa.pdf",
   "image": "thumbnail.webp"

@@ -1,11 +1,13 @@
 {
   "name": "Einfaches Tiramisu",
   "tags": [
-    "Nachttisch",
     "Süß",
     "Russisch",
     "Italiensch",
     "Gezuckerte Kondensmilch"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Tiramisu.pdf",
   "image": "thumbnail.webp"

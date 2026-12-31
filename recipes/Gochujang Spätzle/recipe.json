@@ -8,6 +8,10 @@
     "Chili",
     "Asiatisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Gochujang Spätzle.pdf",
   "image": "thumbnail.webp"
 }

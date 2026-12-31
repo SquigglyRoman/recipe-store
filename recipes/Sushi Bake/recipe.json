@@ -1,11 +1,13 @@
 {
   "name": "Sushi Bake",
   "tags": [
-    "Abendessen",
     "Nori",
     "Lachs",
     "Reis",
     "Schnell"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "SushiBake.pdf",
   "image": "thumbnail.webp"

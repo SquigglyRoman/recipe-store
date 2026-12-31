@@ -6,6 +6,10 @@
     "Brokkoli",
     "Trauben"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Brokkolisalat.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,11 +1,14 @@
 {
   "name": "Grundrezept Gebratener Reis",
   "tags": [
-    "Abendessen",
     "Hauptgang",
     "Reis",
     "Asiatisch",
     "Grundrezept"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "FriedRice.pdf",
   "image": "thumbnail.webp"

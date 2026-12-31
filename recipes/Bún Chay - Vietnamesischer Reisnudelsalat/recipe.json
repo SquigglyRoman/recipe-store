@@ -7,6 +7,10 @@
     "Fischsauce",
     "Vietnamesisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Reisnudelsalat.pdf",
   "image": "thumbnail.webp"
 }

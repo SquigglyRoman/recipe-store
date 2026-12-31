@@ -6,6 +6,10 @@
     "Hauptgang",
     "Arabisch"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "Falafel.pdf",
   "image": "thumbnail.webp"
 }

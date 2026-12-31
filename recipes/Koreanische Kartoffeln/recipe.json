@@ -7,6 +7,10 @@
     "Asiatisch",
     "Vegan"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "KoreanPotatoes.pdf",
   "image": "thumbnail.webp"
 }

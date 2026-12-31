@@ -2,7 +2,6 @@
   "name": "Butternuss Tofu Lasagne",
   "tags": [
     "Hauptgang",
-    "Abendessen",
     "Vegan",
     "Nudeln",
     "Kürbis",
@@ -11,6 +10,10 @@
     "Tofu",
     "Rosmarin",
     "Zwiebeln"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
   ],
   "pdf": "Vegan Butternut Squash Lasagna with Caramelized Onions and Rosemary - Wandering Chickpea.pdf",
   "image": "thumbnail.webp"

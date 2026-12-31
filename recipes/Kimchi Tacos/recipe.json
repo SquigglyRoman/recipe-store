@@ -1,11 +1,13 @@
 {
   "name": "Kimchi Tacos",
   "tags": [
-    "Abendessen",
     "Schnell",
     "Kimchi",
     "Tacos",
     "Kichererbsen"
+  ],
+  "categories": [
+    "dinner"
   ],
   "pdf": "KimchiTacos.pdf",
   "image": "thumbnail.webp"

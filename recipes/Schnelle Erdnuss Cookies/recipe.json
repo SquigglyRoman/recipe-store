@@ -1,12 +1,14 @@
 {
   "name": "Schnelle Erdnuss Cookies",
   "tags": [
-    "Nachtisch",
     "Süß",
     "Kekse",
     "Amerikanisch",
     "Erdnussbutter",
     "Schnell"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Erdnusskekse.pdf",
   "image": "thumbnail.webp"

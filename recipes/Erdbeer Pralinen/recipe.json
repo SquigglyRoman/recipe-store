@@ -2,11 +2,13 @@
   "name": "Erdbeer Pralinen",
   "tags": [
     "Süß",
-    "Nachtisch",
     "Pralinen",
     "Schokolade",
     "Erdbeere",
     "Waffel"
+  ],
+  "categories": [
+    "dessert"
   ],
   "pdf": "Ruby-Erdbeer-Pralinen.pdf",
   "image": "thumbnail.webp"

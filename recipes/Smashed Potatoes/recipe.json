@@ -6,6 +6,10 @@
     "Amerikanisch",
     "Knusprig"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "KartoffelZerdruckt.pdf",
   "image": "thumbnail.webp"
 }

@@ -7,6 +7,10 @@
     "Thailändisch",
     "Basilikum"
   ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
   "pdf": "ThaiNoodles.pdf",
   "image": "thumbnail.webp"
 }
