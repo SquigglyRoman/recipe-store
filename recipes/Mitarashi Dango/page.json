@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "30 Minuten",
+    "428 kcal",
+    "1mal1japan.de"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{100 g} Klebreismehl",
+        "{100 g} Reismehl",
+        "{175 ml} Wasser",
+        "{2 l} Wasser zum Kochen",
+        "Eiskaltes Wasser zum Abschrecken"
+      ]
+    },
+    {
+      "title": "Für die Mitarashi Sauce",
+      "items": [
+        "{4 tbsp} Zucker",
+        "{2 tbsp} Sojasauce",
+        "{2 tbsp} Mirin",
+        "{150 ml} Wasser",
+        "{2 tbsp} Katakuriko (Kartoffelstärke)"
+      ]
+    },
+    {
+      "title": "Außerdem",
+      "items": [
+        "{4} Stück Spieße"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Zutaten bereitlegen",
+      "text": [
+        "Zutaten für die selbstgemachten Mitarashi Dango bereitlegen."
+      ]
+    },
+    {
+      "title": "Teig herstellen",
+      "text": [
+        "Klebreismehl {+100 g} und Reismehl {+100 g} in einer Schüssel verrühren. Nach und nach das Wasser {+175 ml} zur Mehlmischung geben und mit den Händen zu einem festen Teig verarbeiten."
+      ]
+    },
+    {
+      "title": "Kugeln formen",
+      "text": [
+        "Den Teig mit einem Messer halbieren, jede Hälfte halbieren und dann wiederum dritteln – den Teig also in {12} gleich große Teile zerteilen. Jedes Teigstückchen zwischen den Handflächen zu schönen Kugeln formen. So entstehen {12} gleich große Kugeln."
+      ]
+    },
+    {
+      "title": "Kugeln kochen",
+      "text": [
+        "In einem großen Topf {2 l} Wasser zum Kochen bringen, den Herd dann auf mittlere Hitze stellen. Alle {12} Kugeln in das kochende Wasser geben und für 5 Minuten kochen lassen, sodass jede Kugel an die Wasseroberfläche aufgestiegen ist."
+      ]
+    },
+    {
+      "title": "Abschrecken",
+      "text": [
+        "In der Zwischenzeit eine Schüssel mit eiskaltem Wasser bereitstellen. Dann die Kugeln mit einem Schaumlöffel oder einem Sieb aus dem Wasser heben und in das vorbereitete kalte Wasser geben. Kurz abschrecken und dann auf Küchenpapier abtropfen lassen."
+      ]
+    },
+    {
+      "title": "Sauce kochen",
+      "text": [
+        "Für die Mitarashi Sauce alle Zutaten in einem kleineren Topf verrühren (Tipp: etwas Wasser übriglassen und darin die Stärke auflösen, bevor du sie in den Topf hinzufügst) und bei mittlerer Hitze unter Rühren aufkochen. Die Sauce wird nach und nach (circa 3 Minuten) eindicken und eine appetitliche Farbe bekommen. Die Hitze abschalten und die Sauce zum Servieren bereitstellen."
+      ]
+    },
+    {
+      "title": "Aufspießen",
+      "text": [
+        "Jeweils 3 Reiskugeln auf einen Spieß stecken."
+      ]
+    },
+    {
+      "title": "Anbraten und servieren",
+      "text": [
+        "Eine beschichtete Pfanne, in die die Spieße hineinpassen, bei starker Hitze ohne Öl erwärmen. Dann die Spieße darin für 5 bis 10 Minuten von allen Seiten leicht bräunen lassen. Die Dango Spieße auf einem Teller servieren und mit der Mitarashi Sauce garnieren."
+      ]
+    },
+    {
+      "title": "Genießen",
+      "text": [
+        "Die Mitarashi Dango am besten direkt verzehren. Fertig – Itadakimasu!"
+      ]
+    }
+  ]
+}
