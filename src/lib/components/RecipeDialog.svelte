@@ -7,7 +7,7 @@
 	import { fileUrl } from '../urls';
 	import Modal from './Modal.svelte';
 
-	const SUGGESTED_TAGS = ['Hauptgang', 'Vegan', 'Süß', 'Nudeln', 'Schnell'];
+	const SUGGESTED_TAGS = ['Vegan', 'Süß', 'Nudeln', 'Schnell'];
 
 	let {
 		token,
