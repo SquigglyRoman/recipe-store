@@ -239,12 +239,22 @@ export async function loadRecipePage(
 	return { recipe, page: await response.json() };
 }
 
+const unlessMissing = <T>(request: Promise<T>): Promise<T | undefined> =>
+	request.catch((error) => {
+		if (error instanceof GitHubError && error.status === 404) return undefined;
+		throw error;
+	});
+
+/** The recipe a draft belongs to and its page, if it has one; undefined if the recipe was deleted. */
+export async function loadDraftRecipe(token: string, id: string) {
+	const [recipe, page] = await Promise.all([
+		unlessMissing(readRecipe(token, id, DATA_REF)),
+		unlessMissing(readText(token, recipePath(id, PAGE_FILE), DATA_REF))
+	]);
+	return recipe && { recipe, page: page ? (JSON.parse(page) as RecipePage) : undefined };
+}
+
 /** The hand-typed text of a recipe, empty if it has none. */
 export async function loadText(token: string, id: string): Promise<string> {
-	try {
-		return await readText(token, recipePath(id, TEXT_FILE), DATA_REF);
-	} catch (error) {
-		if (error instanceof GitHubError && error.status === 404) return '';
-		throw error;
-	}
+	return (await unlessMissing(readText(token, recipePath(id, TEXT_FILE), DATA_REF))) ?? '';
 }

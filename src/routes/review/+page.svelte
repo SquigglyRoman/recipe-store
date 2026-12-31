@@ -7,10 +7,9 @@
 	import PageEditor from '../../lib/components/PageEditor.svelte';
 	import SourceButton from '../../lib/components/SourceButton.svelte';
 	import { cleanCategories } from '../../lib/models';
-	import { discardDraft, loadDrafts, loadRecipePage, publishDraft, type PageInput, type PendingDraft } from '../../lib/pageStore';
+	import { discardDraft, loadDraftRecipe, loadDrafts, publishDraft, type PageInput, type PendingDraft } from '../../lib/pageStore';
 	import type { RecipePage } from '../../lib/recipePage';
-	import { loadRecipes } from '../../lib/recipeStore';
-	import { editorToken, publishedRecipes } from '../../lib/session';
+	import { editorToken } from '../../lib/session';
 	import { draftFileUrl, fileUrl } from '../../lib/urls';
 	import type { Recipe } from '../../lib/models';
 
@@ -37,13 +36,11 @@
 			}
 			const { recipe: recipeId } = found.job;
 			if (recipeId) {
-				const recipe = (await loadRecipes(token)).find((other) => other.id === recipeId);
-				if (!recipe) {
+				existing = await loadDraftRecipe(token, recipeId);
+				if (!existing) {
 					error = 'The recipe of this draft was deleted. Discard the draft in the recipe list.';
 					return;
 				}
-				const page = recipe.hasPage ? (await loadRecipePage(token, recipeId, publishedRecipes)).page : undefined;
-				existing = { recipe, page };
 			}
 			pending = found;
 			if (!existing?.page) reviewed = found.draft.page;
