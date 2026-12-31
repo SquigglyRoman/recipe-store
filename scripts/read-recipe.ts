@@ -4,7 +4,7 @@
 //   node scripts/read-recipe.ts --recipe <id>...    existing recipes, as new drafts
 //   node scripts/read-recipe.ts --fail <draft id>   records that the run failed
 //
-// DATA_DIR is the checkout (default: data). CLAUDE_MODEL picks a model, CHROME a browser.
+// DATA_DIR is the checkout (default: data). CLAUDE_MODEL overrides the model (default: sonnet), CHROME a browser.
 import { execFileSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
@@ -203,7 +203,7 @@ async function askClaude(work: string, images: string[]): Promise<Result> {
 				[
 					'-p', '--restricted', '--strict-mcp-config', '--no-session-persistence',
 					'--tools', 'Read,Write', '--allowedTools', 'Read,Write', '--permission-mode', 'acceptEdits',
-					...(process.env.CLAUDE_MODEL ? ['--model', process.env.CLAUDE_MODEL] : [])
+					'--model', process.env.CLAUDE_MODEL || 'sonnet'
 				],
 				{ cwd: work, input: prompt + retry, timeout: 900_000 }
 			);

@@ -5,6 +5,7 @@ import {
 	scalableAmount,
 	stepFactor,
 	yieldLabel,
+	writtenSystem,
 	type Amount,
 	type Scale
 } from './amounts';
@@ -66,6 +67,11 @@ describe('scaling and units', () => {
 		expect(show('{350 °F}', { system: 'metric' })).toBe('177 °C');
 	});
 
+	it('leaves a Tasse alone in both systems', () => {
+		expect(show('{2 cup}', { system: 'metric', language: 'de' })).toBe('2 Tassen');
+		expect(show('{1 cup}', { system: 'imperial', language: 'de' })).toBe('1 Tasse');
+	});
+
 	it('uses one unit for both ends of a range', () => {
 		expect(show('{300-500 g}', { system: 'imperial' })).toBe('⅔–1 lb');
 	});
@@ -78,6 +84,16 @@ describe('scalableAmount', () => {
 		expect(scalableAmount('{1/3 cup} + {2 tbsp} sesame oil')).toBeNull();
 		expect(scalableAmount('{2 tbsp} malt vinegar / {1.5 tbsp} white vinegar')?.values).toEqual([2]);
 		expect(scalableAmount('{1} onion, {=2 cm} dice')?.values).toEqual([1]);
+	});
+});
+
+describe('writtenSystem', () => {
+	it('names the system of the source, mixed units included', () => {
+		expect(writtenSystem(['{1 cup} Mehl', '{150 g} Margarine', '{=200 °C}'], 'de')).toBe('metric');
+		expect(writtenSystem(['{1 cup} flour', '{=350 °F}'], 'en')).toBe('imperial');
+		expect(writtenSystem(['{2 cup} flour'], 'en')).toBe('imperial');
+		expect(writtenSystem(['{1 tbsp} oil', 'Salz'], 'de')).toBe('metric');
+		expect(writtenSystem(['{2 cup} Mehl'], 'de')).toBe('metric');
 	});
 });
 

@@ -75,9 +75,26 @@ export function scalableAmount(line: string): Amount | null {
 	return alternatives ? scaling[0] : null;
 }
 
+/** A "Tasse" is a kitchen measure of its own: it belongs to neither system and is never converted. */
+const isTasse = (unit: Unit | undefined, language: Language) => unit === 'cup' && language === 'de';
+
+/**
+ * Which system the amounts are in as written, to mark it on the switch. A cup next to metric units is
+ * a kitchen measure in a metric recipe, so only ounces, pounds, °F and inches speak against those.
+ */
+export function writtenSystem(lines: string[], language: Language): 'metric' | 'imperial' {
+	const units = lines.flatMap(parseSegments).flatMap((s) => (typeof s !== 'string' && s.unit ? [s.unit] : []));
+	const count = (...of: Unit[]) => units.filter((unit) => of.includes(unit)).length;
+	const metric = count('g', 'kg', 'ml', 'l', '°C', 'cm');
+	const imperial = count('oz', 'lb', '°F', 'in');
+	const cups = isTasse('cup', language) ? 0 : count('cup');
+	return imperial > metric || (!metric && cups > 0) ? 'imperial' : 'metric';
+}
+
 const CUP_ML = 236.588;
 
-function convert(value: number, unit: Unit | undefined, system: System): [number, Unit | undefined] {
+function convert(value: number, unit: Unit | undefined, system: System, language: Language): [number, Unit | undefined] {
+	if (isTasse(unit, language)) return [value, unit];
 	if (system === 'imperial') {
 		if (unit === 'g' || unit === 'kg') {
 			const grams = unit === 'kg' ? value * 1000 : value;
@@ -154,14 +171,14 @@ export interface Measured {
 }
 
 /** The amount's numbers after scaling and conversion, unrounded. */
-export function measure(amount: Amount, scale: Pick<Scale, 'factor' | 'system'>): Measured {
+export function measure(amount: Amount, scale: Pick<Scale, 'factor' | 'system' | 'language'>): Measured {
 	const factor = amount.kind === 'fixed' ? 1 : scale.factor;
 	// The larger end of a range decides the unit for both.
-	const [, unit] = convert(amount.values.at(-1)! * factor, amount.unit, scale.system);
+	const [, unit] = convert(amount.values.at(-1)! * factor, amount.unit, scale.system, scale.language);
 	const values = amount.values.map((value) => {
-		const [converted, own] = convert(value * factor, amount.unit, scale.system);
+		const [converted, own] = convert(value * factor, amount.unit, scale.system, scale.language);
 		if (own === unit) return converted;
-		const [perUnit] = convert(amount.values.at(-1)! * factor, amount.unit, scale.system);
+		const [perUnit] = convert(amount.values.at(-1)! * factor, amount.unit, scale.system, scale.language);
 		return (perUnit * value) / amount.values.at(-1)!;
 	});
 	return { values, unit };

@@ -2,9 +2,9 @@
 	import { asset } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import { measure, parseNumber, scalableAmount, stepFactor, unitLabel, yieldLabel, type Scale, type System } from '../amounts';
+	import { measure, parseNumber, scalableAmount, stepFactor, unitLabel, writtenSystem, yieldLabel, type Scale, type System } from '../amounts';
 	import type { Recipe } from '../models';
-	import type { RecipePage } from '../recipePage';
+	import { pageLines, type RecipePage } from '../recipePage';
 	import { fileUrl } from '../urls';
 	import AmountText from './AmountText.svelte';
 
@@ -21,6 +21,8 @@
 	let draft = $state('');
 	let tab = $state<'ingredients' | 'steps'>('steps');
 	const done = new SvelteSet<string>();
+	/** Marked on the switch: the chosen system, or else the one the source is written in. */
+	const marked = $derived(system ?? writtenSystem(pageLines(page), page.language));
 
 	const scale = $derived<Scale>({ factor, system, language: page.language });
 	const stepKey = (index: number) => `${index}:${page.steps[index].title}`;
@@ -51,7 +53,7 @@
 	/** The amount in the unit shown now, at the original yield. */
 	function original(line: string) {
 		const amount = scalableAmount(line)!;
-		const { values, unit } = measure(amount, { factor, system });
+		const { values, unit } = measure(amount, scale);
 		return { value: values.reduce((sum, v) => sum + v, 0) / values.length / factor, unit, amount };
 	}
 
@@ -103,7 +105,7 @@
 	</div>
 	<div class="flex overflow-hidden rounded-lg border border-stone-300">
 		{#each [['metric', 'Metric'], ['imperial', 'Imperial']] as const as [value, label] (value)}
-			<button type="button" aria-pressed={system === value} class={['min-h-11 cursor-pointer px-3.5 text-sm font-semibold', system === value ? 'bg-accent-600 text-accent-contrast' : 'bg-white']} onclick={() => changeSystem(value)}>{label}</button>
+			<button type="button" aria-pressed={marked === value} class={['min-h-11 cursor-pointer px-3.5 text-sm font-semibold', marked === value ? 'bg-accent-600 text-accent-contrast' : 'bg-white']} onclick={() => changeSystem(value)}>{label}</button>
 		{/each}
 	</div>
 </div>

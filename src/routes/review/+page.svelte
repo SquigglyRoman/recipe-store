@@ -38,7 +38,7 @@
 			if (recipeId) {
 				const recipe = (await loadRecipes(token)).find((other) => other.id === recipeId);
 				if (!recipe) {
-					error = 'The recipe of this draft was deleted. Remove the draft in the recipe list.';
+					error = 'The recipe of this draft was deleted. Discard the draft in the recipe list.';
 					return;
 				}
 				const page = recipe.hasPage ? (await loadRecipePage(token, recipeId, publishedRecipes)).page : undefined;

@@ -84,7 +84,7 @@
 							<button type="button" class="btn btn-secondary" onclick={onadd}>Fill in myself</button>
 						{/if}
 					{/if}
-					<button type="button" class="ml-auto cursor-pointer text-sm text-stone-500 hover:text-red-600" disabled={busy === draft.id} onclick={() => confirm('Remove this draft?') && act(draft.id, () => discardDraft(token, draft.id))}>Remove</button>
+					<button type="button" class="ml-auto cursor-pointer text-sm text-stone-500 hover:text-red-600" disabled={busy === draft.id} onclick={() => confirm(draft.job.recipe ? 'Discard this draft? The recipe itself is kept.' : 'Discard this draft?') && act(draft.id, () => discardDraft(token, draft.id))}>Discard draft</button>
 				</div>
 			</li>
 		{/each}
