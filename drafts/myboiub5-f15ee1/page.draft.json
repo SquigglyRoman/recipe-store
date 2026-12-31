@@ -1,0 +1,59 @@
+{
+  "name": "Eierkekse",
+  "tags": [
+    "Süß",
+    "Russisch",
+    "Kekse"
+  ],
+  "categories": [
+    "dessert"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "ingredients": [
+      {
+        "items": [
+          "{1 3/4 cup} Mehl (Tasse={=250 ml}.)",
+          "{1 cup} Zucker",
+          "{150 g} Margarine zum Backen",
+          "{3-4} Eier,(je mehr, desto luftiger)",
+          "Salz",
+          "Vanille nach Geschmack",
+          "{1} Pck. Backpulver"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Vorbereitung",
+        "text": [
+          "Eier {+3-4} mit Zucker {+1 cup} richtig schlagen, bis Schaum entsteht, Salz, Vanille dazu geben. Dann flüssige Margarine {+150 g}, und Mehl {+1 3/4 cup} mit Backpulver {+1}. Teig richtig mischen, Konsistenz - wie flüssiger Joghurt. Dann , löffelweise auf dem Backblech verteilen und bei {=200 °C} bis Gold backen, etwa 10 Minuten. Fertige Kekse zusammen kleben."
+        ]
+      },
+      {
+        "title": "Füllung",
+        "text": [
+          "dickflüssige Creme, gekochte Kondensmilch ( Сгущенка). Kann man auch Paradies Creme als Füllung nehmen. Schmeckt mit allem gut."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "The source is titled 'Печенье \"Айгуль\"'. The already known name 'Eierkekse' was kept."
+    },
+    {
+      "message": "The source says '200 Grad' without a scale; Celsius was assumed.",
+      "quote": "bei {=200 °C} bis Gold backen"
+    },
+    {
+      "message": "The filling is not in the ingredient list and the source gives no amounts for it.",
+      "quote": "dickflüssige Creme, gekochte Kondensmilch ( Сгущенка)."
+    }
+  ],
+  "images": [],
+  "previews": [
+    "preview-1.jpg"
+  ]
+}
