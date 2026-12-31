@@ -14,7 +14,7 @@ A static SvelteKit site hosted on GitHub Pages. There is no server: the reposito
 
 * `master` holds the code.
 * `data` is an orphan branch holding the recipes: one folder per recipe with `recipe.json`
-  (name, tags, file names), the PDF and optionally a thumbnail.
+  (name, tags, meal categories, file names), the PDF and optionally a thumbnail.
 * The recipe list is generated from `data` at build time. Signed-in users read the branch directly,
   so they see changes at once.
 * Each save is a single commit on `data`, followed by a `repository_dispatch` event that rebuilds

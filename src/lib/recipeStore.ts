@@ -1,10 +1,11 @@
 import { DATA_REF, OWNER, RECIPES_ROOT, REPO } from './config';
 import { github, GitHubError, repoPath } from './github';
-import { cleanTags, parseRecipe, type Recipe, type RecipeData } from './models';
+import { cleanCategories, cleanTags, parseRecipe, type Category, type Recipe, type RecipeData } from './models';
 
 export interface RecipeInput {
 	name: string;
 	tags: string[];
+	categories: Category[];
 }
 
 export interface RecipeFiles {
@@ -39,6 +40,7 @@ export function addRecipe(token: string, input: RecipeInput, files: RecipeFiles)
 		const data: RecipeData = {
 			name: input.name.trim(),
 			tags: cleanTags(input.tags),
+			categories: cleanCategories(input.categories),
 			pdf: pdfName(pdf),
 			image: image?.name
 		};
@@ -63,6 +65,7 @@ export function updateRecipe(
 			...current,
 			name: input.name.trim(),
 			tags: cleanTags(input.tags),
+			categories: cleanCategories(input.categories),
 			pdf: files.pdf ? pdfName(files.pdf) : current.pdf,
 			image: files.image ? files.image.name : current.image
 		};
@@ -141,8 +144,8 @@ function recipePath(folder: string, file: string): string {
 }
 
 function recipeJson(folder: string, data: RecipeData): Change {
-	const { name, tags, pdf, image, url } = data;
-	const content = JSON.stringify({ name, tags, pdf, image, url }, null, 2) + '\n';
+	const { name, tags, categories, pdf, image, url } = data;
+	const content = JSON.stringify({ name, tags, categories, pdf, image, url }, null, 2) + '\n';
 	return { path: recipePath(folder, 'recipe.json'), content };
 }
 

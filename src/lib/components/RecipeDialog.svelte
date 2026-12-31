@@ -2,12 +2,12 @@
 	import { asset } from '$app/paths';
 	import { onDestroy, untrack } from 'svelte';
 	import { shrinkImage } from '../images';
-	import { cleanTags, type Recipe } from '../models';
+	import { CATEGORIES, cleanTags, type Recipe } from '../models';
 	import { addRecipe, updateRecipe, type SaveResult } from '../recipeStore';
 	import { fileUrl } from '../urls';
 	import Modal from './Modal.svelte';
 
-	const SUGGESTED_TAGS = ['Hauptgang', 'Abendessen', 'Vegan', 'Süß', 'Nachtisch', 'Nudeln', 'Schnell'];
+	const SUGGESTED_TAGS = ['Hauptgang', 'Vegan', 'Süß', 'Nudeln', 'Schnell'];
 
 	let {
 		token,
@@ -26,6 +26,7 @@
 	const initial = untrack(() => recipe);
 	let name = $state(initial?.name ?? '');
 	let tags = $state(initial?.tags.join(', ') ?? '');
+	let categories = $state([...(initial?.categories ?? [])]);
 	let pdf = $state<File>();
 	let image = $state<File>();
 	let preview = $state(
@@ -61,14 +62,14 @@
 
 	async function submit(event: SubmitEvent) {
 		event.preventDefault();
-		if (!name.trim() || !parsedTags.length) {
-			error = 'Please provide a name and at least one tag.';
+		if (!name.trim() || !parsedTags.length || !categories.length) {
+			error = 'Please provide a name, at least one meal and at least one tag.';
 			return;
 		}
 		saving = true;
 		error = '';
 		try {
-			const input = { name, tags: parsedTags };
+			const input = { name, tags: parsedTags, categories };
 			const files = { pdf, image };
 			onsaved(
 				recipe
@@ -99,6 +100,17 @@
 			Name
 			<input class="field mt-1 text-base font-normal" required bind:value={name} />
 		</label>
+		<fieldset>
+			<legend class="mb-2 text-sm font-medium">Meal (at least one)</legend>
+			<div class="flex flex-wrap gap-x-4 gap-y-2">
+				{#each CATEGORIES as category (category)}
+					<label class="flex items-center gap-2 text-sm capitalize">
+						<input type="checkbox" class="size-4 accent-orange-600" value={category} bind:group={categories} />
+						{category}
+					</label>
+				{/each}
+			</div>
+		</fieldset>
 		<div>
 			<label class="block text-sm font-medium" for="tags">Tags</label>
 			<div class="my-2 flex flex-wrap gap-1">

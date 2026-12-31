@@ -1,4 +1,4 @@
-import type { RecipeData } from './models';
+import { CATEGORIES, type Category, type RecipeData } from './models';
 
 type Searchable = Pick<RecipeData, 'name' | 'tags'>;
 
@@ -20,4 +20,17 @@ export function popularTags(recipes: Searchable[], limit = 8): string[] {
 	return [...counts.keys()]
 		.sort((a, b) => counts.get(b)! - counts.get(a)! || a.localeCompare(b))
 		.slice(0, limit);
+}
+
+/** No meal selected means every recipe. */
+export function servesAs(recipe: Pick<RecipeData, 'categories'>, meal?: Category): boolean {
+	return !meal || recipe.categories.includes(meal);
+}
+
+export function countMeals(
+	recipes: Pick<RecipeData, 'categories'>[]
+): Record<Category | 'all', number> {
+	const count = (meal?: Category) => recipes.filter((recipe) => servesAs(recipe, meal)).length;
+	const perMeal = Object.fromEntries(CATEGORIES.map((meal) => [meal, count(meal)]));
+	return { all: recipes.length, ...(perMeal as Record<Category, number>) };
 }

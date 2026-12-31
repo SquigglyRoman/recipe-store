@@ -3,11 +3,12 @@
 	import { onMount } from 'svelte';
 	import DeleteDialog from '../lib/components/DeleteDialog.svelte';
 	import LoginDialog from '../lib/components/LoginDialog.svelte';
+	import MealBar from '../lib/components/MealBar.svelte';
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
-	import { matches, popularTags } from '../lib/filter';
+	import { countMeals, matches, popularTags, servesAs } from '../lib/filter';
 	import { canEdit } from '../lib/github';
-	import type { Recipe } from '../lib/models';
+	import type { Category, Recipe } from '../lib/models';
 	import { loadRecipes, type SaveResult } from '../lib/recipeStore';
 	import { clearToken, storedToken } from '../lib/token';
 
@@ -26,15 +27,17 @@
 
 	let query = $state('');
 	let selectedTags = $state<string[]>([]);
+	let meal = $state<Category>();
 
 	const popular = $derived(popularTags(recipes));
 	// Keep a selected tag visible even if it drops out of the popular ones, so it can be deselected.
 	const tagFilters = $derived([...new Set([...popular, ...selectedTags])]);
+	/** Matching search and tags; the meal bar counts these per meal. */
+	const found = $derived(recipes.filter((recipe) => matches(recipe, query, selectedTags)));
 	const visible = $derived(
-		recipes
-			.filter((recipe) => matches(recipe, query, selectedTags))
-			.sort((a, b) => a.name.localeCompare(b.name))
+		found.filter((recipe) => servesAs(recipe, meal)).sort((a, b) => a.name.localeCompare(b.name))
 	);
+	const mealCounts = $derived(countMeals(found));
 
 	onMount(async () => {
 		// Show the published list right away; reading the data branch takes a few seconds.
@@ -150,6 +153,8 @@
 	</div>
 	{#if !visible.length}<p class="text-stone-500">No recipes found.</p>{/if}
 {/if}
+
+<MealBar bind:selected={meal} counts={mealCounts} />
 
 {#if dialog?.type === 'login'}
 	<LoginDialog onclose={() => (dialog = undefined)} onlogin={logIn} />
