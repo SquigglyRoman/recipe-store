@@ -18,7 +18,7 @@ export function setAccent(color: string | null): void {
 }
 
 export function applyAccent(color: string | null): void {
-	const dark = color && `color-mix(in oklab, ${color} 65%, black)`;
+	const dark = color && `color-mix(in oklab, ${color} 65%, var(--shade))`;
 	const properties = {
 		'--accent': color,
 		'--accent-contrast': color && (isLight(color) ? 'black' : 'white'),

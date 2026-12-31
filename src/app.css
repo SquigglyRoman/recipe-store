@@ -4,18 +4,41 @@
 :root {
 	--accent: #f54900;
 	--accent-contrast: white;
+	/* What light and dark shades of the accent are mixed with. */
+	--tint: white;
+	--shade: black;
+}
+
+/* Dark mode swaps the neutral colors, so components need no dark variants. */
+:root.dark {
+	color-scheme: dark;
+	--color-white: #24201e;
+	--color-stone-50: #171412;
+	--color-stone-100: #332e2b;
+	--color-stone-200: #403a36;
+	--color-stone-300: #57504b;
+	--color-stone-400: #8a817b;
+	--color-stone-500: #aaa29c;
+	--color-stone-600: #c9c3be;
+	--color-stone-700: #ddd8d4;
+	--color-stone-900: #f5f3f1;
+	--color-red-600: #f87171;
+	--tint: #24201e;
+	--shade: white;
+	--logo-default-dark: #dbe3ee;
+	--logo-default-light: #8cabcb;
 }
 
 @theme {
-	--color-accent-50: color-mix(in oklab, var(--accent) 6%, white);
-	--color-accent-100: color-mix(in oklab, var(--accent) 14%, white);
-	--color-accent-200: color-mix(in oklab, var(--accent) 28%, white);
-	--color-accent-400: color-mix(in oklab, var(--accent) 75%, white);
-	--color-accent-500: color-mix(in oklab, var(--accent) 90%, white);
+	--color-accent-50: color-mix(in oklab, var(--accent) 6%, var(--tint));
+	--color-accent-100: color-mix(in oklab, var(--accent) 14%, var(--tint));
+	--color-accent-200: color-mix(in oklab, var(--accent) 28%, var(--tint));
+	--color-accent-400: color-mix(in oklab, var(--accent) 75%, var(--tint));
+	--color-accent-500: color-mix(in oklab, var(--accent) 90%, var(--tint));
 	--color-accent-600: var(--accent);
 	--color-accent-700: color-mix(in oklab, var(--accent) 85%, black);
-	--color-accent-800: color-mix(in oklab, var(--accent) 60%, black);
-	--color-accent-900: color-mix(in oklab, var(--accent) 45%, black);
+	--color-accent-800: color-mix(in oklab, var(--accent) 60%, var(--shade));
+	--color-accent-900: color-mix(in oklab, var(--accent) 45%, var(--shade));
 	--color-accent-contrast: var(--accent-contrast);
 }
 
@@ -30,7 +53,7 @@
 		@apply border-stone-300 bg-white text-stone-700 hover:bg-stone-100;
 	}
 	.btn-danger {
-		@apply bg-red-600 text-white hover:bg-red-700;
+		@apply bg-red-700 text-[white] hover:bg-red-800;
 	}
 	.field {
 		@apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-200;

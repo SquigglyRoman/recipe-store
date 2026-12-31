@@ -12,6 +12,7 @@
 	import { canEdit } from '../lib/github';
 	import type { Category, Recipe } from '../lib/models';
 	import { loadRecipes, type SaveResult } from '../lib/recipeStore';
+	import { isDark, setDark } from '../lib/theme';
 	import { clearToken, storedToken } from '../lib/token';
 
 	type Dialog =
@@ -27,6 +28,7 @@
 	let dialog = $state<Dialog>();
 	let notice = $state('');
 	let accent = $state<string | null>(null);
+	let dark = $state(false);
 
 	let query = $state('');
 	let selectedTags = $state<string[]>([]);
@@ -44,6 +46,7 @@
 
 	onMount(async () => {
 		accent = storedAccent();
+		dark = isDark();
 		// Show the published list right away; reading the data branch takes a few seconds.
 		await showPublished();
 		const stored = storedToken();
@@ -91,6 +94,11 @@
 		setAccent(color);
 	}
 
+	function toggleDark() {
+		dark = !dark;
+		setDark(dark);
+	}
+
 	function toggleTag(tag: string) {
 		selectedTags = selectedTags.includes(tag)
 			? selectedTags.filter((selected) => selected !== tag)
@@ -130,6 +138,7 @@
 			<button type="button" class="cursor-pointer text-sm text-stone-500 hover:text-stone-900" onclick={() => chooseAccent(null)}>Reset color</button>
 		{/if}
 		<input type="color" class="size-9 cursor-pointer" aria-label="Accent color" title="Accent color" value={accent ?? DEFAULT_ACCENT} oninput={(event) => chooseAccent(event.currentTarget.value)} />
+		<button type="button" class="btn btn-secondary size-9 !p-0" aria-label="Dark mode" aria-pressed={dark} title={dark ? 'Switch to light mode' : 'Switch to dark mode'} onclick={toggleDark}>{dark ? '☀️' : '🌙'}</button>
 		{#if token}
 			<button type="button" class="btn btn-secondary" onclick={logOut}>Sign out</button>
 		{:else}
