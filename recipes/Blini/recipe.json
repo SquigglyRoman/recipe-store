@@ -10,5 +10,6 @@
     "breakfast"
   ],
   "pdf": "Blini.pdf",
-  "image": "thumbnail.webp"
+  "image": "thumbnail.webp",
+  "favorite": true
 }
