@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "ingredients": [
+    {
+      "items": [
+        "{300 g} gelbe/ rote/ Mungo Linsen oder eine Mischung von allen 3 Sorten - gewaschen",
+        "{2} grüne Chilischoten - grob gehackt",
+        "{3} Knoblauchzehen - fein gehackt (nach Belieben)",
+        "{1 tbsp} Ingwer - fein gehackt",
+        "{2} Zwiebeln - fein geschnitten",
+        "{2 tsp} Kurkuma",
+        "{2} Tomaten - geschnitten",
+        "{1/2 tsp} Asant - Asafoetida"
+      ]
+    },
+    {
+      "title": "Aus der Curry Magic Dose",
+      "items": [
+        "{2 tbsp} Paanch Puran (eine Mischung aus 5 Körner. Wenn es nicht vorhanden ist, dann reichen auch Kreuzkümmel, Fenchel und Senfsamen)"
+      ]
+    },
+    {
+      "title": "Außerdem",
+      "items": [
+        "{1 tbsp} gehackter frischer Koriander",
+        "{2 tsp} Salz",
+        "{2} gehäufte TL gelbes Currypulver (siehe Rezept oben oder jedes gelbe Currypulver)",
+        "Ghee oder Butaris",
+        "{300 g} frischer Spinat - grob gehackt, gefrorener Spinat geht auch",
+        "rote Chiliflocken (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Linsen und Spinat kochen",
+      "text": [
+        "Linsen {+300 g} in 3-mal soviel Wasser mit {1 tsp} Kurkuma, {1/4 tsp} Pfeffer und {1 tsp} Salz halbgar kochen (ca. 7 Minuten nach dem Aufkochen). Dann den Spinat {+300 g} hinzugeben und weiterkochen, bis der Spinat zusammenfällt. Zugedeckt beiseitestellen"
+      ]
+    },
+    {
+      "title": "Gewürze anbraten",
+      "text": [
+        "Während die Linsen kochen, {3 tbsp} Ghee/Butaris in einer Pfanne erhitzen und bei mittlerer Hitze Kreuzkümmel, Schwarzkümmel und Senfkörner hinzufügen. Wenn die Senfkörner zu knistern beginnen, dann erst Chilischoten {+2}, Knoblauch {+3}, Ingwer {+1 tbsp} und Asant {+1/2 tsp} einzeln nach und nach zufügen und braten."
+      ]
+    },
+    {
+      "title": "Zwiebeln und Tomaten braten",
+      "text": [
+        "10 Sekunden später die Zwiebeln {+2} hinzufügen und anbraten, bis sie weich und glasig sind. Dann die Tomaten {+2} und {1 tsp} Salz hinzufügen und 1 Minute weiterbraten."
+      ]
+    },
+    {
+      "title": "Currypulver zugeben",
+      "text": [
+        "Currypulver {+2 tsp} zugeben und bei mittlerer Hitze 2-3 Minuten weiterbraten, bis das Currypulver duftet."
+      ]
+    },
+    {
+      "title": "Vermengen und ruhen lassen",
+      "text": [
+        "Diese Mischung (Tadka) zum Dal & Spinat-Topf geben, gut umrühren und eventuell noch Wasser zugeben, falls gewünscht. Herd ausschalten und ruhen lassen. Vor dem Servieren gut durchwärmen."
+      ]
+    }
+  ],
+  "notes": [
+    "Das Rezept kann als Suppe (ohne Spinat), als Eintopf mit Spinat oder als Beilage zu Reis gegessen werden. Für eine Suppe oder einen Eintopf kann etwas Gemüsebrühe oder Wasser hinzugefügt werden, um die gewünschte Konsistenz zu erreichen. Als Beilage zu Reis sollte es etwas dicker sein.",
+    "Als Variation kann der Spinat auch durch anderes Gemüse ersetzt werden. (z.B. eine Mischung aus Bohnen, Blumenkohl, Röschen, Möhren und Erbsen)."
+  ]
+}
