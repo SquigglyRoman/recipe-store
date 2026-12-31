@@ -142,9 +142,12 @@
 		<legend class="mb-1 text-sm font-medium">Picture</legend>
 		<div class="flex flex-wrap items-center gap-2">
 			{#if currentPicture}{@render thumbnail(currentPicture, undefined, 'Keep the current picture')}{/if}
-			{#each draft?.images ?? [] as name (name)}
-				{@render thumbnail(draftFileUrl(draft!.id, name), name, 'Use this picture from the source')}
-			{/each}
+			<!-- Pictures from the source are only for a recipe without one of its own. -->
+			{#if !currentPicture}
+				{#each draft?.images ?? [] as name (name)}
+					{@render thumbnail(draftFileUrl(draft!.id, name), name, 'Use this picture from the source')}
+				{/each}
+			{/if}
 			{#if upload && picture instanceof File}{@render thumbnail(upload, picture, 'Uploaded picture')}{/if}
 			<button type="button" aria-pressed={picture === null} class={['btn btn-secondary h-20 w-28', picture === null && '!border-accent-600']} onclick={() => (picture = null)}>No picture</button>
 			<label class="btn btn-secondary h-20 w-28 focus-within:ring-2 focus-within:ring-accent-400">

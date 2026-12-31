@@ -185,10 +185,11 @@ export function publishDraft(
 		let image = current.image;
 		const { picture } = input;
 		if (picture === null) image = undefined;
-		else if (typeof picture === 'string') {
+		// A picture from the source only fills a gap: it never replaces the one the recipe has.
+		else if (typeof picture === 'string' && !image) {
 			image = `thumbnail-${Date.now()}${picture.slice(picture.lastIndexOf('.'))}`;
 			changes.push({ path: recipePath(recipeId, image), sha: blob(picture) });
-		} else if (picture) {
+		} else if (picture instanceof File) {
 			image = picture.name;
 			changes.push({ path: recipePath(recipeId, image), content: picture });
 		}
