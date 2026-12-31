@@ -258,7 +258,7 @@
 	<Logo class="h-9" />
 	<input class="field order-last sm:order-none sm:w-80" type="search" placeholder="Search recipes..." aria-label="Search recipes" bind:value={query} />
 	{#if token}
-		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe +</button>
+		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe</button>
 		{#if draftCount}
 			<button type="button" class="btn btn-secondary relative order-last sm:order-none" aria-label="Drafts ({draftCount})" aria-expanded={showDrafts} aria-busy={openingDrafts} onclick={() => (showDrafts ? (showDrafts = false) : openDrafts())}>
 				Drafts
