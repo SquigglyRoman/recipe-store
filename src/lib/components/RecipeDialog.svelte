@@ -110,7 +110,7 @@
 		</div>
 		<label class="block text-sm font-medium">
 			Recipe file
-			<input class="field mt-1 text-sm font-normal" type="file" accept="application/pdf" required={!recipe} onchange={(event) => (pdf = event.currentTarget.files?.[0])} />
+			<input class="field mt-1 text-sm font-normal file:mr-3 file:cursor-pointer file:rounded-md file:border-0 file:bg-stone-200 file:px-3 file:py-1 file:text-sm file:font-medium" type="file" accept="application/pdf" required={!recipe} onchange={(event) => (pdf = event.currentTarget.files?.[0])} />
 		</label>
 		{#if error}<p role="alert" class="text-sm text-red-600">{error}</p>{/if}
 		<div class="flex gap-2">
