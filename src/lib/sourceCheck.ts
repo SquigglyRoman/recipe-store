@@ -1,4 +1,4 @@
-// Checks that a reading changed nothing in the steps but adding amounts. Used by
+// Checks that a reading changed nothing in the steps but fixing typos and adding amounts. Used by
 // scripts/read-recipe.ts.
 import { parseSegments } from './amounts.ts';
 import type { Flag, RecipePage } from './recipePage.ts';
@@ -11,6 +11,20 @@ function words(text: string): string[] {
 		.replace(/(\p{L})-\s*\n\s*(\p{Ll})/gu, '$1$2')
 		.toLowerCase()
 		.match(/\p{L}+/gu) ?? [];
+}
+
+/** Whether two words are at most `limit` letters apart (edit distance). */
+function close(a: string, b: string, limit: number): boolean {
+	if (Math.abs(a.length - b.length) > limit) return false;
+	let row = Array.from({ length: b.length + 1 }, (_, j) => j);
+	for (let i = 1; i <= a.length; i++) {
+		const next = [i];
+		for (let j = 1; j <= b.length; j++) {
+			next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+		}
+		row = next;
+	}
+	return row[b.length] <= limit;
 }
 
 /** A paragraph without its added amounts, cut where stated amounts stand. */
@@ -31,12 +45,19 @@ export function checkSteps(page: RecipePage, source: string): Flag[] {
 	}
 	const triples = new Set(sourceWords.slice(2).map((word, i) => `${sourceWords[i]} ${sourceWords[i + 1]} ${word}`));
 
+	// A word the source does not have may be a fixed typo: it counts as the source's word.
+	const vocabulary = new Set(sourceWords);
+	const asInSource = (word: string) =>
+		vocabulary.has(word) || word.length < 4
+			? word
+			: (sourceWords.find((other) => close(word, other, word.length < 6 ? 1 : 2)) ?? word);
+
 	return page.steps.flatMap((step) =>
 		step.text.flatMap((paragraph) => {
 			let total = 0;
 			let missing = 0;
 			for (const part of sourceParts(paragraph)) {
-				const own = words(part);
+				const own = words(part).map(asInSource);
 				for (let i = 2; i < own.length; i++) {
 					total++;
 					if (!triples.has(`${own[i - 2]} ${own[i - 1]} ${own[i]}`)) missing++;

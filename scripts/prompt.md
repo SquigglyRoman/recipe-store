@@ -14,7 +14,7 @@ Write the result as JSON to `result.json` in the current folder, and nothing els
 
 ```ts
 {
-  name: string;              // the recipe's title
+  name: string;              // the recipe's title: context.json's recipe.name if there is one
   tags: string[];            // 1-4, preferably from context.json's knownTags
   categories: string[];      // at least one of "breakfast", "lunch", "dinner", "dessert"
   image: string | null;      // the image-N.webp that shows the finished dish, or null
@@ -35,9 +35,22 @@ Write the result as JSON to `result.json` in the current folder, and nothing els
 
 **Language.** Recipe content stays in the source's language. Translate nothing. Only `flags[].message` is in English.
 
-**Steps.** Copy the source's instructions word for word, including odd grammar. The only change is adding amounts, described below. Leave out stories, advertising and anything that is not the recipe.
+**Source.** The source is the ground truth. Do not look for an original behind a link or reference in it.
+
+**Steps.** Copy the source's instructions word for word, including odd grammar. The only changes are fixing typos and adding amounts, described below. Leave out stories, advertising and anything that is not the recipe.
 
 **Step titles.** Keep the source's headings. Where it has none, write a short one in the recipe's language that only summarizes the step.
+
+**Typos.** Fix obvious typos and missing punctuation everywhere. Do not rephrase.
+
+**Ingredients.** Add to the list what is missing from it:
+
+- a basic ingredient that the steps use, such as oil, salt, pepper, water or fat for greasing;
+- anything the dish is served with ("Mit Reis servieren"), marked as optional in the recipe's language: "Reis (optional)".
+
+Where the ingredient list and the steps state different amounts, use the steps' amounts, also in the list.
+
+**Picture.** Set `image` only if a picture clearly shows the finished dish. In doubt, use null: the user's own picture is used instead.
 
 **Yield.** `unit` is exactly `"servings"` for servings or portions, otherwise the source's word for the pieces ("Stück"). `max` is for ranges ("20–25 Stück"). Leave `yield` out if the source states nothing usable.
 
@@ -61,4 +74,16 @@ Inside the braces only numbers and these units: `g kg ml l tsp tbsp cup oz lb °
 
 ## Flags
 
-Add one for everything you had to infer and everything that looks broken in the source, such as a missing number, an ingredient no step uses, or an unreadable word. `quote` is the line or paragraph of your result that is concerned, or a part of it, copied exactly. No flags if there is nothing to check.
+The user checks every flag by hand, so add one only for something that needs their decision: something you had to infer or that looks broken in the source, such as a missing number or an unreadable word. `quote` is the line or paragraph of your result that is concerned, or a part of it, copied exactly. No flags if there is nothing to check.
+
+Never flag:
+
+- the title, also if the source's differs, is cut off or is missing;
+- which picture you chose, or that there is none. What a photo shows only matters if it is something totally different from the dish, not if single ingredients differ;
+- typos you fixed;
+- ingredients you added as described above;
+- step titles you wrote;
+- an optional ingredient that no step uses;
+- references such as "siehe Rezept oben", "see linked recipe" or a tip that the source does not include;
+- amounts that differ between the ingredient list and the steps;
+- whether the ingredients fit a diet ("vegan", "sin Carne"), tag or recipe name.

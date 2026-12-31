@@ -35,7 +35,7 @@ SvelteKit 3 (static adapter), TypeScript, Tailwind 4, Vitest, on GitHub Pages wi
 - The script reads untrusted PDFs and web pages: Claude gets only Read and Write in a temporary folder (`--restricted`), and child processes get no secrets. Keep it that way.
 - The workflow authenticates with the owner's subscription (`CLAUDE_CODE_OAUTH_TOKEN`). Never add `ANTHROPIC_API_KEY`: it would take priority and bill the API.
 - A new reading never overwrites a saved page; the user picks the differences.
-- Amounts are never invented, recipe content is never translated, and steps stay word for word apart from added amounts.
+- Amounts are never invented, recipe content is never translated, and steps stay word for word apart from fixed typos and added amounts.
 
 ## Things that are easy to get wrong
 
