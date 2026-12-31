@@ -2,7 +2,6 @@
   "kind": "pdf",
   "source": "Печенье _Айгуль_.pdf",
   "recipe": "Eierkekse",
-  "created": "2026-12-31T14:48:48.227Z",
-  "status": "failed",
-  "error": "Claude could not be run. See the log of the Action."
+  "created": "2026-12-31T14:53:18.810Z",
+  "status": "reading"
 }
