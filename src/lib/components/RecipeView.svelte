@@ -98,11 +98,15 @@
 <div class="flex flex-wrap items-center justify-between gap-3 border-y border-accent-200 py-2.5">
 	<div class="flex items-center gap-2">
 		<button type="button" class="btn btn-secondary size-11 !p-0 !text-xl" aria-label="Less" onclick={() => rescale(stepFactor(factor, page.yield, -1))}>−</button>
-		<span class="min-w-28 text-center font-bold" aria-live="polite">{yieldLabel(factor, page.yield, !!anchor)}</span>
+		<!-- Reset sits under the yield, inside its box, so nothing moves when it appears. -->
+		<div class="relative flex min-h-11 w-28 flex-col items-center justify-center text-center leading-tight">
+			<span class="font-bold" aria-live="polite">{yieldLabel(factor, page.yield, !!anchor)}</span>
+			{#if factor !== 1}
+				<!-- The after: layer makes the whole box the tap target. -->
+				<button type="button" class="cursor-pointer text-xs font-semibold text-accent-800 after:absolute after:inset-0" onclick={() => rescale(1)}>Reset</button>
+			{/if}
+		</div>
 		<button type="button" class="btn btn-secondary size-11 !p-0 !text-xl" aria-label="More" onclick={() => rescale(stepFactor(factor, page.yield, 1))}>+</button>
-		{#if factor !== 1}
-			<button type="button" class="min-h-11 cursor-pointer text-sm font-semibold text-accent-800" onclick={() => rescale(1)}>Reset</button>
-		{/if}
 	</div>
 	<div class="flex overflow-hidden rounded-lg border border-stone-300">
 		{#each [['metric', 'Metric'], ['imperial', 'Imperial']] as const as [value, label] (value)}
