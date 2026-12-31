@@ -4,7 +4,7 @@
   "ingredients": [
     {
       "items": [
-        "{1.75 cup} Mehl (Tasse={=250 ml})",
+        "{1 3/4 cup} Mehl (Tasse={=250 ml}.)",
         "{1 cup} Zucker",
         "{150 g} Margarine zum Backen",
         "{3-4} Eier,(je mehr, desto luftiger)",
@@ -18,7 +18,7 @@
     {
       "title": "Vorbereitung",
       "text": [
-        "Eier {+3-4} mit Zucker {+1 cup} richtig schlagen, bis Schaum entsteht, Salz, Vanille dazu geben. Dann flüssige Margarine {+150 g}, und Mehl {+1.75 cup} mit Backpulver. Teig richtig mischen, Konsistenz - wie flüssiger Joghurt. Dann , löffelweise auf dem Backblech verteilen und bei {=200 °C} bis Gold backen, etwa 10 Minuten. Fertige Kekse zusammen kleben."
+        "Eier {+3-4} mit Zucker {+1 cup} richtig schlagen, bis Schaum entsteht, Salz, Vanille dazu geben. Dann flüssige Margarine {+150 g}, und Mehl {+1 3/4 cup} mit Backpulver {+1}. Teig richtig mischen, Konsistenz - wie flüssiger Joghurt. Dann , löffelweise auf dem Backblech verteilen und bei {=200 °C} bis Gold backen, etwa 10 Minuten. Fertige Kekse zusammen kleben."
       ]
     },
     {
