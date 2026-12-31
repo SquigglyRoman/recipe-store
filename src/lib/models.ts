@@ -10,6 +10,8 @@ export interface RecipeData {
 	pdf: string;
 	image?: string;
 	url?: string;
+	/** Shared by everyone; left out when not a favorite. */
+	favorite?: boolean;
 }
 
 export interface Recipe extends RecipeData {

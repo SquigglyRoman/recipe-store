@@ -83,6 +83,14 @@ export function updateRecipe(
 	});
 }
 
+export function setFavorite(token: string, recipe: Recipe, favorite: boolean): Promise<SaveResult> {
+	const action = favorite ? 'Add favorite' : 'Remove favorite';
+	return commit(token, `${action}: ${recipe.name}`, async (head) => {
+		const current = await readRecipe(token, recipe.id, head);
+		return [recipeJson(recipe.id, { ...current, favorite })];
+	});
+}
+
 export function deleteRecipe(token: string, recipe: Recipe): Promise<SaveResult> {
 	return commit(token, `Delete recipe: ${recipe.name}`, async (head) => {
 		const entries = await listDirectory(token, `${RECIPES_ROOT}/${recipe.id}`, head);
@@ -145,7 +153,8 @@ function recipePath(folder: string, file: string): string {
 
 function recipeJson(folder: string, data: RecipeData): Change {
 	const { name, tags, categories, pdf, image, url } = data;
-	const content = JSON.stringify({ name, tags, categories, pdf, image, url }, null, 2) + '\n';
+	const favorite = data.favorite || undefined;
+	const content = JSON.stringify({ name, tags, categories, pdf, image, url, favorite }, null, 2) + '\n';
 	return { path: recipePath(folder, 'recipe.json'), content };
 }
 

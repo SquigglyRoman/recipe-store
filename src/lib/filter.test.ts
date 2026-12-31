@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { countMeals, matches, popularTags, servesAs } from './filter';
+import { countViews, isInView, matches, popularTags } from './filter';
 
 describe('matches', () => {
 	const gnocchi = { name: 'Gnocchi', tags: ['Vegan', 'Kartoffeln'] };
@@ -29,15 +29,19 @@ describe('popularTags', () => {
 	});
 });
 
-describe('meals', () => {
-	const recipes = [{ categories: ['lunch' as const, 'dinner' as const] }, { categories: [] }];
+describe('views', () => {
+	const recipes = [
+		{ categories: ['lunch' as const, 'dinner' as const] },
+		{ categories: [], favorite: true }
+	];
 
-	it('filters by the selected meal', () => {
-		expect(recipes.map((recipe) => servesAs(recipe, 'dinner'))).toEqual([true, false]);
-		expect(recipes.map((recipe) => servesAs(recipe))).toEqual([true, true]);
+	it('filters by the selected meal or the favorites', () => {
+		expect(recipes.map((recipe) => isInView(recipe, 'dinner'))).toEqual([true, false]);
+		expect(recipes.map((recipe) => isInView(recipe, 'favorites'))).toEqual([false, true]);
+		expect(recipes.map((recipe) => isInView(recipe))).toEqual([true, true]);
 	});
 
-	it('counts recipes per meal', () => {
-		expect(countMeals(recipes)).toEqual({ all: 2, breakfast: 0, lunch: 1, dinner: 1, dessert: 0 });
+	it('counts recipes per view', () => {
+		expect(countViews(recipes)).toEqual({ all: 2, favorites: 1, breakfast: 0, lunch: 1, dinner: 1, dessert: 0 });
 	});
 });

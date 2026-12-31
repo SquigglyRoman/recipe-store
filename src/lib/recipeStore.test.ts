@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { addRecipe, deleteRecipe, freeFolderName, updateRecipe } from './recipeStore';
+import { addRecipe, deleteRecipe, freeFolderName, setFavorite, updateRecipe } from './recipeStore';
 
 interface TreeEntry {
 	path: string;
@@ -10,7 +10,7 @@ const base64 = (text: string) => Buffer.from(text).toString('base64');
 const stored = { name: 'Käse', tags: ['a'], categories: ['dinner'], pdf: 'old.pdf', image: 'old.jpg' };
 
 /** A minimal stand-in for the GitHub API that records what gets committed. */
-function fakeGitHub({ rejectedRefUpdates = 0, dispatchFails = false } = {}) {
+function fakeGitHub({ rejectedRefUpdates = 0, dispatchFails = false, recipe = stored as object } = {}) {
 	const blobs: string[] = [];
 	const trees: TreeEntry[][] = [];
 	const calls: string[] = [];
@@ -27,7 +27,7 @@ function fakeGitHub({ rejectedRefUpdates = 0, dispatchFails = false } = {}) {
 			return Response.json([{ name: 'Käse', type: 'dir' }]);
 		}
 		if (path.includes('recipe.json?')) {
-			return Response.json({ content: base64(JSON.stringify(stored)) });
+			return Response.json({ content: base64(JSON.stringify(recipe)) });
 		}
 		if (path.startsWith('/contents/recipes/')) {
 			return Response.json(['old.pdf', 'old.jpg', 'recipe.json'].map((name) => ({ name })));
@@ -102,6 +102,23 @@ describe('saving', () => {
 		const api = fakeGitHub();
 		await updateRecipe('t', 'Käse', { name: 'Käse', tags: ['a'], categories: ['dinner'] }, { pdf: new File(['2'], 'old.pdf') });
 		expect(api.written()['recipes/Käse/old.pdf']).toBe('2');
+	});
+
+	it.each([
+		[true, { ...stored, favorite: true }],
+		[false, stored]
+	])('sets favorite to %s without touching anything else', async (favorite, expected) => {
+		const api = fakeGitHub({ recipe: { ...stored, favorite: !favorite } });
+		await setFavorite('t', { id: 'Käse', ...stored, categories: ['dinner'] }, favorite);
+		const files = api.written();
+		expect(Object.keys(files)).toEqual(['recipes/Käse/recipe.json']);
+		expect(JSON.parse(files['recipes/Käse/recipe.json']!)).toEqual(expected);
+	});
+
+	it('keeps a favorite when editing', async () => {
+		const api = fakeGitHub({ recipe: { ...stored, favorite: true } });
+		await updateRecipe('t', 'Käse', { name: 'Neu', tags: ['a'], categories: ['dinner'] }, {});
+		expect(JSON.parse(api.written()['recipes/Käse/recipe.json']!).favorite).toBe(true);
 	});
 
 	it('deletes every file of a recipe', async () => {

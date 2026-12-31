@@ -6,12 +6,17 @@
 	let {
 		recipe,
 		onedit,
-		ondelete
+		ondelete,
+		onfavorite,
+		saving = false
 	}: {
 		recipe: Recipe;
 		/** Editing actions are only offered when these are given. */
 		onedit?: () => void;
 		ondelete?: () => void;
+		onfavorite?: () => void;
+		/** While the favorite is being saved. */
+		saving?: boolean;
 	} = $props();
 
 	let menuOpen = $state(false);
@@ -40,6 +45,12 @@
 			</ul>
 		</div>
 	</a>
+
+	{#if onfavorite}
+		<button type="button" class="absolute top-2 left-2 flex size-8 cursor-pointer items-center justify-center rounded-full bg-white/90 text-xl leading-none text-accent-600 shadow hover:bg-white disabled:cursor-default disabled:opacity-60" aria-label="Favorite {recipe.name}" aria-pressed={!!recipe.favorite} title={recipe.favorite ? 'Remove from favorites' : 'Add to favorites'} disabled={saving} onclick={onfavorite}>{recipe.favorite ? '★' : '☆'}</button>
+	{:else if recipe.favorite}
+		<span role="img" aria-label="Favorite" class="absolute top-2 left-2 flex size-8 items-center justify-center rounded-full bg-white/90 text-xl leading-none text-accent-600 shadow">★</span>
+	{/if}
 
 	{#if onedit && ondelete}
 		<div

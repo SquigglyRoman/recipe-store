@@ -22,15 +22,23 @@ export function popularTags(recipes: Searchable[], limit = 8): string[] {
 		.slice(0, limit);
 }
 
-/** No meal selected means every recipe. */
-export function servesAs(recipe: Pick<RecipeData, 'categories'>, meal?: Category): boolean {
-	return !meal || recipe.categories.includes(meal);
+/** A tab of the bottom bar: a meal, or the favorites. */
+export type View = Category | 'favorites';
+
+type Viewable = Pick<RecipeData, 'categories' | 'favorite'>;
+
+/** No view selected means every recipe. */
+export function isInView(recipe: Viewable, view?: View): boolean {
+	if (!view) return true;
+	return view === 'favorites' ? !!recipe.favorite : recipe.categories.includes(view);
 }
 
-export function countMeals(
-	recipes: Pick<RecipeData, 'categories'>[]
-): Record<Category | 'all', number> {
-	const count = (meal?: Category) => recipes.filter((recipe) => servesAs(recipe, meal)).length;
+export function countViews(recipes: Viewable[]): Record<View | 'all', number> {
+	const count = (view?: View) => recipes.filter((recipe) => isInView(recipe, view)).length;
 	const perMeal = Object.fromEntries(CATEGORIES.map((meal) => [meal, count(meal)]));
-	return { all: recipes.length, ...(perMeal as Record<Category, number>) };
+	return {
+		all: recipes.length,
+		favorites: count('favorites'),
+		...(perMeal as Record<Category, number>)
+	};
 }
