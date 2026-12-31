@@ -10,5 +10,6 @@
     "dinner"
   ],
   "pdf": "AnanasBurger.pdf",
-  "image": "thumbnail.webp"
+  "image": "thumbnail.webp",
+  "favorite": true
 }
