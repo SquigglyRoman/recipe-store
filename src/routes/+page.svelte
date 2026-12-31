@@ -37,40 +37,46 @@
 	);
 
 	onMount(async () => {
+		// Show the published list right away; reading the data branch takes a few seconds.
+		await showPublished();
 		const stored = storedToken();
-		if (stored) {
-			try {
-				if (await canEdit(stored)) token = stored;
-				else clearToken();
-			} catch (error) {
-				console.error(error);
+		if (!stored) return;
+		try {
+			if (await canEdit(stored)) {
+				token = stored;
+				await reload();
+			} else {
+				clearToken();
 			}
+		} catch (error) {
+			console.error(error);
 		}
-		await reload();
 	});
 
-	/** Editors read the data branch directly; everyone else gets the list built into the site. */
-	async function reload() {
-		loadError = '';
+	/** The list built into the site, which lags a few minutes behind the latest saves. */
+	async function showPublished() {
 		try {
-			if (token) {
-				try {
-					recipes = await loadRecipes(token);
-					loading = false;
-					return;
-				} catch (error) {
-					console.error(error);
-					notice = 'Could not read the latest recipes, showing the published list.';
-				}
-			}
 			const response = await fetch(resolve('recipes.json'), { cache: 'no-cache' });
 			if (!response.ok) throw new Error(`Loading the list failed with ${response.status}`);
 			recipes = await response.json();
+			loadError = '';
 		} catch (error) {
 			console.error(error);
 			loadError = 'The recipes could not be loaded. Please reload the page.';
 		}
 		loading = false;
+	}
+
+	/** Editors read the data branch directly; everyone else gets the published list. */
+	async function reload() {
+		if (!token) return showPublished();
+		try {
+			recipes = await loadRecipes(token);
+			loadError = '';
+		} catch (error) {
+			console.error(error);
+			notice = 'Could not read the latest recipes, showing the published list.';
+		}
 	}
 
 	function toggleTag(tag: string) {
