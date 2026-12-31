@@ -12,5 +12,6 @@
     "dinner"
   ],
   "pdf": "Bimbimbap.pdf",
-  "image": "thumbnail.webp"
+  "image": "thumbnail.webp",
+  "favorite": true
 }
