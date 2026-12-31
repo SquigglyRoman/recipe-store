@@ -1,21 +1,39 @@
 # recipe-store
-![recipe-store logo](./src/resources/LogoBig.png)
+![recipe-store logo](./static/logo.png)
 
-Use a github repository to store and search recipes.
+Use a GitHub repository to store and search recipes.
 
 ## Features
 
-* Search recipes by name and tags
-* Add new recipes
-* Edit and delete recipes
-
-## How it looks
-
-![A screenshot from the github page showcasing](./docs/screenshot.png)
+* Browse and search recipes by name and tags, without logging in
+* Add, edit and delete recipes (needs a GitHub token)
 
 ## How it works
-A static site built using react is hosted using github pages. It access the recipes stored in the repository. Recipes contain metadata (name and tags), a pdf file with the recipe itself and optionally a thumbnail image. These files are stored the `recipes` folder, each folder named after the initial recipe name.
 
-### Security and access
+A static SvelteKit site hosted on GitHub Pages. There is no server: the repository is the database.
 
-A personal access token with read and write permissions to the repository is required and is prompted when opening the github page. It is stored as a cookie for up to 6 months so that the user only needs to enter it once. Note that this is not particularily secure and anyone with that token can modfiy and delete all files in the repository. Read more about personal access tokens [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
+* `master` holds the code.
+* `data` is an orphan branch holding the recipes: one folder per recipe with `recipe.json`
+  (name, tags, file names), the PDF and optionally a thumbnail.
+* The recipe list is generated from `data` at build time. Signed-in users read the branch directly,
+  so they see changes at once.
+* Each save is a single commit on `data`, followed by a `repository_dispatch` event that rebuilds
+  and deploys the site. Pushing to `data` by hand does not; run the "Deploy" workflow instead.
+
+## Development
+
+```bash
+git worktree add data data   # the build reads the recipes from ./data
+npm ci
+npm run dev
+npm run check
+npm test
+```
+
+A dev server writes to the real `data` branch. Set `DATA_REF=<some other branch>` to avoid that.
+
+## Security and access
+
+Editing needs a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
+Use a fine-grained token limited to this repository with "Contents: read and write". It is kept in the
+browser's local storage, so anyone with access to that browser can use it.

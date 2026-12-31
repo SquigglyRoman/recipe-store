@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@layer components {
+	.btn {
+		@apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-transparent px-4 py-2 text-sm font-medium transition-colors disabled:cursor-default disabled:opacity-60;
+	}
+	.btn-primary {
+		@apply bg-orange-600 text-white hover:bg-orange-700;
+	}
+	.btn-secondary {
+		@apply border-stone-300 bg-white text-stone-700 hover:bg-stone-100;
+	}
+	.btn-danger {
+		@apply bg-red-600 text-white hover:bg-red-700;
+	}
+	.field {
+		@apply w-full rounded-lg border border-stone-300 bg-white px-3 py-2 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-200;
+	}
+	.chip {
+		@apply max-w-full truncate rounded-full px-2.5 py-0.5 text-xs font-medium select-none;
+	}
+}
