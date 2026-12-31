@@ -7,6 +7,7 @@
 		recipe,
 		onedit,
 		ondelete,
+		onconvert,
 		onfavorite,
 		saving = false
 	}: {
@@ -14,6 +15,8 @@
 		/** Editing actions are only offered when these are given. */
 		onedit?: () => void;
 		ondelete?: () => void;
+		/** Offered for a recipe without a page. */
+		onconvert?: () => void;
 		onfavorite?: () => void;
 		/** While the favorite is being saved. */
 		saving?: boolean;
@@ -35,9 +38,6 @@
 		rel={recipe.hasPage ? undefined : 'noopener'}
 		class="relative flex flex-1 flex-col"
 	>
-		{#if !recipe.hasPage}
-			<span class="chip absolute top-2 left-12 bg-white/90 shadow">PDF ↗</span>
-		{/if}
 		<img
 			src={recipe.image ? fileUrl(recipe.id, recipe.image) : asset('placeholder.webp')}
 			alt=""
@@ -70,8 +70,11 @@
 		>
 			<button type="button" class="flex size-8 cursor-pointer items-center justify-center rounded-full bg-white/90 font-bold shadow hover:bg-white" aria-label="Actions for {recipe.name}" aria-expanded={menuOpen} onclick={(event) => { event.currentTarget.focus(); menuOpen = !menuOpen; }}>⋯</button>
 			{#if menuOpen}
-				<div class="absolute right-0 z-10 mt-1 w-32 rounded-lg border border-stone-200 bg-white py-1 text-sm shadow-lg">
+				<div class="absolute right-0 z-10 mt-1 w-40 rounded-lg border border-stone-200 bg-white py-1 text-sm shadow-lg">
 					<button type="button" class="block w-full cursor-pointer px-3 py-2 text-left hover:bg-stone-100" onclick={() => choose(onedit)}>Edit</button>
+					{#if onconvert && !recipe.hasPage}
+						<button type="button" class="block w-full cursor-pointer px-3 py-2 text-left hover:bg-stone-100" onclick={() => choose(onconvert)}>Convert to Page</button>
+					{/if}
 					<button type="button" class="block w-full cursor-pointer px-3 py-2 text-left text-red-600 hover:bg-stone-100" onclick={() => choose(ondelete)}>Delete</button>
 				</div>
 			{/if}

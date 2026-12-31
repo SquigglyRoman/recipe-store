@@ -13,7 +13,7 @@
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
 	import { countViews, isInView, matches, popularTags, type View } from '../lib/filter';
-	import { loadDrafts, type PendingDraft } from '../lib/pageStore';
+	import { loadDrafts, readAgain, type PendingDraft } from '../lib/pageStore';
 	import type { Recipe } from '../lib/models';
 	import { loadRecipes, setFavorite, type SaveResult } from '../lib/recipeStore';
 	import { isDark, setDark } from '../lib/theme';
@@ -172,6 +172,27 @@
 		else dialog = { type: 'edit', recipe };
 	}
 
+	/** Recipes whose reading is being started, so that it isn't started twice. */
+	const converting = new Set<string>();
+
+	async function convert(recipe: Recipe) {
+		if (!token || converting.has(recipe.id)) return;
+		if (drafts.some((draft) => draft.job.recipe === recipe.id)) {
+			notice = `"${recipe.name}" already has a draft under "Not published yet".`;
+			scrollTo(0, 0);
+			return;
+		}
+		converting.add(recipe.id);
+		notice = `Starting to read "${recipe.name}"…`;
+		try {
+			await readingStarted((await readAgain(token, recipe)).started);
+		} catch (error) {
+			console.error(error);
+			notice = 'The reading could not be started, please try again.';
+		}
+		converting.delete(recipe.id);
+	}
+
 	async function readingStarted(started: boolean) {
 		dialog = undefined;
 		notice = started ? '' : 'The reading could not be started. Use "Try again" below.';
@@ -264,6 +285,7 @@
 				{recipe}
 				onedit={token ? () => edit(recipe) : undefined}
 				ondelete={token ? () => (dialog = { type: 'delete', recipe }) : undefined}
+				onconvert={token ? () => convert(recipe) : undefined}
 				onfavorite={token ? () => toggleFavorite(recipe) : undefined}
 				saving={pending.has(recipe.id)}
 			/>
