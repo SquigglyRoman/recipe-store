@@ -20,7 +20,7 @@
 	let anchor = $state<string>();
 	let editing = $state<string>();
 	let draft = $state('');
-	let tab = $state<'ingredients' | 'steps'>('steps');
+	let tab = $state<'ingredients' | 'steps'>('ingredients');
 	const done = new SvelteSet<string>();
 	/** Marked on the switch: the chosen system, or else the one the source is written in. */
 	const marked = $derived(system ?? writtenSystem(pageLines(page), page.language));
