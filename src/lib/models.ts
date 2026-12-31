@@ -17,6 +17,8 @@ export interface RecipeData {
 export interface Recipe extends RecipeData {
 	/** Folder name. Fixed at creation; renaming a recipe only changes `name`. */
 	id: string;
+	/** Whether there is a `page.json` next to `recipe.json`. Not stored. */
+	hasPage?: boolean;
 }
 
 export function parseRecipe(id: string, json: string): Recipe {

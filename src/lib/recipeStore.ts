@@ -2,16 +2,21 @@ import { DATA_REF, OWNER, RECIPES_ROOT, REPO } from './config';
 import { github, GitHubError, repoPath } from './github';
 import { cleanCategories, cleanTags, parseRecipe, type Category, type Recipe, type RecipeData } from './models';
 
+export const PAGE_FILE = 'page.json';
+export const TEXT_FILE = 'text.txt';
+
 export interface RecipeInput {
 	name: string;
 	tags: string[];
 	categories: Category[];
+	/** Hand-typed ingredients and the like, for search. Undefined leaves it as it is. */
+	text?: string;
 }
 
 export interface RecipeFiles {
 	pdf?: File;
-	/** Already shrunk, see `shrinkImage`. */
-	image?: File;
+	/** Already shrunk, see `shrinkImage`. Null removes the picture. */
+	image?: File | null;
 }
 
 export interface SaveResult {
@@ -19,12 +24,16 @@ export interface SaveResult {
 	rebuildTriggered: boolean;
 }
 
-/** A file to write (`content`) or delete (`null`). Paths are relative to the repository root. */
-type Change = { path: string; content: Blob | string | null };
+/**
+ * A file to write (`content`), delete (`null`) or copy from an existing one (`sha`). Paths are
+ * relative to the repository root.
+ */
+export type Change = { path: string; content: Blob | string | null } | { path: string; sha: string };
 
-interface DirectoryEntry {
+export interface DirectoryEntry {
 	name: string;
 	type: 'file' | 'dir';
+	sha: string;
 }
 
 export function addRecipe(token: string, input: RecipeInput, files: RecipeFiles): Promise<SaveResult> {
@@ -49,6 +58,9 @@ export function addRecipe(token: string, input: RecipeInput, files: RecipeFiles)
 			recipeJson(folder, data)
 		];
 		if (image) changes.push({ path: recipePath(folder, image.name), content: image });
+		if (input.text?.trim()) {
+			changes.push({ path: recipePath(folder, TEXT_FILE), content: input.text.trim() + '\n' });
+		}
 		return changes;
 	});
 }
@@ -67,10 +79,10 @@ export function updateRecipe(
 			tags: cleanTags(input.tags),
 			categories: cleanCategories(input.categories),
 			pdf: files.pdf ? pdfName(files.pdf) : current.pdf,
-			image: files.image ? files.image.name : current.image
+			image: files.image === null ? undefined : (files.image?.name ?? current.image)
 		};
 		const changes: Change[] = [recipeJson(id, data)];
-		const replace = (file: File | undefined, newName?: string, oldName?: string) => {
+		const replace = (file: File | null | undefined, newName?: string, oldName?: string) => {
 			if (!file || !newName) return;
 			changes.push({ path: recipePath(id, newName), content: file });
 			if (oldName && oldName !== newName) {
@@ -79,6 +91,17 @@ export function updateRecipe(
 		};
 		replace(files.pdf, data.pdf, current.pdf);
 		replace(files.image, data.image, current.image);
+		if (files.image === null && current.image) {
+			changes.push({ path: recipePath(id, current.image), content: null });
+		}
+		if (input.text !== undefined) {
+			const text = input.text.trim();
+			if (text) {
+				changes.push({ path: recipePath(id, TEXT_FILE), content: text + '\n' });
+			} else if ((await listRecipe(token, id, head)).some((entry) => entry.name === TEXT_FILE)) {
+				changes.push({ path: recipePath(id, TEXT_FILE), content: null });
+			}
+		}
 		return changes;
 	});
 }
@@ -93,7 +116,7 @@ export function setFavorite(token: string, recipe: Recipe, favorite: boolean): P
 
 export function deleteRecipe(token: string, recipe: Recipe): Promise<SaveResult> {
 	return commit(token, `Delete recipe: ${recipe.name}`, async (head) => {
-		const entries = await listDirectory(token, `${RECIPES_ROOT}/${recipe.id}`, head);
+		const entries = await listRecipe(token, recipe.id, head);
 		return entries.map((entry) => ({ path: recipePath(recipe.id, entry.name), content: null }));
 	});
 }
@@ -107,11 +130,17 @@ export async function loadRecipes(token: string): Promise<Recipe[]> {
 
 	// One GraphQL request instead of one REST request per recipe.
 	const variables = Object.fromEntries(
-		folders.map((folder, i) => [`e${i}`, `${DATA_REF}:${recipePath(folder, 'recipe.json')}`])
+		folders.flatMap((folder, i) => [
+			[`e${i}`, `${DATA_REF}:${recipePath(folder, 'recipe.json')}`],
+			[`p${i}`, `${DATA_REF}:${recipePath(folder, PAGE_FILE)}`]
+		])
 	);
-	const params = folders.map((_, i) => `$e${i}: String!`).join(', ');
+	const params = folders.map((_, i) => `$e${i}: String!, $p${i}: String!`).join(', ');
 	const fields = folders
-		.map((_, i) => `r${i}: object(expression: $e${i}) { ... on Blob { text } }`)
+		.map(
+			(_, i) =>
+				`r${i}: object(expression: $e${i}) { ... on Blob { text } } p${i}: object(expression: $p${i}) { oid }`
+		)
 		.join(' ');
 	const response = await github<{
 		data?: { repository: Record<string, { text: string } | null> };
@@ -126,7 +155,7 @@ export async function loadRecipes(token: string): Promise<Recipe[]> {
 	const { repository } = response.data;
 	return folders.flatMap((folder, i) => {
 		const blob = repository[`r${i}`];
-		return blob ? [parseRecipe(folder, blob.text)] : [];
+		return blob ? [{ ...parseRecipe(folder, blob.text), hasPage: !!repository[`p${i}`] }] : [];
 	});
 }
 
@@ -142,16 +171,16 @@ export function freeFolderName(recipeName: string, taken: string[]): string {
 	return candidate;
 }
 
-function pdfName(file: File): string {
+export function pdfName(file: { name: string }): string {
 	const name = file.name.replace(/[/\\\p{Cc}]/gu, '-');
 	return /\.pdf$/i.test(name) ? name : `${name}.pdf`;
 }
 
-function recipePath(folder: string, file: string): string {
+export function recipePath(folder: string, file: string): string {
 	return `${RECIPES_ROOT}/${folder}/${file}`;
 }
 
-function recipeJson(folder: string, data: RecipeData): Change {
+export function recipeJson(folder: string, data: RecipeData): Change {
 	const { name, tags, categories, pdf, image, url } = data;
 	const favorite = data.favorite || undefined;
 	const content = JSON.stringify({ name, tags, categories, pdf, image, url, favorite }, null, 2) + '\n';
@@ -163,17 +192,23 @@ function contentsUrl(path: string, ref: string): string {
 	return `${repoPath}/contents/${encoded}?ref=${encodeURIComponent(ref)}`;
 }
 
-function listDirectory(token: string, path: string, ref: string): Promise<DirectoryEntry[]> {
+export function listDirectory(token: string, path: string, ref: string): Promise<DirectoryEntry[]> {
 	return github(token, contentsUrl(path, ref));
 }
 
-async function readRecipe(token: string, id: string, ref: string): Promise<Recipe> {
-	const file = await github<{ content: string }>(
-		token,
-		contentsUrl(recipePath(id, 'recipe.json'), ref)
-	);
+function listRecipe(token: string, id: string, ref: string): Promise<DirectoryEntry[]> {
+	return listDirectory(token, `${RECIPES_ROOT}/${id}`, ref);
+}
+
+/** A text file at a commit or branch. */
+export async function readText(token: string, path: string, ref: string): Promise<string> {
+	const file = await github<{ content: string }>(token, contentsUrl(path, ref));
 	const bytes = Uint8Array.from(atob(file.content.replace(/\s/g, '')), (c) => c.charCodeAt(0));
-	return parseRecipe(id, new TextDecoder().decode(bytes));
+	return new TextDecoder().decode(bytes);
+}
+
+export async function readRecipe(token: string, id: string, ref: string): Promise<Recipe> {
+	return parseRecipe(id, await readText(token, recipePath(id, 'recipe.json'), ref));
 }
 
 async function toBase64(content: Blob | string): Promise<string> {
@@ -185,14 +220,27 @@ async function toBase64(content: Blob | string): Promise<string> {
 	return btoa(binary);
 }
 
+/** Asks GitHub to run a workflow; false if that failed. */
+export async function dispatch(token: string, event: string, payload?: object): Promise<boolean> {
+	try {
+		await github(token, `${repoPath}/dispatches`, 'POST', { event_type: event, client_payload: payload });
+		return true;
+	} catch (error) {
+		console.error(error);
+		return false;
+	}
+}
+
 /**
  * Writes all changes as a single commit on the data branch, so a save either happens completely or
  * not at all. If someone else committed in the meantime, the changes are rebuilt on top of theirs.
  */
-async function commit(
+export async function commit(
 	token: string,
 	message: string,
-	buildChanges: (head: string) => Promise<Change[]>
+	buildChanges: (head: string) => Promise<Change[]>,
+	/** False for changes the public site does not show. */
+	rebuild = true
 ): Promise<SaveResult> {
 	const post = <T>(path: string, body: unknown) =>
 		github<T>(token, `${repoPath}${path}`, 'POST', body);
@@ -209,17 +257,18 @@ async function commit(
 		);
 
 		const tree: { path: string; mode: '100644'; type: 'blob'; sha: string | null }[] = [];
-		for (const { path, content } of await buildChanges(head)) {
-			const sha =
-				content === null
-					? null
-					: (
-							await post<{ sha: string }>('/git/blobs', {
-								content: await toBase64(content),
-								encoding: 'base64'
-							})
-						).sha;
-			tree.push({ path, mode: '100644', type: 'blob', sha });
+		for (const change of await buildChanges(head)) {
+			let sha: string | null = null;
+			if ('sha' in change) {
+				sha = change.sha;
+			} else if (change.content !== null) {
+				const blob = await post<{ sha: string }>('/git/blobs', {
+					content: await toBase64(change.content),
+					encoding: 'base64'
+				});
+				sha = blob.sha;
+			}
+			tree.push({ path: change.path, mode: '100644', type: 'blob', sha });
 		}
 
 		const newTree = await post<{ sha: string }>('/git/trees', {
@@ -244,11 +293,5 @@ async function commit(
 	}
 
 	// A push to the data branch does not run workflows from master, so ask for the rebuild explicitly.
-	try {
-		await post('/dispatches', { event_type: 'data-updated' });
-		return { rebuildTriggered: true };
-	} catch (error) {
-		console.error(error);
-		return { rebuildTriggered: false };
-	}
+	return { rebuildTriggered: !rebuild || (await dispatch(token, 'data-updated')) };
 }

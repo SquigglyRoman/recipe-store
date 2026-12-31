@@ -1,24 +1,30 @@
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { onMount } from 'svelte';
 	import { SvelteMap } from 'svelte/reactivity';
 	import { DEFAULT_ACCENT, setAccent, storedAccent } from '../lib/accent';
+	import AssistantDialog from '../lib/components/AssistantDialog.svelte';
 	import DeleteDialog from '../lib/components/DeleteDialog.svelte';
+	import DraftList from '../lib/components/DraftList.svelte';
 	import LoginDialog from '../lib/components/LoginDialog.svelte';
 	import Logo from '../lib/components/Logo.svelte';
 	import MealBar from '../lib/components/MealBar.svelte';
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
 	import { countViews, isInView, matches, popularTags, type View } from '../lib/filter';
-	import { canEdit } from '../lib/github';
+	import { loadDrafts, type PendingDraft } from '../lib/pageStore';
 	import type { Recipe } from '../lib/models';
 	import { loadRecipes, setFavorite, type SaveResult } from '../lib/recipeStore';
 	import { isDark, setDark } from '../lib/theme';
-	import { clearToken, storedToken } from '../lib/token';
+	import { editorToken, publishedRecipes } from '../lib/session';
+	import { clearToken } from '../lib/token';
+	import type { Snapshot } from './$types';
 
 	type Dialog =
 		| { type: 'login' }
 		| { type: 'add' }
+		| { type: 'assistant' }
 		| { type: 'edit'; recipe: Recipe }
 		| { type: 'delete'; recipe: Recipe };
 
@@ -34,6 +40,15 @@
 	let query = $state('');
 	let selectedTags = $state<string[]>([]);
 	let view = $state<View>();
+
+	let drafts = $state.raw<PendingDraft[]>([]);
+	let now = $state(Date.now());
+
+	// Coming back from a recipe page keeps the search.
+	export const snapshot: Snapshot<{ query: string; selectedTags: string[]; view?: View }> = {
+		capture: () => ({ query, selectedTags: [...selectedTags], view }),
+		restore: (saved) => ({ query, selectedTags, view } = saved)
+	};
 
 	/** Favorite changes that are still being saved, shown right away. */
 	const pending = new SvelteMap<string, boolean>();
@@ -59,26 +74,39 @@
 		dark = isDark();
 		// Show the published list right away; reading the data branch takes a few seconds.
 		await showPublished();
-		const stored = storedToken();
-		if (!stored) return;
 		try {
-			if (await canEdit(stored)) {
-				token = stored;
-				await reload();
-			} else {
-				clearToken();
-			}
+			token = await editorToken();
+			if (token) await reload();
 		} catch (error) {
 			console.error(error);
 		}
 	});
 
-	/** The list built into the site, which lags a few minutes behind the latest saves. */
+	async function reloadDrafts() {
+		if (!token) return void (drafts = []);
+		const editor = token;
+		try {
+			const loaded = await loadDrafts(editor);
+			if (token !== editor) return;
+			drafts = loaded;
+			now = Date.now();
+		} catch (error) {
+			console.error(error);
+			notice = 'Could not read the drafts.';
+		}
+	}
+
+	// Look for results while something is being read.
+	const reading = $derived(drafts.some((draft) => draft.job.status === 'reading'));
+	$effect(() => {
+		if (!reading) return;
+		const timer = setInterval(reloadDrafts, 15_000);
+		return () => clearInterval(timer);
+	});
+
 	async function showPublished() {
 		try {
-			const response = await fetch(resolve('recipes.json'), { cache: 'no-cache' });
-			if (!response.ok) throw new Error(`Loading the list failed with ${response.status}`);
-			recipes = await response.json();
+			recipes = await publishedRecipes();
 			loadError = '';
 		} catch (error) {
 			console.error(error);
@@ -90,6 +118,7 @@
 	/** Editors read the data branch directly; everyone else gets the published list. */
 	async function reload() {
 		if (!token) return showPublished();
+		const drafted = reloadDrafts();
 		try {
 			recipes = await loadRecipes(token);
 			loadError = '';
@@ -97,6 +126,7 @@
 			console.error(error);
 			notice = 'Could not read the latest recipes, showing the published list.';
 		}
+		await drafted;
 	}
 
 	function chooseAccent(color: string | null) {
@@ -136,6 +166,19 @@
 		pending.delete(recipe.id);
 	}
 
+	/** A recipe with a page is edited there, one without in the form. */
+	function edit(recipe: Recipe) {
+		if (recipe.hasPage) goto(`${resolve('/recipe')}?id=${encodeURIComponent(recipe.id)}&edit`);
+		else dialog = { type: 'edit', recipe };
+	}
+
+	async function readingStarted(started: boolean) {
+		dialog = undefined;
+		notice = started ? '' : 'The reading could not be started. Use "Try again" below.';
+		await reloadDrafts();
+		scrollTo(0, 0);
+	}
+
 	async function changed(result: SaveResult) {
 		dialog = undefined;
 		notice = result.rebuildTriggered
@@ -153,10 +196,13 @@
 	function logOut() {
 		clearToken();
 		token = null;
+		drafts = [];
 		notice = '';
 		reload();
 	}
 </script>
+
+<svelte:head><title>Recipe store</title></svelte:head>
 
 <header class="mb-4 flex flex-wrap items-center gap-3">
 	<Logo class="h-9" />
@@ -194,6 +240,19 @@
 	</p>
 {/if}
 
+{#if token && drafts.length}
+	<DraftList
+		{token}
+		{drafts}
+		recipes={shown}
+		{now}
+		onchanged={reloadDrafts}
+		onadd={() => (dialog = { type: 'add' })}
+		onassistant={() => (dialog = { type: 'assistant' })}
+		onerror={(message) => (notice = message)}
+	/>
+{/if}
+
 {#if loading}
 	<p class="text-stone-500">Loading recipes…</p>
 {:else if loadError}
@@ -203,7 +262,7 @@
 		{#each visible as recipe (recipe.id)}
 			<RecipeCard
 				{recipe}
-				onedit={token ? () => (dialog = { type: 'edit', recipe }) : undefined}
+				onedit={token ? () => edit(recipe) : undefined}
 				ondelete={token ? () => (dialog = { type: 'delete', recipe }) : undefined}
 				onfavorite={token ? () => toggleFavorite(recipe) : undefined}
 				saving={pending.has(recipe.id)}
@@ -218,9 +277,11 @@
 {#if dialog?.type === 'login'}
 	<LoginDialog onclose={() => (dialog = undefined)} onlogin={logIn} />
 {:else if token && dialog?.type === 'add'}
-	<RecipeDialog {token} onclose={() => (dialog = undefined)} onsaved={changed} />
+	<RecipeDialog {token} onclose={() => (dialog = undefined)} onsaved={changed} onassistant={() => (dialog = { type: 'assistant' })} />
+{:else if token && dialog?.type === 'assistant'}
+	<AssistantDialog {token} onclose={() => (dialog = undefined)} onback={() => (dialog = { type: 'add' })} onstarted={readingStarted} />
 {:else if token && dialog?.type === 'edit'}
-	<RecipeDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} onsaved={changed} />
+	<RecipeDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} onsaved={changed} onreading={readingStarted} />
 {:else if token && dialog?.type === 'delete'}
 	<DeleteDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} ondeleted={changed} />
 {/if}

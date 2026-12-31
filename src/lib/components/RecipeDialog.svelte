@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
-	import { onDestroy, untrack } from 'svelte';
+	import { onDestroy, onMount, untrack } from 'svelte';
 	import { shrinkImage } from '../images';
 	import { CATEGORIES, cleanTags, type Recipe } from '../models';
+	import { loadText, readAgain } from '../pageStore';
 	import { addRecipe, updateRecipe, type SaveResult } from '../recipeStore';
 	import { fileUrl } from '../urls';
 	import Modal from './Modal.svelte';
@@ -13,13 +14,19 @@
 		token,
 		recipe,
 		onclose,
-		onsaved
+		onsaved,
+		onassistant,
+		onreading
 	}: {
 		token: string;
 		/** Absent when adding a new recipe. */
 		recipe?: Recipe;
 		onclose: () => void;
 		onsaved: (result: SaveResult) => void;
+		/** Adding: switch to the AI assistant. */
+		onassistant?: () => void;
+		/** Editing: the AI assistant was started on the recipe's PDF. */
+		onreading?: (started: boolean) => void;
 	} = $props();
 
 	// The form starts from the recipe as it was when the dialog opened.
@@ -36,6 +43,31 @@
 	let saving = $state(false);
 	let error = $state('');
 	let objectUrl: string | undefined;
+	/** Undefined until loaded, which leaves the stored text alone. */
+	let text = $state<string | undefined>(initial ? undefined : '');
+	let starting = $state(false);
+
+	onMount(async () => {
+		if (!initial) return;
+		try {
+			text = await loadText(token, initial.id);
+		} catch (cause) {
+			console.error(cause);
+		}
+	});
+
+	async function tryAssistant() {
+		if (!recipe) return onassistant?.();
+		starting = true;
+		error = '';
+		try {
+			onreading?.((await readAgain(token, recipe)).started);
+		} catch (cause) {
+			console.error(cause);
+			error = 'Something went wrong, please try again later.';
+			starting = false;
+		}
+	}
 
 	onDestroy(() => objectUrl && URL.revokeObjectURL(objectUrl));
 
@@ -60,6 +92,12 @@
 		processingImage = false;
 	}
 
+	/** The file name is usually the recipe's title. */
+	function selectPdf(file: File | undefined) {
+		pdf = file;
+		if (file && !name.trim()) name = file.name.replace(/\.pdf$/i, '');
+	}
+
 	async function submit(event: SubmitEvent) {
 		event.preventDefault();
 		if (!name.trim() || !parsedTags.length || !categories.length) {
@@ -69,7 +107,7 @@
 		saving = true;
 		error = '';
 		try {
-			const input = { name, tags: parsedTags, categories };
+			const input = { name, tags: parsedTags, categories, text };
 			const files = { pdf, image };
 			onsaved(
 				recipe
@@ -121,13 +159,25 @@
 			<input id="tags" class="field" required placeholder="Separated by commas" bind:value={tags} />
 		</div>
 		<label class="block text-sm font-medium">
-			Recipe file
-			<input class="field mt-1 text-sm font-normal file:mr-3 file:cursor-pointer file:rounded-md file:border-0 file:bg-stone-200 file:px-3 file:py-1 file:text-sm file:font-medium" type="file" accept="application/pdf" required={!recipe} onchange={(event) => (pdf = event.currentTarget.files?.[0])} />
+			PDF
+			<input class="field mt-1 text-sm font-normal file:mr-3 file:cursor-pointer file:rounded-md file:border-0 file:bg-stone-200 file:px-3 file:py-1 file:text-sm file:font-medium" type="file" accept="application/pdf" required={!recipe} onchange={(event) => selectPdf(event.currentTarget.files?.[0])} />
 		</label>
+		{#if text !== undefined}
+			<label class="block text-sm font-medium">
+				Text <span class="font-normal text-stone-500">(optional, for search)</span>
+				<textarea class="field mt-1 font-normal" rows="4" placeholder="Ingredients, for example" bind:value={text}></textarea>
+			</label>
+		{/if}
 		{#if error}<p role="alert" class="text-sm text-red-600">{error}</p>{/if}
 		<div class="flex gap-2">
 			<button type="button" class="btn btn-secondary" onclick={onclose}>Close</button>
 			<button class="btn btn-primary" disabled={saving || processingImage}>{saving ? 'Saving…' : 'Save'}</button>
 		</div>
 	</form>
+	<div class="mt-4 border-t border-stone-200 pt-4 text-center">
+		<button type="button" class="btn btn-secondary" disabled={starting} onclick={tryAssistant}>
+			{starting ? 'Starting…' : 'Try out the AI assistant'}
+			<span class="chip bg-accent-200">New</span>
+		</button>
+	</div>
 </Modal>

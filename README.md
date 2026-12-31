@@ -7,6 +7,7 @@ Use a GitHub repository to store and search recipes.
 
 * Browse and search recipes by name and tags, without logging in
 * Add, edit and delete recipes (needs a GitHub token)
+* Experimental: recipe pages with scaling and unit conversion, read from a PDF or a link by Claude
 
 ## How it works
 
@@ -19,6 +20,32 @@ A static SvelteKit site hosted on GitHub Pages. There is no server: the reposito
   so they see changes at once.
 * Each save is a single commit on `data`, followed by a `repository_dispatch` event that rebuilds
   and deploys the site. Pushing to `data` by hand does not; run the "Deploy" workflow instead.
+
+## Recipe pages (experimental)
+
+"Try out the AI assistant" turns a PDF or a link into a page: the app commits the input to `drafts/` on
+`data` and triggers the "Read recipe" workflow, which runs Claude Code on it. The result is reviewed in
+the app and only then saved as `recipes/<id>/page.json`.
+
+One-time setup, so the workflow can use a Claude Pro or Max subscription:
+
+```bash
+claude setup-token                          # valid for one year
+gh secret set CLAUDE_CODE_OAUTH_TOKEN       # paste it
+```
+
+Subscription credentials may only serve the owner's own requests; if others should add recipes this way,
+their processing needs an API key instead. Runs count against the subscription's usage limits. The
+repository is public, so drafts and pages are too, which may matter for copyrighted recipe text.
+
+Existing recipes can be converted locally, in batches (needs `poppler-utils`, ImageMagick and a signed-in
+`claude`). Each becomes a draft to review in the app:
+
+```bash
+git -C data pull
+npm run convert -- "Borsch" "Kundjumi"
+git -C data add drafts && git -C data commit -m "Add drafts" && git -C data push origin HEAD:data
+```
 
 ## Development
 

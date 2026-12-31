@@ -1,4 +1,4 @@
-import { readdir, readFile } from 'node:fs/promises';
+import { access, readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseRecipe, type Recipe } from '../models';
 
@@ -8,7 +8,11 @@ export async function readIndex(recipesDir: string): Promise<Recipe[]> {
 	return Promise.all(
 		folders.sort().map(async (id) => {
 			const json = await readFile(join(recipesDir, id, 'recipe.json'), 'utf8');
-			return parseRecipe(id, json);
+			const hasPage = await access(join(recipesDir, id, 'page.json')).then(
+				() => true,
+				() => false
+			);
+			return { ...parseRecipe(id, json), hasPage };
 		})
 	);
 }

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { asset } from '$app/paths';
+	import { asset, resolve } from '$app/paths';
 	import type { Recipe } from '../models';
 	import { fileUrl } from '../urls';
 
@@ -28,7 +28,16 @@
 </script>
 
 <article class="relative flex flex-col overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm transition-shadow hover:shadow-md">
-	<a href={fileUrl(recipe.id, recipe.pdf)} target="_blank" rel="noopener" class="flex flex-1 flex-col">
+	<!-- A recipe with a page opens it; one without opens its PDF. -->
+	<a
+		href={recipe.hasPage ? `${resolve('/recipe')}?id=${encodeURIComponent(recipe.id)}` : fileUrl(recipe.id, recipe.pdf)}
+		target={recipe.hasPage ? undefined : '_blank'}
+		rel={recipe.hasPage ? undefined : 'noopener'}
+		class="relative flex flex-1 flex-col"
+	>
+		{#if !recipe.hasPage}
+			<span class="chip absolute top-2 left-12 bg-white/90 shadow">PDF ↗</span>
+		{/if}
 		<img
 			src={recipe.image ? fileUrl(recipe.id, recipe.image) : asset('placeholder.webp')}
 			alt=""
