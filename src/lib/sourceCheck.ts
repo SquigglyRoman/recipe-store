@@ -10,7 +10,8 @@ function words(text: string): string[] {
 		// Words that were split at the end of a line.
 		.replace(/(\p{L})-\s*\n\s*(\p{Ll})/gu, '$1$2')
 		.toLowerCase()
-		.match(/\p{L}+/gu) ?? [];
+		// U+FFFD is what a PDF's text has for a ligature it cannot name, such as "ff".
+		.match(/[\p{L}\uFFFD]*\p{L}[\p{L}\uFFFD]*/gu) ?? [];
 }
 
 /** Whether two words are at most `limit` letters apart (edit distance). */
@@ -47,10 +48,16 @@ export function checkSteps(page: RecipePage, source: string): Flag[] {
 
 	// A word the source does not have may be a fixed typo: it counts as the source's word.
 	const vocabulary = new Set(sourceWords);
-	const asInSource = (word: string) =>
-		vocabulary.has(word) || word.length < 4
-			? word
-			: (sourceWords.find((other) => close(word, other, word.length < 6 ? 1 : 2)) ?? word);
+	const unreadable = [...vocabulary]
+		.filter((word) => word.includes('\uFFFD'))
+		.map((word) => ({ word, pattern: new RegExp(`^${word.replaceAll('\uFFFD', '\\p{L}{1,3}')}$`, 'u') }));
+	const asInSource = (word: string) => {
+		if (vocabulary.has(word)) return word;
+		const ligature = unreadable.find(({ pattern }) => pattern.test(word));
+		if (ligature) return ligature.word;
+		if (word.length < 4) return word;
+		return sourceWords.find((other) => close(word, other, word.length < 6 ? 1 : 2)) ?? word;
+	};
 
 	return page.steps.flatMap((step) =>
 		step.text.flatMap((paragraph) => {

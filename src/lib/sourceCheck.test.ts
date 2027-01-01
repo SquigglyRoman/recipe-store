@@ -13,4 +13,9 @@ describe('checkSteps', () => {
 	it('flags rewritten steps', () => {
 		expect(checkSteps(page('Zuerst werden alle Zwiebeln in der Pfanne goldbraun geröstet.'), source)).toHaveLength(1);
 	});
+
+	it('reads past ligatures the PDF text has no letters for', () => {
+		const broken = `${'filler '.repeat(50)}Die Karto\uFFFDeln in Sti\uFFFDe schneiden und mit dem Lö\uFFFDel o\uFFFD wenden.`;
+		expect(checkSteps(page('Die Kartoffeln in Stifte schneiden und mit dem Löffel oft wenden.'), broken)).toEqual([]);
+	});
 });
