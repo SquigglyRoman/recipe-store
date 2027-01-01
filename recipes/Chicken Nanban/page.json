@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Vorbereitung 15 Minuten",
+    "Zubereitung 20 Minuten",
+    "Gesamt 35 Minuten",
+    "Autor: Riku"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{300 g} Veganes Hähnchen",
+        "{1} Ei",
+        "Mehl nach Belieben",
+        "Salz und Pfeffer nach Geschmack",
+        "{3 tbsp} neutrales Pflanzenöl, je nach Pfannengröße ggf. mehr",
+        "Wasser"
+      ]
+    },
+    {
+      "title": "Für die Nanban Sauce",
+      "items": [
+        "{2 tbsp} Sojasauce",
+        "{2 tbsp} Reisessig",
+        "{1 tbsp} Mirin",
+        "{2 tbsp} Zucker"
+      ]
+    },
+    {
+      "title": "Für die Tartar Sauce",
+      "items": [
+        "{1} gekochtes Ei",
+        "{50 g} Zwiebel",
+        "{3 tbsp} (japanische) Kewpie Mayonnaise",
+        "{1 tsp} Zitronensaft, alternativ Reisessig",
+        "{1/2 tsp} Zucker",
+        "Salz und Pfeffer nach Geschmack"
+      ]
+    },
+    {
+      "title": "Zum Servieren",
+      "items": [
+        "Frühlingszwiebeln, gehackt",
+        "Salat",
+        "{2} Portionen gekochter japanischer Rundkornreis"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Ei kochen und Zwiebeln vorbereiten",
+      "text": [
+        "Ei {+1} im heißen Wasser 12 Minuten hart kochen. Währenddessen Zwiebeln {+50 g} klein hacken und 3-4 Minuten im kalten Wasser ruhen lassen. Danach gut abtropfen und z.B. mit Küchenpapier abtrocknen."
+      ]
+    },
+    {
+      "title": "Ei schneiden",
+      "text": [
+        "Ei im kalten Wasser abschrecken, schälen und in kleine Würfel schneiden."
+      ]
+    },
+    {
+      "title": "Tartar Sauce anrühren",
+      "text": [
+        "In einer kleinen Schüssel das gewürfelte Ei und die Zwiebel dazu geben. Mit Mayonnaise {+3 tbsp}, Salz, Pfeffer, Reisessig {+1 tsp} und Zucker {+1/2 tsp} würzen und gut verrühren."
+      ]
+    },
+    {
+      "title": "Nanban Sauce mischen",
+      "text": [
+        "Für die Nanban Sauce Sojasauce {+2 tbsp}, Reisessig {+2 tbsp}, Mirin {+1 tbsp} und Zucker {+2 tbsp} in einer kleinen Schüssel gut vermischen."
+      ]
+    },
+    {
+      "title": "Hähnchen vorbereiten",
+      "text": [
+        "Nun das vegane Hähnchenfleisch {+300 g} in gleich große Stücke schneiden. Mit Salz und Pfeffer würzen. Ei {+1} verquirlen und etwas Mehl zum Panieren bereitlegen."
+      ]
+    },
+    {
+      "title": "Hähnchen panieren",
+      "text": [
+        "Die veganen Hähnchenstücke zunächst mit Mehl bestäuben und dann die veganen Hähnchenstücke ins verquirlte Ei hinein geben, bis alles bedeckt ist."
+      ]
+    },
+    {
+      "title": "Hähnchen anbraten",
+      "text": [
+        "In einer Pfanne bei mittlerer Hitze Öl {+3 tbsp} dazu geben und gut verteilen. Der gesamte Pfannenboden sollte bedeckt sein. Die veganen Hähnchenstücke in die Pfanne legen und anbraten. Nach 3 Minuten oder wenn das Fleisch außen leicht goldbraun wird, wenden und weitere 3 Minuten anbraten lassen."
+      ]
+    },
+    {
+      "title": "Mit Nanban Sauce würzen",
+      "text": [
+        "Überschüssiges Öl mit einem Küchenpapier abtupfen und die Nanban Sauce dazu gießen. Die veganen Hähnchenstücke einmal wenden, damit sie komplett die Sauce aufnehmen. Danach das Fleisch zur Seite legen und unter ständigem Rühren kurz die Sauce kochen lassen, bis sie leicht dickflüssig wird."
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": [
+        "Zusammen mit der restlichen Nanban Sauce, Tartar Sauce und optional Frühlingszwiebeln servieren. Mit Reis und Salat genießen. Fertig!"
+      ]
+    }
+  ],
+  "notes": [
+    "Zwiebel in kaltem Wasser einweichen – Die gewürfelte Zwiebel wird kurz in kaltes Wasser gelegt. So verliert sie beim Verzehr die etwas unangenehme Schärfe. Vergiss außerdem nicht, die Zwiebeln nach dem Prozess gut abzutrocknen, ansonsten wird die Tartarsauce von Beginn an wässrig.",
+    "Hähnchen nicht zu früh wenden oder bewegen – Sobald das Hähnchen in die Pfanne gelegt wird, sollte es für die ersten Minuten nicht bewegt werden, ansonsten könnte dadurch die dünne Panade zerbrechen.",
+    "Die Nanban Sauce bei zu hoher Hitze dazu geben – Ist die Hitze zu hoch, wenn du die Sauce zur Pfanne dazu gibst, kann sie schnell anbrennen und bitter werden. Achte also darauf, dass die Hitze nicht zu hoch ist."
+  ]
+}
