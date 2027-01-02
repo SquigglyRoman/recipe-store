@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 18,
+    "unit": "falafel balls"
+  },
+  "meta": [
+    "Prep Time: 45 mins",
+    "Cook Time: 10 mins",
+    "Total Time: 55 mins",
+    "Author: Lisa Bryan"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{200 g} dried chickpeas soaked overnight (don't use canned chickpeas)",
+        "{80 g} roughly chopped onion",
+        "{60 g} roughly chopped parsley about a one large bunch",
+        "{16 g} roughly chopped cilantro about a one large bunch",
+        "{1} small green chile pepper serrano or jalapeno pepper",
+        "{3} garlic cloves",
+        "{1 tsp} cumin",
+        "{1 tsp} salt",
+        "{1/2 tsp} cardamom",
+        "{1/4 tsp} black pepper",
+        "{2 tbsp} chickpea flour (or other flour)",
+        "{1/2 tsp} baking soda",
+        "oil for frying",
+        "water",
+        "lemon juice (optional)",
+        "tahini sauce (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the chickpeas",
+      "text": [
+        "The night before, soak the dried chickpeas {+200 g} in water. Make sure the water covers the chickpeas by {=2-3 in}, as they'll triple in size."
+      ]
+    },
+    {
+      "title": "Fill the food processor",
+      "text": [
+        "Drain and rinse the chickpeas and add them to your food processor, along with the onion {+80 g}, parsley {+60 g}, cilantro {+16 g}, pepper {+1}, garlic {+3}, cumin {+1 tsp}, salt {+1 tsp}, cardamom {+1/2 tsp} and black pepper {+1/4 tsp}."
+      ]
+    },
+    {
+      "title": "Pulse the mixture",
+      "text": [
+        "Pulse the food processor several times until the mixture resembles the texture of coarse sand."
+      ]
+    },
+    {
+      "title": "Add flour and chill",
+      "text": [
+        "Transfer the falafel mixture to a bowl and add the chickpea flour {+2 tbsp} and baking soda {+1/2 tsp}. Stir together, then cover or add a lid and refrigerate the mixture for 30 minutes to one hour."
+      ]
+    },
+    {
+      "title": "Form the falafel",
+      "text": [
+        "Use your hands, an ice cream scoop or falafel scoop to form the falafel into balls or patties. If you find the mixture is too wet, you can add another tablespoon of chickpea flour. If it's too dry and crumbly, you can add a teaspoon or two of water or lemon juice."
+      ]
+    },
+    {
+      "title": "Deep fry",
+      "text": [
+        "Once the falafel are formed, you can cook them by your preferred method mentioned above. To deep fry the falafel, add about {=3 in} of oil to a pot on medium heat. Heat the oil to {=175 °C}. Cook the falafel in batches (about 6 to 8 at a time) for 1 to 2 minutes or until golden."
+      ]
+    },
+    {
+      "title": "Check the color and drain",
+      "text": [
+        "Use a skimmer to check the color of the falafel and make sure they don't over cook. Then remove them to a paper towel-lined plate."
+      ]
+    },
+    {
+      "title": "Serve",
+      "text": [
+        "Serve the falafel immediately, while warm and crispy on the outside. They're delicious served with tahini sauce as well."
+      ]
+    }
+  ]
+}
