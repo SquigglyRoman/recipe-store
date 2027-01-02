@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit: ca. 1 Stunde",
+    "Koch-/Backzeit: ca. 10 Minuten",
+    "Gesamtzeit: ca. 1 Stunde 10 Minuten",
+    "Schwierigkeitsgrad: normal",
+    "Rezept von: Julchenmama"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{1/2 kg} Kartoffel(n), vorwiegend festkochend",
+        "{250 g} Mehl",
+        "{50 g} Grieß",
+        "etwas Salz",
+        "Wasser"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig zubereiten",
+      "text": [
+        "Die Kartoffeln {+1/2 kg} kochen, bis sie gar sind, aber nicht zerfallen. Noch heiß pellen und durch die Presse drücken. Sofort mit Mehl {+250 g}, Grieß {+50 g} und Salz (abschmecken) vermengen und zu einem glatten Teig verarbeiten. Bei Bedarf etwas Mehl hinzugeben. Den Teig etwas ruhen lassen."
+      ]
+    },
+    {
+      "title": "Gnocchi formen",
+      "text": [
+        "Aus dem Teig etwa daumendicke Rollen formen, davon etwa daumenbreite Stücke abschneiden und nach Belieben formen. Ich habe sie nur einmal kurz in der Hand gerollt, so entstand eine Rille in der Mitte für die Soße."
+      ]
+    },
+    {
+      "title": "Gnocchi garen",
+      "text": [
+        "In siedendem Salzwasser gar ziehen lassen. Wenn die Gnocchi oben schwimmen, sind sie gar."
+      ]
+    }
+  ]
+}
