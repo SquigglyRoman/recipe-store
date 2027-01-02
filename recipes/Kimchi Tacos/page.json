@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Total Time: 30 mins",
+    "Author: Desiree Nielsen, RD"
+  ],
+  "ingredients": [
+    {
+      "title": "Smashed Chickpeas",
+      "items": [
+        "{3 tbsp} gluten free tamari",
+        "{2 tsp} sesame oil",
+        "{1 tsp} pure maple syrup",
+        "{1-2 tsp} Sriracha",
+        "{2 tbsp} avocado oil",
+        "{1} medium carrot, diced",
+        "{2} cloves garlic, minced",
+        "{2 tsp} ginger, minced",
+        "{2} {=398 ml} cans chickpeas"
+      ]
+    },
+    {
+      "title": "Avocado Crema",
+      "items": [
+        "{1} avocado",
+        "water",
+        "lime juice",
+        "salt",
+        "cumin"
+      ]
+    },
+    {
+      "title": "For Serving",
+      "items": [
+        "{8} corn tortillas",
+        "{1 cup} cilantro, chopped",
+        "{1/2 cup} vegan kimchi, chopped",
+        "avocado crema",
+        "{1} lime, quartered",
+        "{2} radishes, thinly sliced on a mandolin",
+        "cucumber salad or tater tots (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the sauce",
+      "text": [
+        "In a small bowl, whisk tamari {+3 tbsp}, sesame oil {+2 tsp}, maple syrup {+1 tsp} and Sriracha {+1-2 tsp}. Set aside."
+      ]
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": [
+        "Heat avocado oil {+2 tbsp} in a large skillet over medium heat, then add carrot {+1} and cook for three minutes, stirring occasionally until it begins to turn golden brown. Add garlic {+2} and ginger {+2 tsp}, stirring frequently for one minute."
+      ]
+    },
+    {
+      "title": "Smash the chickpeas",
+      "text": [
+        "Add the chickpeas {+2} and smash with the back of a fork until ¾ of the chickpeas have been smashed. Turn off the heat and stir in sauce until well combined."
+      ]
+    },
+    {
+      "title": "Blend the avocado crema",
+      "text": [
+        "In a small blender or bullet, add the avocado {+1}, water, lime juice, salt and cumin and blend until well combined. Use additional water as needed to adjust consistency if you want a more drizzle-able crema."
+      ]
+    },
+    {
+      "title": "Assemble and serve",
+      "text": [
+        "To serve, divide chickpea mixture among {8} corn tortillas. Top each taco with {=1 tbsp} kimchi, drizzle with avocado crema and add cilantro {+1 cup} and radishes {+2}. Serve two tacos with a lime wedge."
+      ]
+    }
+  ]
+}
