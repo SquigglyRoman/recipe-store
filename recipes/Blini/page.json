@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "items": [
+        "{200 g} Mehl",
+        "{400 ml} Milch",
+        "{1 tbsp} Grieß",
+        "{1} Päckchen Backpulver",
+        "Prise Salz",
+        "{2 tbsp} Zucker",
+        "Schuß Öl",
+        "gezuckerte Kondensmilch o.ä. (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mischen und braten",
+      "text": [
+        "Mischen und goldbraun anbraten. Mit gezuckerter Kondensmilch o.ä. servieren."
+      ]
+    }
+  ]
+}
