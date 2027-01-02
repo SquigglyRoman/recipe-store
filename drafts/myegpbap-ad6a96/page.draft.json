@@ -1,0 +1,101 @@
+{
+  "name": "Einfaches Kimchi",
+  "tags": [
+    "Beilage",
+    "Kohl",
+    "Koreanisch",
+    "Chili",
+    "Asiatisch"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [],
+  "kitchens": [
+    "Koreanisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "en",
+    "meta": [
+      "Maangchi"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "{10 lb} baechu (napa cabbage)",
+          "{1 cup} kosher salt",
+          "{1/2 cup} sweet rice flour",
+          "{1/4 cup} sugar",
+          "{3 cup} water",
+          "{1 cup} of crushed garlic",
+          "{1-2 tbsp} ginger, minced",
+          "{1 cup} onion, minced",
+          "{1 cup} fish sauce",
+          "salty, fermented squid (see FAQ, above)",
+          "{2 1/2 cup} Korean hot pepper flakes (gochugaru) (to taste)",
+          "{2 cup} leek, chopped",
+          "{10} green onions (diagonally sliced)",
+          "{1/4 cup} of carrot, julienned",
+          "{2 cup} Korean radish, julienned"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the cabbage",
+        "text": [
+          "Trim the discolored outer leaves of the napa cabbage {+10 lb}.",
+          "Cut the cabbage lengthwise into quarters and remove the cores. Chop it up into bite size pieces.",
+          "Soak the pieces of cabbage in cold water and put the soaked cabbage into a large basin. Sprinkle salt {+1 cup}.",
+          "Every 30 minutes, turn the cabbage over to salt evenly (total salting time will be 1½ hours).",
+          "1½ hours later, rinse the cabbage in cold water 3 times to clean it thoroughly.",
+          "Drain the cabbage and set aside."
+        ]
+      },
+      {
+        "title": "Make porridge",
+        "text": [
+          "Put {3 cup} of water and sweet rice flour {+1/2 cup} in a pot and mix it well and bring to a boil. Keep stirring until the porridge makes bubbles (about 5 minutes).",
+          "Add {1/4 cup} sugar. Stir and cook for a few more minutes until it’s translucent.",
+          "Cool it down."
+        ]
+      },
+      {
+        "title": "Make kimchi paste",
+        "text": [
+          "Place the cold porridge into a large bowl. Now you will add all your ingredients one by one.",
+          "Add fish sauce {+1 cup}, hot pepper flakes {+2 1/2 cup}, crushed garlic {+1 cup}, minced ginger {+1-2 tbsp}, and minced onion {+1 cup}.",
+          "*tip: it’s much easier to use a food processor!",
+          "Wash and drain the salty squid. Chop it up and add it to the kimchi paste.",
+          "*tip: how to prepare salty squid is posted on the FAQ above!",
+          "Add green onions {+10}, chopped leek {+2 cup}, Korean radish {+2 cup}, and carrot {+1/4 cup}.",
+          "Mix all ingredients well and your kimchi paste is done."
+        ]
+      },
+      {
+        "title": "Action! Mix the cabbage with the kimchi paste!",
+        "text": [
+          "Put the kimchi paste in a large basin and add all the cabbage. Mix it by hand.",
+          "*tip: If your basin is not large enough to mix all the ingredients at once, do it bit by bit.",
+          "Put the kimchi into an air-tight sealed plastic container or glass jar.",
+          "You can eat it fresh right after making or wait until it’s fermented."
+        ]
+      }
+    ],
+    "notes": [
+      "I usually put all my kimchi in the fridge except for a little bit in a small container. I like fresh kimchi, so this way the kimchi in the fridge ferments slowly and stays fresh, while the smaller container ferments faster and gets sour. I use this sour kimchi for making things like kimchi jjigae where sour kimchi is better. Then, when the small container is empty, I fill it up again with kimchi from the big container. It takes a little management, but experiment and you’ll get the hang of it!",
+      "Rinse the squid thoroughly until not slippery and drain it (you can skin it if you want).",
+      "Dry the squid with paper towel or cotton and chop it up.",
+      "Add it to your kimchi paste!"
+    ]
+  },
+  "flags": [
+    {
+      "message": "The squid preparation instructions in the source start at item 4; items 1-3 are missing from the provided pages. Check whether to keep this partial note or complete it.",
+      "quote": "Rinse the squid thoroughly until not slippery and drain it (you can skin it if you want)."
+    }
+  ],
+  "images": []
+}
