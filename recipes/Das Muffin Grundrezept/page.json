@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 12,
+    "max": 14,
+    "unit": "Stück"
+  },
+  "ingredients": [
+    {
+      "items": [
+        "{100 g} Butter",
+        "{200 g} Zucker",
+        "{2} Eier",
+        "{250 ml} Joghurt oder Buttermilch",
+        "{300 g} Mehl",
+        "{1 tsp} Backpulver",
+        "{1 tsp} Natron",
+        "1 Prise Salz",
+        "{3-5 tbsp} Milch",
+        "{100 g} Schokoladendrops"
+      ]
+    },
+    {
+      "title": "Für das Topping",
+      "items": [
+        "{100 g} Schokolade",
+        "{100 g} Butter",
+        "Essbares Konfetti oder Zuckerperlen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Feuchte Zutaten verrühren",
+      "text": [
+        "Butter {+100 g} und Zucker {+200 g} schaumig schlagen. Eier {+2} unterschlagen. Joghurt oder Buttermilch {+250 ml} langsam zugeben."
+      ]
+    },
+    {
+      "title": "Teig fertigstellen",
+      "text": [
+        "Mehl {+300 g}, Backpulver {+1 tsp}, Natron {+1 tsp} und Salz mischen und auf die Masse sieben. Alles zu einem schönen Teig vermengen. Wenn der Teig zu dick ist, gebt etwas Milch {+3-5 tbsp} hinzu bis er dickflüssig und zäh vom Löffel fällt. Er darf nicht zu flüssig werden. Hebt zum Schluss die Schokolade {+100 g} unter."
+      ]
+    },
+    {
+      "title": "Ofen vorheizen und Förmchen befüllen",
+      "text": [
+        "Backofen auf {=175 °C} Ober-/Unterhitze oder {=160 °C} Umluft vorheizen. Jeweils ein Förmchen in eine Mulde eines Muffinblechs geben und zu 2/3 mit Teig befüllen."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Auf mittlerer Schiene 20-25 Minuten backen. Stäbchenprobe machen und komplett auskühlen lassen."
+      ]
+    },
+    {
+      "title": "Glasieren und dekorieren",
+      "text": [
+        "Für die Glasur Schokolade {+100 g} und Butter {+100 g} im Wasserbad schmelzen und die fertigen Muffins kopfüber eintauchen. Nach Herzenslust dekorieren."
+      ]
+    }
+  ],
+  "notes": [
+    "Für Vanilla Muffin etwas Zimt und Muskatnuss hinzufügen. Für Schokoladenmuffins {100 g} Kakao und einen Esslöffel löslichen Kaffee."
+  ]
+}
