@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 8,
+    "unit": "servings"
+  },
+  "meta": [
+    "Total time 1 hour 15 min",
+    "Preparation 30 min",
+    "Baking 45 min"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{200 g} of Spinach",
+        "{6 tbsp} of Olive or Sunflower Oil",
+        "{5} Eggs",
+        "{1} Greek yoghurt (about {=150 g})",
+        "{400 g} of Cottage Cheese or equivalent",
+        "{150 g} of Feta or equivalent",
+        "{1 tsp} of dried or fresh Thyme",
+        "{200 ml} of Sparkling Water",
+        "{1} small clove of Garlic",
+        "{1 tsp} of Unrefined Salt (or more depending on taste or variety of cheese used, that can be more or less salty)",
+        "{500 g} of Filo Pastry",
+        "Green salad seasoned with some herbs (optional)",
+        "Natural yogurt (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the spinach",
+      "text": [
+        "Wash and slice the spinach {+200 g} leaves. Stir them with {1} pressed garlic clove and {1 tbsp} of olive oil over medium heat, for about ten minutes."
+      ]
+    },
+    {
+      "title": "Make the filling",
+      "text": [
+        "While cooking spinach, break {4} eggs in a large enough bowl and whisk them with salt {+1 tsp} to make them slightly foamy. Add cottage cheese {+400 g}, crumbled feta cheese {+150 g}, Greek yogurt {+150 g}, sparkling water {+200 ml}, thyme {+1 tsp} and {2 tbsp} of olive oil. Mix well, add the spinach and mix again."
+      ]
+    },
+    {
+      "title": "Line the dish and preheat the oven",
+      "text": [
+        "Grease a large baking dish with {2 tbsp} of olive oil and spread two sheets of filo pastry to cover the entire bottom. Put aside two sheets for later.",
+        "Preheat the oven at {=220 °C}."
+      ]
+    },
+    {
+      "title": "Layer the filo",
+      "text": [
+        "Take the filo sheets one by one and dip them in the cheese/spinach mixture to soak them well. Crumple them to form like balls of paper (not too tight) that one wants to throw away. Place them delicately one beside the other without squeezing them (they would rise and spread a bit while baking). There could easily be enough filo pastry \"balls\" for two floors depending on the size of your dish. It is perfectly fine as long as you do not squeeze them.",
+        "When all the filo sheets are placed in the dish, pour the rest of the preparation over them and even the surface.",
+        "Cover the top with the two filo sheets that were reserved at the beginning so as to cover the whole surface."
+      ]
+    },
+    {
+      "title": "Cut and brush",
+      "text": [
+        "Pre-cut the gibanica into large squares. Preferably with a sharp knife and holding delicately with your fingers the sheets on top.",
+        "Whisk briefly with a fork {1} egg with a tablespoon of olive oil. Pour the mixture on top and spread all over with a baking brush."
+      ]
+    },
+    {
+      "title": "Bake and serve",
+      "text": [
+        "Bake at {=220 °C} for about 45 minutes.",
+        "When the gibanica is ready, serve it rather warm with, for example, a nice green salad seasoned with some herbs or, as we did in my childhood, with a glass of natural yogurt."
+      ]
+    }
+  ]
+}
