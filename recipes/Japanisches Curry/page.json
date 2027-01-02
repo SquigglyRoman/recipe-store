@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 5,
+    "unit": "servings"
+  },
+  "meta": [
+    "Vorbereitung: 20 Min.",
+    "Zubereitung: 30 Min."
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{600 g} ungekochter japanischer Rundkornreis, zu finden unter \"Sushi Reis\""
+      ]
+    },
+    {
+      "title": "Für das Curry",
+      "items": [
+        "{110 g} Japanische Currywürfel ({4} kleine Würfel ergeben ca. {110 g})",
+        "{250 g} Kartoffeln, festkochend",
+        "{100 g} Karotten",
+        "{300 g} Zwiebeln",
+        "{700 ml} Wasser",
+        "Öl"
+      ]
+    },
+    {
+      "title": "Für das Chicken Katsu (pro Portion)",
+      "items": [
+        "1 Hähnchenbrustfilet",
+        "0.5 Ei",
+        "Panko nach Belieben",
+        "Mehl nach Belieben",
+        "Salz und Pfeffer nach Belieben"
+      ]
+    },
+    {
+      "title": "Oder für das Tofu Katsu (pro Portion)",
+      "items": [
+        "1 Scheibe Tofu (jeweils ca. {=150 g}), fest oder Naturtofu",
+        "Salz nach Belieben",
+        "Panko nach Belieben"
+      ]
+    },
+    {
+      "title": "Mehlmischung (für das Tofu Katsu, pro Portion)",
+      "items": [
+        "2 EL Wasser, je nach Konsistenz anpassen",
+        "2.5 EL Mehl, je nach Konsistenz anpassen",
+        "1 Prise Salz"
+      ]
+    },
+    {
+      "title": "Zum Servieren",
+      "items": [
+        "Beni Shoga (japanischer roter eingelegter Ingwer) (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Reis kochen",
+      "text": [
+        "Den Reis {+600 g} vorbereiten und im Reiskocher oder im Topf kochen."
+      ]
+    },
+    {
+      "title": "Gemüse schneiden",
+      "text": [
+        "Kartoffeln {+250 g} und Karotten {+100 g} schälen und zusammen mit Zwiebeln {+300 g} in mundgerechte Stücke schneiden."
+      ]
+    },
+    {
+      "title": "Gemüse anbraten",
+      "text": [
+        "In einem Topf mit etwas Öl das Gemüse bei mittlerer Hitze für ca. 5 Minuten unter gelegentlichem Rühren anbraten."
+      ]
+    },
+    {
+      "title": "Köcheln lassen",
+      "text": [
+        "Wasser {+700 ml} in den Topf gießen und aufkochen lassen. Bei schwacher Hitze mit Deckel ca. 15 Minuten köcheln lassen, bis alles durchgegart ist."
+      ]
+    },
+    {
+      "title": "Currywürfel auflösen",
+      "text": [
+        "Die Curry Würfel {+110 g} zum Topf geben, für ca. 5 Minuten weiter köcheln lassen und umrühren, bis sie komplett aufgelöst sind und eine dickflüssige Konsistenz entsteht. Das Curry ist nun servierbereit."
+      ]
+    },
+    {
+      "title": "Für das Chicken Katsu",
+      "text": [
+        "Für das Katsu nehmen wir das Fleisch und klopfen es, bis es ca. {=1-1.5 cm} dick wird. Dann würzen wir es gut mit Salz und Pfeffer. Das Fleisch wird dann paniert, zunächst mit Mehl, dann im verquirlten Ei, und schließlich mit Panko. Es sollte so gut wie möglich mit Panko bedeckt sein."
+      ]
+    },
+    {
+      "title": "Oder das Tofu Katsu",
+      "text": [
+        "Vom Tofublock ca. {=1 cm} dicke Scheiben abschneiden und diese salzen. Mit Küchenpapier oder einem Tuch umwickeln, leicht beschweren und für min. 15 Minuten ruhen lassen. Mehl, Wasser und Salz für die Mehlmischung vermengen. Es sollte eine dickflüssige Konsistenz ergeben, die gut klebt. Die Tofuscheiben gut eintunken und dann gründlich in Panko wälzen."
+      ]
+    },
+    {
+      "title": "Katsu frittieren",
+      "text": [
+        "Jetzt nur noch in einer Pfanne mit Öl bei mittlerer Hitze auf beiden Seiten jeweils 2-3 Minuten frittieren, bis sie goldbraun werden. In kleine Stücke schneiden."
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": [
+        "Auf einem Teller heißen Reis, dann das Curry und zum Schluss das Katsu servieren. Optional mit Beni Shoga (japanischer roter eingelegter Ingwer) garnieren. Fertig!"
+      ]
+    }
+  ]
+}
