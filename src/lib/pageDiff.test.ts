@@ -58,8 +58,8 @@ describe('checkSteps', () => {
 		).toEqual([]);
 	});
 
-	it('flags rewritten steps and unreadable sources', () => {
+	it('flags rewritten steps, not unreadable sources', () => {
 		expect(check('Now whisk all of the sauces together with a bit of water.')).toHaveLength(1);
-		expect(checkSteps(page, '')).toHaveLength(1);
+		expect(checkSteps(page, '')).toEqual([]);
 	});
 });
