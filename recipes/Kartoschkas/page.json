@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 16,
+    "unit": "servings"
+  },
+  "meta": [
+    "Vorbereitung: 10 Min.",
+    "Zubereitung: 10 Min.",
+    "Gesamt: 20 Min.",
+    "Alexander Rohleder"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{300 g} Tortenboden",
+        "{100 g} gemahlene Haselnüsse",
+        "{100 g} Paniermehl",
+        "{200 g} Karamell Kondensmilch - gezuckert und gekocht",
+        "{150 g} Kondensmilch - gezuckert",
+        "{50 g} Butter",
+        "{80 g} Schokostreusel - Vollmilch",
+        "{20 g} Kakao - süßes Getränkepulver"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Alle Zutaten in Schüssel geben",
+      "text": [
+        "Stelle dir eine Teigschüssel bereit.",
+        "Halte den Tortenboden {+300 g} über die Schüssel und zerbrösel ihn in kleine Teile.",
+        "Gebe die gemahlenen Haselnusskerne {+100 g}, das Paniermehl {+100 g}, die Butter {+50 g}, die Kondensmilch {+350 g} und die Schokostreusel {+80 g} hinzu."
+      ]
+    },
+    {
+      "title": "Zutaten vermischen",
+      "text": [
+        "Ziehe am besten Handschuhe an und vermenge alle Zutaten, bis es zu einer einheitlichen Masse wird."
+      ]
+    },
+    {
+      "title": "Anrichten",
+      "text": [
+        "Nimm einen flachen, großen Teller und bestreue ihn mit Kakaopulver {+20 g} (wie auf einer Panierstraße).",
+        "Forme danach die Masse in kleine Kugeln oder Kartoffeln und rolle sie auf dem Teller über dem Kakao, bis die gesamte Kartoschka mit Kakaopulver überzogen ist. Damit werden sie außen trocken und können besser in die Hand genommen werden."
+      ]
+    }
+  ]
+}
