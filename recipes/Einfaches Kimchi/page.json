@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "language": "en",
+  "meta": [
+    "By Maangchi",
+    "Salting time: 2 hours",
+    "Salted squid (optional): 1 week ahead"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{10 lb} baechu (napa cabbage)",
+        "{1 cup} kosher salt for the cabbage, plus {3 tbsp} if preparing the optional squid",
+        "{1/2 cup} sweet rice flour",
+        "{1/4 cup} sugar",
+        "{3 cup} water for the porridge, plus more for soaking and rinsing",
+        "{1 cup} crushed garlic",
+        "{1-2 tbsp} ginger, minced",
+        "{1 cup} onion, minced",
+        "{1 cup} fish sauce",
+        "Salted, fermented squid, made from {300 g} very fresh squid (optional; see “Prepare the salted squid” below)",
+        "{2 1/2 cup} Korean hot pepper flakes (gochugaru) (to taste)",
+        "{2 cup} leek or Asian chives, chopped",
+        "{10} green onions (diagonally sliced)",
+        "{1/4 cup} carrot, cut into matchsticks",
+        "{12 oz} of peeled Korean radish, cut into matchsticks, about {2 cup}"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the salted squid (optional; 1 week ahead)",
+      "text": [
+        "Clean {300 g} of very fresh squid by removing the guts and backbone, then rinse well.",
+        "Add {3 tbsp} kosher salt and mix with a spoon.",
+        "Transfer to a container or glass jar, cover, and refrigerate for 1 week.",
+        "Rinse thoroughly until no longer slippery, then drain. Remove the skin if you like.",
+        "Pat dry with paper towels or a clean cotton cloth, chop, and add to the kimchi paste."
+      ]
+    },
+    {
+      "title": "Prepare the cabbage",
+      "text": [
+        "Trim the discolored outer leaves of the napa cabbage.",
+        "Cut the cabbage lengthwise into quarters and remove the cores. Chop it into bite-sized pieces.",
+        "Soak the pieces of cabbage in cold water, then transfer the wet cabbage to a large basin. Sprinkle the {1 cup} kosher salt evenly over the cabbage and toss well.",
+        "Every 30 minutes, turn the cabbage over to salt evenly (total salting time will be 2 hours).",
+        "2 hours later, rinse the cabbage in cold water 3 times to clean it thoroughly.",
+        "Drain the cabbage and set aside."
+      ]
+    },
+    {
+      "title": "Make porridge",
+      "text": [
+        "Put {3 cup} of water and sweet rice flour {+1/2 cup} in a pot and mix it well and bring to a boil. Keep stirring until the porridge makes bubbles (about 5 minutes).",
+        "Add {1/4 cup} sugar. Stir and cook for a few more minutes until it’s translucent.",
+        "Let it cool completely."
+      ]
+    },
+    {
+      "title": "Make kimchi paste",
+      "text": [
+        "Place the cooled porridge into a large bowl. Now you will add all your ingredients one by one.",
+        "Add fish sauce {+1 cup}, hot pepper flakes {+2 1/2 cup}, crushed garlic {+1 cup}, minced ginger {+1-2 tbsp}, and minced onion {+1 cup}.",
+        "*tip: it’s much easier to use a food processor!",
+        "If using the salted squid, rinse and drain it, then chop it and add it to the kimchi paste. The squid is optional, so you can leave it out.",
+        "Add green onions {+10}, chopped leek or Asian chives {+2 cup}, Korean radish {+12 oz}, and carrot {+1/4 cup}.",
+        "Mix all ingredients well and your kimchi paste is done."
+      ]
+    },
+    {
+      "title": "Action! Mix the cabbage with the kimchi paste!",
+      "text": [
+        "Add the cabbage to the kimchi paste and mix well by hand.",
+        "*tip: If your basin is not large enough to mix all the ingredients at once, do it bit by bit.",
+        "Transfer the kimchi to a clean, food-safe container or glass jar. Press it down firmly to remove air pockets. Leave some space at the top so the juices have room to rise during fermentation, then cover.",
+        "You can eat it fresh right after making or wait until it’s fermented."
+      ]
+    },
+    {
+      "title": "Serve, ferment, and store",
+      "text": [
+        "You can eat kimchi fresh or let it ferment in the refrigerator. It will gradually become more sour. The time this takes depends on the temperature and your taste.",
+        "For faster fermentation of a batch made without the optional squid, leave the covered container at room temperature for about a couple of days, depending on the warmth of your kitchen. Set it on a tray to catch any overflowing juices. When it tastes pleasantly sour, refrigerate it. If you use a tightly sealed jar or a container, open the lid occasionally to release any built-up gas."
+      ]
+    }
+  ],
+  "notes": [
+    "I usually put all my kimchi in the fridge except for a little bit in a small container. I like fresh kimchi, so this way the kimchi in the fridge ferments slowly and stays fresh, while the smaller container ferments faster and gets sour. I use this sour kimchi for making dishes like kimchi jjigae where sour kimchi should be used. Then, when the small container is empty, I fill it up again with kimchi from the big container. It takes a little management, but experiment and you’ll get the hang of it!"
+  ]
+}
