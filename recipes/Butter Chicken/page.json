@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "language": "en",
+  "ingredients": [
+    {
+      "title": "For the chicken",
+      "items": [
+        "{300 g} Chicken breast boneless",
+        "{1 tbsp} Ginger garlic paste",
+        "{1 tbsp} Red chilli powder",
+        "Salt to taste",
+        "Oil to pan fry"
+      ]
+    },
+    {
+      "title": "For the gravy",
+      "items": [
+        "{500 g} roughly chopped tomatoes",
+        "{100 g} roughly cut red onions",
+        "{1 tbsp} garlic paste",
+        "{50 g} cashew",
+        "{1 tsp} kasoori methi",
+        "{1/2 tsp} garam masala",
+        "{4 tbsp} sugar",
+        "{2 tbsp} kashmiri chilli powder",
+        "{5 tbsp} butter",
+        "{3 tbsp} cream",
+        "{2 tbsp} malt vinegar / {1.5 tbsp} White Vinegar",
+        "Salt to taste",
+        "Oil",
+        "Water"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinate the chicken",
+      "text": [
+        "Marinate the chicken {+300 g} with ginger paste, garlic paste, red chili powder {+1 tbsp}, and salt and keep it aside for 15 to 20 minutes."
+      ]
+    },
+    {
+      "title": "Fry the chicken",
+      "text": [
+        "In a pan, heat some oil then fry the marinated chicken pieces in it, once done place it into a bowl."
+      ]
+    },
+    {
+      "title": "Cook onions, tomatoes and cashews",
+      "text": [
+        "In the same pan add onion {+100 g}, oil, a spoonful of butter and once the onions are cooked add tomatoes {+500 g} and cashew nuts {+50 g}."
+      ]
+    },
+    {
+      "title": "Season and simmer",
+      "text": [
+        "Add some water and garlic paste {+1 tbsp}, salt, malt vinegar {+2 tbsp}, sugar {+4 tbsp}, garam masala powder {+1/2 tsp}, and chili powder {+2 tbsp}. Evenly mix it and let it simmer for 15-20 minutes."
+      ]
+    },
+    {
+      "title": "Purée",
+      "text": [
+        "Churn the mixture into a fine puree."
+      ]
+    },
+    {
+      "title": "Strain",
+      "text": [
+        "Strain it back into the same pan, make sure there is minimal wastage."
+      ]
+    },
+    {
+      "title": "Finish and garnish",
+      "text": [
+        "Add butter, cream, chicken and kasoori meethi and let it simmer for 5-7 minutes.",
+        "Garnish it with cream and kasoori meethi."
+      ]
+    }
+  ]
+}
