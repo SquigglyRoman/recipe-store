@@ -78,16 +78,23 @@ Inside the braces only numbers and these units: `g kg ml l tsp tbsp cup oz lb °
 
 ## Flags
 
-The user checks every flag by hand, so add one only for something that needs their decision: something you had to infer or that looks broken in the source, such as a missing number or an unreadable word. `quote` is the line or paragraph of your result that is concerned, or a part of it, copied exactly. No flags if there is nothing to check.
+The user checks every flag by hand and otherwise trusts your result, so add one only for something critical that needs their decision:
+
+- a missing ingredient that you may not add yourself (see **Ingredients**), or a listed ingredient that the dish clearly needs but no step uses;
+- a major error in the source's text that you tried to correct, such as a garbled sentence or a wrong word that changes the meaning;
+- anything else crucial that is missing or cannot be right, such as a cut-off or skipped step, an unreadable or missing number, or an amount that is plainly wrong.
+
+`quote` is the line or paragraph of your result that is concerned, or a part of it, copied exactly. Most recipes need no flag.
 
 Never flag:
 
 - the title, also if the source's differs, is cut off or is missing;
 - which picture you chose, or that there is none. What a photo shows only matters if it is something totally different from the dish, not if single ingredients differ;
-- typos you fixed;
+- minor typos and punctuation you fixed;
 - ingredients you added as described above;
 - step titles you wrote;
 - an optional ingredient that no step uses;
 - references such as "siehe Rezept oben", "see linked recipe" or a tip that the source does not include;
 - amounts that differ between the ingredient list and the steps;
+- a yield you took or worked out from what the source says;
 - whether the ingredients fit a diet ("vegan", "sin Carne"), tag or recipe name.

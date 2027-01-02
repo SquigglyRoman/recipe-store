@@ -11,11 +11,15 @@ describe('checkSteps', () => {
 	});
 
 	it('flags rewritten steps', () => {
-		expect(checkSteps(page('Zuerst werden alle Zwiebeln in der Pfanne goldbraun geröstet.'), source)).toHaveLength(1);
+		expect(checkSteps(page('Luftdicht aufbewahren und die Zwiebeln kurz anbraten.'), source)).toHaveLength(1);
 	});
 
 	it('flags nothing if the source has next to no text', () => {
 		expect(checkSteps(page('Zuerst werden alle Zwiebeln goldbraun geröstet.'), 'Rezept 1 von 1')).toEqual([]);
+	});
+
+	it('flags nothing if the text of the source lacks the steps', () => {
+		expect(checkSteps(page('Zuerst werden alle Zwiebeln in der Pfanne goldbraun geröstet.'), source)).toEqual([]);
 	});
 
 	it('reads past ligatures the PDF text has no letters for', () => {

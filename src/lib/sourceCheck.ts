@@ -3,6 +3,9 @@
 import { parseSegments } from './amounts.ts';
 import type { Flag, RecipePage } from './recipePage.ts';
 
+/** With a smaller share of the steps' words in the source's text, that text is incomplete. */
+const MIN_KNOWN = 0.75;
+
 /** Words only: digits and punctuation differ too much between a PDF's text and its markup. */
 function words(text: string): string[] {
 	return text
@@ -40,9 +43,6 @@ export function sourceParts(paragraph: string): string[] {
 
 export function checkSteps(page: RecipePage, source: string): Flag[] {
 	const sourceWords = words(source);
-	// Scans and some printouts store next to no text. There is nothing to compare with, which is not
-	// something the user could act on, so nothing is flagged.
-	if (sourceWords.length < 50) return [];
 	const triples = new Set(sourceWords.slice(2).map((word, i) => `${sourceWords[i]} ${sourceWords[i + 1]} ${word}`));
 
 	// A word the source does not have may be a fixed typo: it counts as the source's word.
@@ -57,6 +57,13 @@ export function checkSteps(page: RecipePage, source: string): Flag[] {
 		if (word.length < 4) return word;
 		return sourceWords.find((other) => close(word, other, word.length < 6 ? 1 : 2)) ?? word;
 	};
+
+	// Scans and some printouts store no text, or leave out the ingredients and steps. Most of the
+	// steps' words are then missing. There is nothing to compare with, which is not something the user
+	// could act on, so nothing is flagged.
+	const stepWords = page.steps.flatMap((step) => step.text.flatMap((paragraph) => words(sourceParts(paragraph).join(' '))));
+	const known = stepWords.filter((word) => vocabulary.has(word) || unreadable.some(({ pattern }) => pattern.test(word)));
+	if (known.length < stepWords.length * MIN_KNOWN) return [];
 
 	return page.steps.flatMap((step) =>
 		step.text.flatMap((paragraph) => {

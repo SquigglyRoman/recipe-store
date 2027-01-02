@@ -59,7 +59,7 @@ describe('checkSteps', () => {
 	});
 
 	it('flags rewritten steps, not unreadable sources', () => {
-		expect(check('Now whisk all of the sauces together with a bit of water.')).toHaveLength(1);
+		expect(check('In a large bowl, water the hoisin and combine some soy meanwhile.')).toHaveLength(1);
 		expect(checkSteps(page, '')).toEqual([]);
 	});
 });

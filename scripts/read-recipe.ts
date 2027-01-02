@@ -5,6 +5,7 @@
 //   node scripts/read-recipe.ts --fail <draft id>   records that the run failed
 //
 // DATA_DIR is the checkout (default: data). CLAUDE_MODEL overrides the model (default: sonnet), CHROME a browser.
+// CHECK_STEPS=1 also flags steps that differ from the source's text.
 import { execFileSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
 import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
@@ -15,6 +16,8 @@ import { cleanPage, pageProblems, type Draft, type Flag, type Job } from '../src
 import { checkSteps } from '../src/lib/sourceCheck.ts';
 
 const DATA = process.env.DATA_DIR || 'data';
+/** Compares the steps with the source's text and flags differences. Off: Claude's reading is trusted. */
+const CHECK_STEPS = process.env.CHECK_STEPS === '1';
 const BROWSER_AGENT = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36';
 /** Less text than this from a page means it was blocked or is rendered by scripts. */
 const ENOUGH_TEXT = 600;
@@ -294,7 +297,7 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 	const page = cleanPage(result.page);
 	const flags: Flag[] = [
 		...result.flags.map(({ message, quote }) => ({ message, quote })),
-		...checkSteps(page, `${text}\n${pdfText}`)
+		...(CHECK_STEPS ? checkSteps(page, `${text}\n${pdfText}`) : [])
 	];
 
 	for (const name of images) await copyFile(join(work, name), join(folder, name));
