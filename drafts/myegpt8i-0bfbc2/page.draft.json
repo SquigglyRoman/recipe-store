@@ -1,0 +1,99 @@
+{
+  "name": "Kimchi Reis",
+  "tags": [
+    "Reis",
+    "Asiatisch",
+    "Koreanisch",
+    "Kimchi"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Koreanisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 2,
+      "unit": "servings"
+    },
+    "meta": [
+      "Referenz: Adam Liaw"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "Gekochter Reis, {2} Becher (etwas abgekühlt oder vom Vortag)",
+          "Kimchi, ca. {200 g} (am besten selbstgemachter)",
+          "Gochujang, {1 tbsp}",
+          "Frühlingszwiebeln, {2-4} Stangen",
+          "Eier, {4}",
+          "Nori Blätter (mit Sesamöl geröstet), {2}x",
+          "Sesamöl",
+          "Salz",
+          "Öl",
+          "Weißer Sesam",
+          "Japanische Majo",
+          "Roter Ingwer",
+          "Optional: Thunfisch Variante mit {150 g} Thunfisch"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Zutaten vorbereiten",
+        "text": [
+          "Reis aufsetzen, kochen lassen, ziehen und abkühlen.",
+          "Frühlingszwiebeln {+2-4} in dünne Ringe schneiden.",
+          "Noriblätter {+2} in gröbere Flocken schneiden.",
+          "Kimchi {+200 g} in Sieb geben, Schale drunter und Saft ausdrücken. Saft nicht wegschütten.",
+          "Kimchi kleinschneiden, damit sich besser unter Reis mischt.",
+          "Eier {+4} aufschlagen und verquirlen (für Rühreiversion)."
+        ]
+      },
+      {
+        "title": "Eier braten",
+        "text": [
+          "Wok aufsetzen mit etwas Öl.",
+          "Geschlagene Eier reingeben und pfannkuchenartig von beiden Seiten anbraten.",
+          "Rührei aus Wok nehmen und zur Seite."
+        ]
+      },
+      {
+        "title": "Reis anbraten",
+        "text": [
+          "Öl und Sesamöl in den Wok geben und bei mittlerer Hitze erhitzen.",
+          "Kimchi und Gochujang {+1 tbsp} reingeben, vermischen und leicht anbraten für Geschmacksbasis.",
+          "Bei Thunfisch Variante: Thunfisch {+150 g} dazugeben, vermischen und etwas anbraten.",
+          "Reis dazugeben und mit Kochlöffel plattdrücken, dann zerteilen und vermischen.",
+          "Etwas Salz und den Kimchi Saft dazugeben, etwas weiter anbraten.",
+          "Frühlingszwiebeln, kleingehackte Noriblätter und Sesam dazugeben und vermischen."
+        ]
+      },
+      {
+        "title": "Anrichten",
+        "text": [
+          "Wok in Schüssel entleeren, Ei drauf (Topping).",
+          "Mit japanischer Majo und rotem Ingwer dekorieren."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Frühlingszwiebeln {+2-4} in dünne Ringe schneiden."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Öl und Sesamöl in den Wok geben und bei mittlerer Hitze erhitzen."
+    }
+  ],
+  "images": []
+}
