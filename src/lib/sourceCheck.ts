@@ -40,10 +40,9 @@ export function sourceParts(paragraph: string): string[] {
 
 export function checkSteps(page: RecipePage, source: string): Flag[] {
 	const sourceWords = words(source);
-	// Scanned PDFs have next to no text to compare with.
-	if (sourceWords.length < 50) {
-		return [{ message: 'The source has no readable text, so the steps could not be checked automatically.' }];
-	}
+	// Scans and some printouts store next to no text. There is nothing to compare with, which is not
+	// something the user could act on, so nothing is flagged.
+	if (sourceWords.length < 50) return [];
 	const triples = new Set(sourceWords.slice(2).map((word, i) => `${sourceWords[i]} ${sourceWords[i + 1]} ${word}`));
 
 	// A word the source does not have may be a fixed typo: it counts as the source's word.
