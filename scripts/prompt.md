@@ -17,6 +17,8 @@ Write the result as JSON to `result.json` in the current folder, and nothing els
   name: string;              // the recipe's title: context.json's recipe.name if there is one
   tags: string[];            // 1-4, preferably from context.json's knownTags
   categories: string[];      // at least one of "breakfast", "lunch", "dinner", "dessert"
+  carbs: string[];           // what the dish is built on or served with, or empty
+  kitchens: string[];        // the cuisines it belongs to, or empty
   image: string | null;      // the image-N.webp that shows the finished dish, or null
   flags: { message: string; quote?: string }[];
   page: {
@@ -32,6 +34,8 @@ Write the result as JSON to `result.json` in the current folder, and nothing els
 ```
 
 ## Rules
+
+**Carbs and kitchens.** Use only these values, several if they apply. Carbs: "Kartoffeln", "Süßkartoffeln", "Reis", "Nudeln", "Brot", "Teig", "Getreide". Flour or sugar in cakes and cookies is no carb. Kitchens: "Amerikanisch", "Arabisch", "Asiatisch", "Balkan", "Burmesisch", "Chinesisch", "Deutsch", "Französisch", "Indisch", "Irisch", "Italienisch", "Japanisch", "Koreanisch", "Mexikanisch", "Polnisch", "Russisch", "Schwedisch", "Spanisch", "Thailändisch", "Türkisch", "Ukrainisch", "Vietnamesisch". Use "Asiatisch" only if no single Asian cuisine fits. Do not guess a kitchen for a dish that belongs to none.
 
 **Language.** Recipe content stays in the source's language. Translate nothing. Only `flags[].message` is in English.
 

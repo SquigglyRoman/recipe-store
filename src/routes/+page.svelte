@@ -12,12 +12,23 @@
 	import MealBar from '../lib/components/MealBar.svelte';
 	import RecipeCard from '../lib/components/RecipeCard.svelte';
 	import RecipeDialog from '../lib/components/RecipeDialog.svelte';
-	import { countViews, isInView, matches, popularTags, type View } from '../lib/filter';
+	import SearchBox from '../lib/components/SearchBox.svelte';
+	import {
+		countViews,
+		inName,
+		isInView,
+		matches,
+		popularTags,
+		suggestions,
+		withoutLastWord,
+		type Suggestion,
+		type View
+	} from '../lib/filter';
 	import { countDrafts, loadDrafts, readAgain, type PendingDraft } from '../lib/pageStore';
-	import type { Recipe } from '../lib/models';
+	import type { Carb, Kitchen, Recipe } from '../lib/models';
 	import { loadRecipes, setFavorite, type SaveResult } from '../lib/recipeStore';
 	import { isDark, setDark } from '../lib/theme';
-	import { editorToken, publishedRecipes } from '../lib/session';
+	import { editorToken, publishedRecipes, publishedTexts } from '../lib/session';
 	import { clearToken, storedToken } from '../lib/token';
 	import type { Snapshot } from './$types';
 
@@ -40,6 +51,11 @@
 	let query = $state('');
 	let selectedTags = $state<string[]>([]);
 	let view = $state<View>();
+	let carbs = $state<Carb[]>([]);
+	let kitchens = $state<Kitchen[]>([]);
+	/** Page texts of the published site, loaded once someone searches. Editors have their own. */
+	let texts = $state.raw<Record<string, string>>({});
+	let textsRequested = false;
 
 	let drafts = $state.raw<PendingDraft[]>([]);
 	let now = $state(Date.now());
@@ -48,9 +64,12 @@
 	let draftCount = $state(0);
 
 	// Coming back from a recipe page keeps the search.
-	export const snapshot: Snapshot<{ query: string; selectedTags: string[]; view?: View }> = {
-		capture: () => ({ query, selectedTags: [...selectedTags], view }),
-		restore: (saved) => ({ query, selectedTags, view } = saved)
+	export const snapshot: Snapshot<{ query: string; selectedTags: string[]; view?: View; carbs: Carb[]; kitchens: Kitchen[] }> = {
+		capture: () => ({ query, selectedTags: [...selectedTags], view, carbs: [...carbs], kitchens: [...kitchens] }),
+		restore: (saved) => {
+			({ query, selectedTags, view, carbs = [], kitchens = [] } = saved);
+			if (query) loadTexts();
+		}
 	};
 
 	/** Favorite changes that are still being saved, shown right away. */
@@ -66,10 +85,41 @@
 	// Keep a selected tag visible even if it drops out of the popular ones, so it can be deselected.
 	const tagFilters = $derived([...new Set([...popular, ...selectedTags])]);
 	/** Matching search and tags; the bottom bar counts these per tab. */
-	const found = $derived(shown.filter((recipe) => matches(recipe, query, selectedTags)));
-	const visible = $derived(
-		found.filter((recipe) => isInView(recipe, view)).sort((a, b) => a.name.localeCompare(b.name))
+	const filters = $derived({ tags: selectedTags, carbs, kitchens });
+	const found = $derived(
+		shown.filter((recipe) => matches(recipe, query, filters, recipe.searchText ?? (recipe.hasPage ? texts[recipe.id] : '')))
 	);
+	/** With something typed, recipes named like it come first. */
+	const visible = $derived(
+		found
+			.filter((recipe) => isInView(recipe, view))
+			.sort((a, b) => Number(inName(b, query)) - Number(inName(a, query)) || a.name.localeCompare(b.name))
+	);
+	const options = $derived(suggestions(shown, query, { ...filters, view }));
+	const chips = $derived([
+		...carbs.map((value) => ({ label: `Carbs: ${value}`, remove: () => (carbs = carbs.filter((other) => other !== value)) })),
+		...kitchens.map((value) => ({ label: `Kitchen: ${value}`, remove: () => (kitchens = kitchens.filter((other) => other !== value)) }))
+	]);
+
+	async function loadTexts() {
+		if (textsRequested) return;
+		textsRequested = true;
+		try {
+			texts = await publishedTexts();
+		} catch (error) {
+			// Names, tags, carbs and kitchens are still searched; the next focus tries again.
+			console.error(error);
+			textsRequested = false;
+		}
+	}
+
+	function pick(suggestion: Suggestion) {
+		query = withoutLastWord(query);
+		if (suggestion.kind === 'carb') carbs = [...carbs, suggestion.value];
+		else if (suggestion.kind === 'kitchen') kitchens = [...kitchens, suggestion.value];
+		else if (suggestion.kind === 'meal') view = suggestion.value;
+		else toggleTag(suggestion.value);
+	}
 	const viewCounts = $derived(countViews(found));
 
 	onMount(async () => {
@@ -256,7 +306,7 @@
 
 <header class="mb-4 flex flex-wrap items-center gap-3">
 	<Logo class="h-9" />
-	<input class="field order-last sm:order-none sm:w-80" type="search" placeholder="Search recipes..." aria-label="Search recipes" bind:value={query} />
+	<SearchBox class="order-last w-full sm:order-none sm:w-80" bind:query {options} onpick={pick} onfocus={loadTexts} />
 	{#if token}
 		<button type="button" class="btn btn-primary order-last sm:order-none" onclick={() => (dialog = { type: 'add' })}>Add recipe</button>
 		{#if draftCount}
@@ -291,6 +341,14 @@
 		<span class="text-sm text-stone-500">Popular tags:</span>
 		{#each tagFilters as tag (tag)}
 			<button type="button" aria-pressed={selectedTags.includes(tag)} class={['chip cursor-pointer py-1', selectedTags.includes(tag) ? 'bg-accent-600 text-accent-contrast' : 'bg-stone-200 text-stone-700 hover:bg-stone-300']} onclick={() => toggleTag(tag)}>{tag}</button>
+		{/each}
+	</div>
+{/if}
+
+{#if chips.length}
+	<div class="mb-5 flex flex-wrap gap-2">
+		{#each chips as chip (chip.label)}
+			<button type="button" class="chip cursor-pointer bg-accent-600 py-1 text-accent-contrast" aria-label="Remove filter {chip.label}" onclick={chip.remove}>{chip.label} ×</button>
 		{/each}
 	</div>
 {/if}

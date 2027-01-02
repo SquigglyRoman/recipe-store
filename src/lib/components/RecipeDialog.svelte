@@ -6,6 +6,7 @@
 	import { loadText, readAgain } from '../pageStore';
 	import { addRecipe, updateRecipe, type SaveResult } from '../recipeStore';
 	import { fileUrl } from '../urls';
+	import CarbKitchenFields from './CarbKitchenFields.svelte';
 	import Modal from './Modal.svelte';
 
 	const SUGGESTED_TAGS = ['Vegan', 'Süß', 'Nudeln', 'Schnell'];
@@ -34,6 +35,8 @@
 	let name = $state(initial?.name ?? '');
 	let tags = $state(initial?.tags.join(', ') ?? '');
 	let categories = $state([...(initial?.categories ?? [])]);
+	let carbs = $state([...(initial?.carbs ?? [])]);
+	let kitchens = $state([...(initial?.kitchens ?? [])]);
 	let pdf = $state<File>();
 	let image = $state<File>();
 	let preview = $state(
@@ -107,7 +110,7 @@
 		saving = true;
 		error = '';
 		try {
-			const input = { name, tags: parsedTags, categories, text };
+			const input = { name, tags: parsedTags, categories, carbs, kitchens, text };
 			const files = { pdf, image };
 			onsaved(
 				recipe
@@ -149,6 +152,7 @@
 				{/each}
 			</div>
 		</fieldset>
+		<CarbKitchenFields bind:carbs bind:kitchens />
 		<div>
 			<label class="block text-sm font-medium" for="tags">Tags</label>
 			<div class="my-2 flex flex-wrap gap-1">
@@ -164,7 +168,7 @@
 		</label>
 		{#if text !== undefined}
 			<label class="block text-sm font-medium">
-				Text <span class="font-normal text-stone-500">(optional, for search)</span>
+				Text <span class="font-normal text-stone-500">(optional, searched once the recipe has a page)</span>
 				<textarea class="field mt-1 font-normal" rows="4" placeholder="Ingredients, for example" bind:value={text}></textarea>
 			</label>
 		{/if}

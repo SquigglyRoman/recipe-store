@@ -1,6 +1,18 @@
 import { DATA_REF, OWNER, RECIPES_ROOT, REPO } from './config';
 import { github, GitHubError, repoPath } from './github';
-import { cleanCategories, cleanTags, parseRecipe, type Category, type Recipe, type RecipeData } from './models';
+import {
+	cleanCarbs,
+	cleanCategories,
+	cleanKitchens,
+	cleanTags,
+	parseRecipe,
+	type Carb,
+	type Category,
+	type Kitchen,
+	type Recipe,
+	type RecipeData
+} from './models';
+import { searchText } from './searchText';
 
 export const PAGE_FILE = 'page.json';
 export const TEXT_FILE = 'text.txt';
@@ -9,6 +21,8 @@ export interface RecipeInput {
 	name: string;
 	tags: string[];
 	categories: Category[];
+	carbs: Carb[];
+	kitchens: Kitchen[];
 	/** Hand-typed ingredients and the like, for search. Undefined leaves it as it is. */
 	text?: string;
 }
@@ -50,6 +64,8 @@ export function addRecipe(token: string, input: RecipeInput, files: RecipeFiles)
 			name: input.name.trim(),
 			tags: cleanTags(input.tags),
 			categories: cleanCategories(input.categories),
+			carbs: cleanCarbs(input.carbs),
+			kitchens: cleanKitchens(input.kitchens),
 			pdf: pdfName(pdf),
 			image: image?.name
 		};
@@ -78,6 +94,8 @@ export function updateRecipe(
 			name: input.name.trim(),
 			tags: cleanTags(input.tags),
 			categories: cleanCategories(input.categories),
+			carbs: cleanCarbs(input.carbs),
+			kitchens: cleanKitchens(input.kitchens),
 			pdf: files.pdf ? pdfName(files.pdf) : current.pdf,
 			image: files.image === null ? undefined : (files.image?.name ?? current.image)
 		};
@@ -132,14 +150,18 @@ export async function loadRecipes(token: string): Promise<Recipe[]> {
 	const variables = Object.fromEntries(
 		folders.flatMap((folder, i) => [
 			[`e${i}`, `${DATA_REF}:${recipePath(folder, 'recipe.json')}`],
-			[`p${i}`, `${DATA_REF}:${recipePath(folder, PAGE_FILE)}`]
+			[`p${i}`, `${DATA_REF}:${recipePath(folder, PAGE_FILE)}`],
+			[`t${i}`, `${DATA_REF}:${recipePath(folder, TEXT_FILE)}`]
 		])
 	);
-	const params = folders.map((_, i) => `$e${i}: String!, $p${i}: String!`).join(', ');
+	const params = folders.map((_, i) => `$e${i}: String!, $p${i}: String!, $t${i}: String!`).join(', ');
 	const fields = folders
 		.map(
 			(_, i) =>
-				`r${i}: object(expression: $e${i}) { ... on Blob { text } } p${i}: object(expression: $p${i}) { oid }`
+				['r:e', 'p:p', 't:t']
+					.map((pair) => pair.split(':'))
+					.map(([alias, name]) => `${alias}${i}: object(expression: $${name}${i}) { ... on Blob { text } }`)
+					.join(' ')
 		)
 		.join(' ');
 	const response = await github<{
@@ -155,7 +177,15 @@ export async function loadRecipes(token: string): Promise<Recipe[]> {
 	const { repository } = response.data;
 	return folders.flatMap((folder, i) => {
 		const blob = repository[`r${i}`];
-		return blob ? [{ ...parseRecipe(folder, blob.text), hasPage: !!repository[`p${i}`] }] : [];
+		if (!blob) return [];
+		const page = repository[`p${i}`];
+		return [
+			{
+				...parseRecipe(folder, blob.text),
+				hasPage: !!page,
+				searchText: page ? searchText(JSON.parse(page.text), repository[`t${i}`]?.text) : undefined
+			}
+		];
 	});
 }
 
@@ -181,9 +211,9 @@ export function recipePath(folder: string, file: string): string {
 }
 
 export function recipeJson(folder: string, data: RecipeData): Change {
-	const { name, tags, categories, pdf, image, url } = data;
+	const { name, tags, categories, carbs, kitchens, pdf, image, url } = data;
 	const favorite = data.favorite || undefined;
-	const content = JSON.stringify({ name, tags, categories, pdf, image, url, favorite }, null, 2) + '\n';
+	const content = JSON.stringify({ name, tags, categories, carbs, kitchens, pdf, image, url, favorite }, null, 2) + '\n';
 	return { path: recipePath(folder, 'recipe.json'), content };
 }
 

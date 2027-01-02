@@ -12,6 +12,13 @@ export async function editorToken(): Promise<string | null> {
 	return null;
 }
 
+/** The page texts built into the site, by recipe id. */
+export async function publishedTexts(): Promise<Record<string, string>> {
+	const response = await fetch(resolve('/search.json'), { cache: 'no-cache' });
+	if (!response.ok) throw new Error(`Loading the texts failed with ${response.status}`);
+	return response.json();
+}
+
 /** The list built into the site, which lags a few minutes behind the latest saves. */
 export async function publishedRecipes(): Promise<Recipe[]> {
 	const response = await fetch(resolve('/recipes.json'), { cache: 'no-cache' });

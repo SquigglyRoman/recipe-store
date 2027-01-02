@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { countViews, isInView, matches, popularTags } from './filter';
+import { countViews, isInView, matches, popularTags, suggestions, withoutLastWord } from './filter';
+import { dropRepeatedTags } from './models';
+
+const none = { tags: [], carbs: [], kitchens: [] };
 
 describe('matches', () => {
 	const gnocchi = { name: 'Gnocchi', tags: ['Vegan', 'Kartoffeln'] };
@@ -15,7 +18,37 @@ describe('matches', () => {
 		['gnoc', ['Fleisch'], false],
 		['', ['Vegan', 'Fleisch'], false]
 	])('query %j with tags %j', (query, tags, expected) => {
-		expect(matches(gnocchi, query, tags)).toBe(expected);
+		expect(matches(gnocchi, query, { ...none, tags })).toBe(expected);
+	});
+
+	it('searches the page text, carbs and kitchens, ignoring accents', () => {
+		const ramen = { name: 'Ramen', tags: [], carbs: ['Nudeln' as const], kitchens: ['Japanisch' as const] };
+		expect(matches(ramen, 'asiatisch nudel', none)).toBe(true);
+		expect(matches(ramen, 'susskartoffel', none, 'Süßkartoffel')).toBe(true);
+		expect(matches(ramen, 'miso', none)).toBe(false);
+		expect(matches(ramen, '', { ...none, carbs: ['Reis', 'Nudeln'] })).toBe(true);
+		expect(matches(ramen, '', { ...none, carbs: ['Nudeln'], kitchens: ['Indisch'] })).toBe(false);
+	});
+});
+
+describe('suggestions', () => {
+	const recipes = [
+		{ tags: ['Kartoffel', 'Kartoffelpuffer'], carbs: ['Kartoffeln' as const], kitchens: [], categories: [] }
+	];
+
+	it('offers filters for the last word and hides tags that repeat them', () => {
+		expect(suggestions(recipes, 'gut kart', none).map(({ kind, value }) => `${kind} ${value}`)).toEqual([
+			'carb Kartoffeln',
+			'tag Kartoffelpuffer'
+		]);
+		expect(suggestions(recipes, 'kart ', none)).toEqual([]);
+		expect(withoutLastWord('gut kart')).toBe('gut ');
+	});
+});
+
+describe('dropRepeatedTags', () => {
+	it('removes tags that say the same as a carb or kitchen', () => {
+		expect(dropRepeatedTags(['Reis', 'Asiatisch', 'Japan', 'Vegan'], ['Reis'], ['Japanisch'])).toEqual(['Vegan']);
 	});
 });
 

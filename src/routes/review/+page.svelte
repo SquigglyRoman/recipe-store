@@ -6,7 +6,7 @@
 	import Compare from '../../lib/components/Compare.svelte';
 	import PageEditor from '../../lib/components/PageEditor.svelte';
 	import SourceButton from '../../lib/components/SourceButton.svelte';
-	import { cleanCategories } from '../../lib/models';
+	import { cleanCarbs, cleanCategories, cleanKitchens } from '../../lib/models';
 	import { discardDraft, loadDraftRecipe, loadDrafts, publishDraft, type PageInput, type PendingDraft } from '../../lib/pageStore';
 	import type { RecipePage } from '../../lib/recipePage';
 	import { editorToken } from '../../lib/session';
@@ -75,10 +75,15 @@
 		}
 	}
 
-	/** An existing recipe keeps its own title, tags and meals. */
+	/** An existing recipe keeps its own title, tags, meals, carbs and kitchens. */
 	const details = $derived(
 		existing?.recipe ??
-			(pending?.draft && { ...pending.draft, categories: cleanCategories(pending.draft.categories) })
+			(pending?.draft && {
+				...pending.draft,
+				categories: cleanCategories(pending.draft.categories),
+				carbs: cleanCarbs(pending.draft.carbs ?? []),
+				kitchens: cleanKitchens(pending.draft.kitchens ?? [])
+			})
 	);
 </script>
 
@@ -103,7 +108,7 @@
 		<Compare yours={existing!.page!} theirs={pending.draft.page} onapply={(page) => (reviewed = page)} ondiscard={discard} />
 	{:else}
 		<PageEditor
-			initial={{ name: details.name, tags: details.tags, categories: details.categories, page: reviewed }}
+			initial={{ name: details.name, tags: details.tags, categories: details.categories, carbs: details.carbs, kitchens: details.kitchens, page: reviewed }}
 			currentPicture={existing?.recipe.image ? fileUrl(existing.recipe.id, existing.recipe.image) : undefined}
 			draft={{ ...pending.draft, id: pending.id }}
 			saveLabel="Save recipe"

@@ -7,7 +7,7 @@ const page: RecipePage = { version: 1, language: 'de', ingredients: [], steps: [
 /** Saves a draft of an existing recipe, picking the picture of the source, and returns the commit. */
 async function publishSourcePicture(image?: string) {
 	let tree: { path: string; sha: string | null }[] = [];
-	const recipe = { name: 'Chili', tags: ['a'], categories: ['dinner'], pdf: 'c.pdf', image };
+	const recipe = { name: 'Chili', tags: ['a'], categories: ['dinner'], carbs: [], kitchens: [], pdf: 'c.pdf', image };
 
 	vi.stubGlobal('fetch', async (url: string, init: RequestInit) => {
 		if (url.includes('/git/ref/')) return Response.json({ object: { sha: 'head' } });
@@ -21,7 +21,7 @@ async function publishSourcePicture(image?: string) {
 	await publishDraft(
 		't',
 		{ id: 'd', job: { kind: 'pdf', source: 'c.pdf', recipe: 'Chili', created: '', status: 'ready' } },
-		{ name: 'Chili', tags: ['a'], categories: ['dinner'], page, picture: 'image-1.webp' }
+		{ name: 'Chili', tags: ['a'], categories: ['dinner'], carbs: [], kitchens: [], page, picture: 'image-1.webp' }
 	);
 	return tree;
 }

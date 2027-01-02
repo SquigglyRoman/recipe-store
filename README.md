@@ -5,7 +5,7 @@ Use a GitHub repository to store and search recipes.
 
 ## Features
 
-* Browse and search recipes by name and tags, without logging in
+* Browse and search recipes by name, tags, carbs and kitchen, and recipe pages by their text, without logging in
 * Add, edit and delete recipes (needs a GitHub token)
 * Experimental: recipe pages with scaling and unit conversion, read from a PDF or a link by Claude
 
@@ -15,7 +15,7 @@ A static SvelteKit site hosted on GitHub Pages. There is no server: the reposito
 
 * `master` holds the code.
 * `data` is an orphan branch holding the recipes: one folder per recipe with `recipe.json`
-  (name, tags, meal categories, file names), the PDF and optionally a thumbnail.
+  (name, tags, meal categories, carbs, kitchens, file names), the PDF and optionally a thumbnail.
 * The recipe list is generated from `data` at build time. Signed-in users read the branch directly,
   so they see changes at once.
 * Each save is a single commit on `data`, followed by a `repository_dispatch` event that rebuilds

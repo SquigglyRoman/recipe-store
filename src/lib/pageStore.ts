@@ -2,7 +2,18 @@
 // with `job.json`, what the reading produced, and for a new upload `source.pdf`.
 import { DATA_REF, DRAFTS_ROOT, OWNER, RECIPES_ROOT, REPO } from './config';
 import { github, GitHubError } from './github';
-import { cleanCategories, cleanTags, type Category, type Recipe, type RecipeData } from './models';
+import {
+	cleanCarbs,
+	cleanCategories,
+	cleanKitchens,
+	cleanTags,
+	dropRepeatedTags,
+	type Carb,
+	type Category,
+	type Kitchen,
+	type Recipe,
+	type RecipeData
+} from './models';
 import { cleanPage, type Draft, type Job, type RecipePage } from './recipePage';
 import {
 	commit,
@@ -32,6 +43,8 @@ export interface PageInput {
 	name: string;
 	tags: string[];
 	categories: Category[];
+	carbs: Carb[];
+	kitchens: Kitchen[];
 	page: RecipePage;
 	/** A new upload, the name of a picture in the draft, or null for none. Undefined keeps it. */
 	picture?: File | string | null;
@@ -144,12 +157,20 @@ const pageChange = (id: string, page: RecipePage): Change => ({
 	content: JSON.stringify(cleanPage(page), null, 2) + '\n'
 });
 
-const recipeData = (current: Omit<RecipeData, 'name' | 'tags' | 'categories'>, input: PageInput) => ({
-	...current,
-	name: input.name.trim(),
-	tags: cleanTags(input.tags),
-	categories: cleanCategories(input.categories)
-});
+type Kept = Omit<RecipeData, 'name' | 'tags' | 'categories' | 'carbs' | 'kitchens'>;
+
+const recipeData = (current: Kept, input: PageInput) => {
+	const carbs = cleanCarbs(input.carbs);
+	const kitchens = cleanKitchens(input.kitchens);
+	return {
+		...current,
+		name: input.name.trim(),
+		tags: dropRepeatedTags(cleanTags(input.tags), carbs, kitchens),
+		categories: cleanCategories(input.categories),
+		carbs,
+		kitchens
+	};
+};
 
 /** Saves a reviewed draft as a recipe page, of a new recipe or an existing one. */
 export function publishDraft(
@@ -167,7 +188,7 @@ export function publishDraft(
 		};
 		const changes: Change[] = [];
 
-		let current: Omit<RecipeData, 'name' | 'tags' | 'categories'>;
+		let current: Kept;
 		if (job.recipe) {
 			current = await readRecipe(token, job.recipe, head);
 		} else {

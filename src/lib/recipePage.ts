@@ -32,6 +32,9 @@ export interface Draft {
 	name: string;
 	tags: string[];
 	categories: string[];
+	/** Missing in drafts read before these existed. */
+	carbs?: string[];
+	kitchens?: string[];
 	page: RecipePage;
 	flags: Flag[];
 	/** Pictures found in the source, as file names in the draft's folder. */

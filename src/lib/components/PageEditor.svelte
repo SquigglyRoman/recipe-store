@@ -2,11 +2,12 @@
 	import { beforeNavigate } from '$app/navigation';
 	import { onDestroy, untrack } from 'svelte';
 	import { shrinkImage } from '../images';
-	import { CATEGORIES, cleanTags, type Category } from '../models';
+	import { CATEGORIES, cleanTags, type Carb, type Category, type Kitchen } from '../models';
 	import { toForm, toPage } from '../pageForm';
 	import type { PageInput } from '../pageStore';
 	import { LANGUAGES, pageProblems, type Flag, type RecipePage } from '../recipePage';
 	import { draftFileUrl } from '../urls';
+	import CarbKitchenFields from './CarbKitchenFields.svelte';
 	import AmountText from './AmountText.svelte';
 	import ListButtons from './ListButtons.svelte';
 
@@ -19,7 +20,7 @@
 		oncancel,
 		cancelLabel = 'Cancel'
 	}: {
-		initial: { name: string; tags: string[]; categories: Category[]; page: RecipePage };
+		initial: { name: string; tags: string[]; categories: Category[]; carbs: Carb[]; kitchens: Kitchen[]; page: RecipePage };
 		/** Address of the recipe's picture, if it has one. */
 		currentPicture?: string;
 		/** When reviewing a draft: what the reading found. */
@@ -79,8 +80,8 @@
 		event.preventDefault();
 		const tags = cleanTags(form.tags.split(','));
 		const page = toPage(form);
-		if (!form.name.trim() || !tags.length || !form.categories.length) {
-			error = 'Please provide a title, at least one meal and at least one tag.';
+		if (!form.name.trim() || !form.categories.length) {
+			error = 'Please provide a title and at least one meal.';
 			return;
 		}
 		// Without a word for the pieces, the yield would be dropped silently.
@@ -97,7 +98,8 @@
 		error = '';
 		try {
 			saved = true;
-			await onsave({ name: form.name, tags, categories: form.categories, page, picture });
+			const { name, categories, carbs, kitchens } = form;
+			await onsave({ name, tags, categories, carbs, kitchens, page, picture });
 		} catch (cause) {
 			console.error(cause);
 			saved = false;
@@ -169,9 +171,11 @@
 		</div>
 	</fieldset>
 
+	<CarbKitchenFields bind:carbs={form.carbs} bind:kitchens={form.kitchens} />
+
 	<label class="block text-sm font-medium">
 		Tags
-		<input class="field mt-1 font-normal" required placeholder="Separated by commas" bind:value={form.tags} />
+		<input class="field mt-1 font-normal" placeholder="Separated by commas" bind:value={form.tags} />
 	</label>
 
 	<fieldset>

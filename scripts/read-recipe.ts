@@ -10,7 +10,7 @@ import { randomUUID } from 'node:crypto';
 import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { CATEGORIES } from '../src/lib/models.ts';
+import { CARBS, CATEGORIES, KITCHENS } from '../src/lib/models.ts';
 import { cleanPage, pageProblems, type Draft, type Flag, type Job } from '../src/lib/recipePage.ts';
 import { checkSteps } from '../src/lib/sourceCheck.ts';
 
@@ -184,6 +184,12 @@ function resultProblems(result: Partial<Result>, images: string[]): string[] {
 	if (!Array.isArray(result.categories) || !result.categories.some((c) => (CATEGORIES as readonly string[]).includes(c))) {
 		problems.push(`categories needs at least one of ${CATEGORIES.join(', ')}`);
 	}
+	for (const [key, allowed] of [['carbs', CARBS], ['kitchens', KITCHENS]] as const) {
+		const values = result[key];
+		if (!Array.isArray(values) || !values.every((value) => (allowed as readonly string[]).includes(value))) {
+			problems.push(`${key} must be a list with only ${allowed.join(', ')}`);
+		}
+	}
 	if (result.image && !images.includes(result.image)) problems.push('image must be one of the image files or null');
 	if (!Array.isArray(result.flags) || !result.flags.every((flag) => typeof flag?.message === 'string')) problems.push('flags must be a list of { message, quote? }');
 	return problems;
@@ -232,6 +238,8 @@ interface StoredRecipe {
 	name: string;
 	tags: string[];
 	categories: string[];
+	carbs?: string[];
+	kitchens?: string[];
 	pdf: string;
 }
 
@@ -278,7 +286,7 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 	const images = await pictures(downloads, work);
 	await writeJson(join(work, 'context.json'), {
 		source: job.source,
-		recipe: recipe && { name: recipe.name, tags: recipe.tags, categories: recipe.categories },
+		recipe: recipe && { name: recipe.name, tags: recipe.tags, categories: recipe.categories, carbs: recipe.carbs, kitchens: recipe.kitchens },
 		knownTags: await knownTags()
 	});
 
@@ -297,6 +305,8 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 		name: recipe?.name ?? result.name.trim(),
 		tags: recipe?.tags ?? result.tags,
 		categories: recipe?.categories ?? result.categories,
+		carbs: recipe?.carbs ?? result.carbs,
+		kitchens: recipe?.kitchens ?? result.kitchens,
 		page,
 		flags,
 		images,
