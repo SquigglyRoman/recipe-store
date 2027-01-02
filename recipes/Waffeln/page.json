@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 30,
+    "unit": "Waffeln"
+  },
+  "meta": [
+    "Arbeitszeit: ca. 10 Minuten",
+    "Koch-/Backzeit: ca. 45 Minuten",
+    "Gesamtzeit: ca. 55 Minuten",
+    "Schwierigkeitsgrad: simpel",
+    "Rezept von: Kochschnuck"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{500 g} Zucker",
+        "{500 g} Margarine, zimmerwarme",
+        "{10} Ei(er), verquirlte",
+        "{2} Pck. Vanillinzucker",
+        "1 Schuss Rum",
+        "{1000 g} Mehl",
+        "{1 l} Milch",
+        "{1} Pck. Backpulver"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig zubereiten",
+      "text": [
+        "Die verquirlten Eier {+10} mit dem Zucker {+500 g} und der Margarine {+500 g} glatt verrühren, bis ein schaumiger Teig entsteht. Vanillezucker {+2} und einen guten Schuss echten Rum hinzufügen. {1000 g} Mehl und das Backpulver {+1} dazugeben und verrühren, dadurch wird der Teig etwas klebrig. Zuletzt nach und nach die Milch {+1 l} unterrühren und so lange rühren, bis der Teig eine glatte und weiche Konsistenz hat."
+      ]
+    },
+    {
+      "title": "Waffeln backen",
+      "text": [
+        "In einem heißen Waffeleisen die Waffeln portionsweise backen und heiß servieren."
+      ]
+    }
+  ],
+  "notes": [
+    "Variante: Im Winter Zimt unter den Teig rühren.",
+    "Tipps: Die Teigmenge ist möglicherweise etwas zu groß für einen \"normalen\" Haushalt. Wir nehmen von allem (außer vom Backpulver) immer nur die Hälfte, damit lassen sich gut 6 Personen versorgen, wenn alle Hunger haben. Evtl. Teigreste können hervorragend eingefroren werden."
+  ]
+}
