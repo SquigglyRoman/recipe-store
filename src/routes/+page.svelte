@@ -24,7 +24,7 @@
 		type Suggestion,
 		type View
 	} from '../lib/filter';
-	import { countDrafts, loadDrafts, readAgain, type PendingDraft } from '../lib/pageStore';
+	import { countDrafts, loadDrafts, type PendingDraft } from '../lib/pageStore';
 	import type { Carb, Kitchen, Recipe } from '../lib/models';
 	import { loadRecipes, setFavorite, type SaveResult } from '../lib/recipeStore';
 	import { isDark, setDark } from '../lib/theme';
@@ -35,7 +35,7 @@
 	type Dialog =
 		| { type: 'login' }
 		| { type: 'add' }
-		| { type: 'assistant' }
+		| { type: 'assistant'; recipe?: Recipe }
 		| { type: 'edit'; recipe: Recipe }
 		| { type: 'delete'; recipe: Recipe };
 
@@ -247,27 +247,15 @@
 		else dialog = { type: 'edit', recipe };
 	}
 
-	/** Recipes whose reading is being started, so that it isn't started twice. */
-	const converting = new Set<string>();
-
 	async function convert(recipe: Recipe) {
-		if (!token || converting.has(recipe.id)) return;
-		converting.add(recipe.id);
+		if (!token) return;
 		if (draftCount) await openDrafts();
 		if (drafts.some((draft) => draft.job.recipe === recipe.id)) {
 			notice = `"${recipe.name}" already has a draft under "Not published yet".`;
 			scrollTo(0, 0);
-			converting.delete(recipe.id);
 			return;
 		}
-		notice = `Starting to read "${recipe.name}"…`;
-		try {
-			await readingStarted((await readAgain(token, recipe)).started);
-		} catch (error) {
-			console.error(error);
-			notice = 'The reading could not be started, please try again.';
-		}
-		converting.delete(recipe.id);
+		dialog = { type: 'assistant', recipe };
 	}
 
 	async function readingStarted(started: boolean) {
@@ -400,9 +388,9 @@
 {:else if token && dialog?.type === 'add'}
 	<RecipeDialog {token} onclose={() => (dialog = undefined)} onsaved={changed} onassistant={() => (dialog = { type: 'assistant' })} />
 {:else if token && dialog?.type === 'assistant'}
-	<AssistantDialog {token} onclose={() => (dialog = undefined)} onback={() => (dialog = { type: 'add' })} onstarted={readingStarted} />
+	<AssistantDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} onback={dialog.recipe ? undefined : () => (dialog = { type: 'add' })} onstarted={readingStarted} />
 {:else if token && dialog?.type === 'edit'}
-	<RecipeDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} onsaved={changed} onreading={readingStarted} />
+	<RecipeDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} onsaved={changed} onassistant={() => (dialog = { type: 'assistant', recipe: (dialog as { recipe: Recipe }).recipe })} />
 {:else if token && dialog?.type === 'delete'}
 	<DeleteDialog {token} recipe={dialog.recipe} onclose={() => (dialog = undefined)} ondeleted={changed} />
 {/if}

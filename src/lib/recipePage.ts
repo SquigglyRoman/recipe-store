@@ -49,6 +49,8 @@ export interface Job {
 	source: string;
 	/** Set when an existing recipe is read (again). */
 	recipe?: string;
+	/** What the user asked the reading to do in addition. */
+	instructions?: string;
 	created: string;
 	status: 'reading' | 'ready' | 'failed';
 	error?: string;

@@ -77,15 +77,15 @@ async function startReading(token: string, job: Omit<Job, 'created' | 'status'>,
 	return { id, started: await dispatch(token, READ_EVENT, { draft: id }) };
 }
 
-export function readSource(token: string, source: Source) {
+export function readSource(token: string, source: Source, instructions?: string) {
 	return source.kind === 'url'
-		? startReading(token, { kind: 'url', source: source.url })
-		: startReading(token, { kind: 'pdf', source: source.pdf.name }, source.pdf);
+		? startReading(token, { kind: 'url', source: source.url, instructions })
+		: startReading(token, { kind: 'pdf', source: source.pdf.name, instructions }, source.pdf);
 }
 
 /** Reads the PDF of an existing recipe (again). Its page stays until the draft is saved. */
-export function readAgain(token: string, recipe: Recipe) {
-	return startReading(token, { kind: 'pdf', source: recipe.pdf, recipe: recipe.id });
+export function readAgain(token: string, recipe: Recipe, instructions?: string) {
+	return startReading(token, { kind: 'pdf', source: recipe.pdf, recipe: recipe.id, instructions });
 }
 
 export async function retryReading(token: string, { id, job }: PendingDraft): Promise<boolean> {

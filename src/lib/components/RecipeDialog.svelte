@@ -3,7 +3,7 @@
 	import { onDestroy, onMount, untrack } from 'svelte';
 	import { shrinkImage } from '../images';
 	import { CATEGORIES, cleanTags, type Recipe } from '../models';
-	import { loadText, readAgain } from '../pageStore';
+	import { loadText } from '../pageStore';
 	import { addRecipe, updateRecipe, type SaveResult } from '../recipeStore';
 	import { fileUrl } from '../urls';
 	import CarbKitchenFields from './CarbKitchenFields.svelte';
@@ -16,18 +16,15 @@
 		recipe,
 		onclose,
 		onsaved,
-		onassistant,
-		onreading
+		onassistant
 	}: {
 		token: string;
 		/** Absent when adding a new recipe. */
 		recipe?: Recipe;
 		onclose: () => void;
 		onsaved: (result: SaveResult) => void;
-		/** Adding: switch to the AI assistant. */
-		onassistant?: () => void;
-		/** Editing: the AI assistant was started on the recipe's PDF. */
-		onreading?: (started: boolean) => void;
+		/** Switch to the AI assistant. */
+		onassistant: () => void;
 	} = $props();
 
 	// The form starts from the recipe as it was when the dialog opened.
@@ -48,7 +45,6 @@
 	let objectUrl: string | undefined;
 	/** Undefined until loaded, which leaves the stored text alone. */
 	let text = $state<string | undefined>(initial ? undefined : '');
-	let starting = $state(false);
 
 	onMount(async () => {
 		if (!initial) return;
@@ -58,19 +54,6 @@
 			console.error(cause);
 		}
 	});
-
-	async function tryAssistant() {
-		if (!recipe) return onassistant?.();
-		starting = true;
-		error = '';
-		try {
-			onreading?.((await readAgain(token, recipe)).started);
-		} catch (cause) {
-			console.error(cause);
-			error = 'Something went wrong, please try again later.';
-			starting = false;
-		}
-	}
 
 	onDestroy(() => objectUrl && URL.revokeObjectURL(objectUrl));
 
@@ -179,8 +162,8 @@
 		</div>
 	</form>
 	<div class="mt-4 border-t border-stone-200 pt-4 text-center">
-		<button type="button" class="btn btn-secondary" disabled={starting} onclick={tryAssistant}>
-			{starting ? 'Starting…' : 'Try out the AI assistant'}
+		<button type="button" class="btn btn-secondary" onclick={onassistant}>
+			Try out the AI assistant
 			<span class="chip bg-accent-200">New</span>
 		</button>
 	</div>

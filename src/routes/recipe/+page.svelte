@@ -3,10 +3,11 @@
 	import { resolve } from '$app/paths';
 	import { page as location } from '$app/state';
 	import { onMount } from 'svelte';
+	import AssistantDialog from '../../lib/components/AssistantDialog.svelte';
 	import PageEditor from '../../lib/components/PageEditor.svelte';
 	import RecipeView from '../../lib/components/RecipeView.svelte';
 	import type { Recipe } from '../../lib/models';
-	import { loadRecipePage, readAgain, savePage, type PageInput } from '../../lib/pageStore';
+	import { loadRecipePage, savePage, type PageInput } from '../../lib/pageStore';
 	import type { RecipePage } from '../../lib/recipePage';
 	import { editorToken, publishedRecipes } from '../../lib/session';
 	import { fileUrl } from '../../lib/urls';
@@ -16,7 +17,7 @@
 	let failed = $state(false);
 	let editing = $state(false);
 	let notice = $state('');
-	let starting = $state(false);
+	let asking = $state(false);
 
 	onMount(async () => {
 		const id = location.url.searchParams.get('id') ?? '';
@@ -41,18 +42,11 @@
 		scrollTo(0, 0);
 	}
 
-	async function rereadPdf() {
-		starting = true;
-		try {
-			const { started } = await readAgain(token!, shown!.recipe);
-			editing = false;
-			if (started) await goto(resolve('/'));
-			else notice = 'The reading could not be started. Use "Try again" in the recipe list.';
-		} catch (error) {
-			console.error(error);
-			notice = 'The reading could not be started, please try again.';
-		}
-		starting = false;
+	async function readingStarted(started: boolean) {
+		asking = false;
+		editing = false;
+		if (started) await goto(resolve('/'));
+		else notice = 'The reading could not be started. Use "Try again" in the recipe list.';
 	}
 </script>
 
@@ -65,7 +59,7 @@
 			{#if token && shown && !editing}
 				<button type="button" class="btn btn-secondary" onclick={() => ((editing = true), (notice = ''))}>✎ Edit</button>
 			{:else if editing}
-				<button type="button" class="btn btn-secondary" disabled={starting} onclick={rereadPdf}>{starting ? 'Starting…' : 'Read the PDF again'}</button>
+				<button type="button" class="btn btn-secondary" onclick={() => (asking = true)}>Read the PDF again</button>
 			{/if}
 		</nav>
 
@@ -87,3 +81,7 @@
 		{/if}
 	</div>
 </div>
+
+{#if asking && token && shown}
+	<AssistantDialog {token} recipe={shown.recipe} onclose={() => (asking = false)} onstarted={readingStarted} />
+{/if}

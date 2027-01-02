@@ -25,7 +25,8 @@ A static SvelteKit site hosted on GitHub Pages. There is no server: the reposito
 
 "Try out the AI assistant" turns a PDF or a link into a page: the app commits the input to `drafts/` on
 `data` and triggers the "Read recipe" workflow, which runs Claude Code on it. The result is reviewed in
-the app and only then saved as `recipes/<id>/page.json`.
+the app and only then saved as `recipes/<id>/page.json`. Optional instructions ("replace the butter with
+oil") can be given with it; they are stored in the draft.
 
 One-time setup, so the workflow can use a Claude Pro or Max subscription:
 

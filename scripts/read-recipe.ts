@@ -198,8 +198,10 @@ function resultProblems(result: Partial<Result>, images: string[]): string[] {
 	return problems;
 }
 
-async function askClaude(work: string, images: string[]): Promise<Result> {
-	const prompt = await readFile(new URL('prompt.md', import.meta.url), 'utf8');
+async function askClaude(work: string, images: string[], instructions?: string): Promise<Result> {
+	let prompt = await readFile(new URL('prompt.md', import.meta.url), 'utf8');
+	// Part of the prompt, not a file: everything in the folder counts as material.
+	if (instructions) prompt += `\n## The user's instructions\n\n${instructions}\n`;
 	let problems: string[] = [];
 	for (let attempt = 1; attempt <= 2; attempt++) {
 		const retry = problems.length
@@ -293,7 +295,7 @@ async function read(folder: string, job: Job, work: string): Promise<Draft> {
 		knownTags: await knownTags()
 	});
 
-	const result = await askClaude(work, images);
+	const result = await askClaude(work, images, job.instructions);
 	const page = cleanPage(result.page);
 	const flags: Flag[] = [
 		...result.flags.map(({ message, quote }) => ({ message, quote })),
