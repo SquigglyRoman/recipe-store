@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "language": "en",
+  "ingredients": [
+    {
+      "items": [
+        "{4} eggs",
+        "Salt to taste",
+        "{5 tbsp} neutral oil",
+        "{2} scallions (sliced)",
+        "{3-4} tomatoes (cut into chunks)",
+        "{2 tbsp} water",
+        "{1 tsp} soy sauce",
+        "{2 tsp} oyster sauce",
+        "{2 tsp} sugar",
+        "{2 tbsp} ketchup",
+        "{1/4 tsp} white pepper",
+        "{1/4 tsp} msg",
+        "{1 tsp} sesame oil"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prep ingredients",
+      "text": [
+        "Prep ingredients by slicing scallions {+2} and cutting tomatoes {+3-4} into chunks."
+      ]
+    },
+    {
+      "title": "Whisk the eggs",
+      "text": [
+        "Whisk eggs {+4} and season with a pinch of salt."
+      ]
+    },
+    {
+      "title": "Scramble the eggs",
+      "text": [
+        "Heat {3 tbsp} of oil in a wok on medium high heat. Pour eggs and scramble and once the eggs are set but are still slightly runny, set it aside (30-45 seconds)."
+      ]
+    },
+    {
+      "title": "Sauté the scallions",
+      "text": [
+        "Add {2 tbsp} oil to the same wok and sauté the white portion of scallions (30 seconds)."
+      ]
+    },
+    {
+      "title": "Add the tomatoes",
+      "text": [
+        "Once fragrant, add the tomatoes and a splash of water {+2 tbsp}."
+      ]
+    },
+    {
+      "title": "Season the tomatoes",
+      "text": [
+        "Let that simmer and once the tomatoes become soft and release their juices, add soy sauce {+1 tsp}, oyster sauce {+2 tsp}, sugar {+2 tsp}, ketchup {+2 tbsp}, white pepper {+1/4 tsp}, and msg {+1/4 tsp}."
+      ]
+    },
+    {
+      "title": "Add the eggs",
+      "text": [
+        "Let that simmer and once thickened, incorporate the scrambled eggs."
+      ]
+    },
+    {
+      "title": "Finish and garnish",
+      "text": [
+        "Finish with a little sesame oil {+1 tsp} and garnish with the green portion of scallions."
+      ]
+    }
+  ]
+}
