@@ -1,0 +1,134 @@
+{
+  "name": "Veganer Carrot-Cheesecake",
+  "tags": [
+    "Vegan",
+    "Süß",
+    "Karotten",
+    "Möhren",
+    "Joghurt",
+    "Skyr",
+    "Vanille"
+  ],
+  "categories": [
+    "dessert"
+  ],
+  "carbs": [],
+  "kitchens": [],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "ingredients": [
+      {
+        "title": "Cheesecake",
+        "items": [
+          "{800 g} Vanille Sojajoghurt",
+          "{2} Pck. Vanillepuddingpulver",
+          "{100 g} vegane Butter, geschmolzen",
+          "{50 ml} Agavendicksaft o. gezuckerte Kondensmilch"
+        ]
+      },
+      {
+        "title": "Carrot Cake",
+        "items": [
+          "{120 g} geraspelte Karotten (~{2} St.)",
+          "{1} Hand voll Walnüsse, gehackt",
+          "{2-3 tbsp} Cheesecake Mix",
+          "{80 g} Mehl",
+          "{30 g} gemahlene Mandeln",
+          "{2 tsp} Backpulver",
+          "{1 tsp} Zimt",
+          "Prise Muskatnuss und Salz",
+          "{85 g} vegane Butter, geschmolzen",
+          "{120 g} Rohrzucker",
+          "{3 tbsp} heißes Wasser"
+        ]
+      },
+      {
+        "title": "Topping",
+        "items": [
+          "{150 g} veganer Frischkäse",
+          "{2-3 tbsp} Puderzucker",
+          "{1} Hand voll Walnüsse, gehackt",
+          "{2 tbsp} Ahornsirup"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Form vorbereiten",
+        "text": [
+          "Eine kleine Springform mit einem Backpapier auslegen."
+        ]
+      },
+      {
+        "title": "Cheesecake",
+        "text": [
+          "Alle Zutaten glattrühren."
+        ]
+      },
+      {
+        "title": "Carrot Cake",
+        "text": [
+          "Die Leinsamen mit {3 tbsp} heißem Wasser verrühren. Quellen lassen."
+        ]
+      },
+      {
+        "title": "Trockene Zutaten mischen",
+        "text": [
+          "Mehl {+80 g} in eine Schüssel sieben und mit Mandeln {+30 g}, Backpulver {+2 tsp}, Natron, Salz und den Gewürzen verrühren."
+        ]
+      },
+      {
+        "title": "Feuchte Zutaten verrühren",
+        "text": [
+          "Die Leinsamen mit dem Kokosöl, den zwei Zuckersorten und dem Apfelmark verrühren. Die geraspelten Karotten {+120 g} einrühren."
+        ]
+      },
+      {
+        "title": "Teig fertigstellen",
+        "text": [
+          "Das Mehl nun unterheben und nur so lange rühren, bis keine Mehlnester mehr zu erkennen sind. Die Walnüsse {+1} Hand voll unterheben."
+        ]
+      },
+      {
+        "title": "Schichten",
+        "text": [
+          "Nun eine Schicht Carrot Cake in die Form geben. Die Cheesecakemasse darauf verteilen und zu guter Letzt den Rest der Carrot Cake Masse vorsichtig auf dem Cheesecake verteilen."
+        ]
+      },
+      {
+        "title": "Backen",
+        "text": [
+          "Im vorgeheizten Ofen bei {=180 °C} O-U-Hitze für eine Stunde backen. Anschließend komplett abkühlen lassen."
+        ]
+      },
+      {
+        "title": "Topping zubereiten",
+        "text": [
+          "Für das Topping den Frischkäse {+150 g} mit dem Puderzucker {+2-3 tbsp} glattrühren. Die Walnüsse {+1} Hand voll in der Pfanne rösten. Den Ahornsirup {+2 tbsp} hinzugeben und mit den Nüssen vermengen. Aus der Pfanne nehmen."
+        ]
+      },
+      {
+        "title": "Garnieren",
+        "text": [
+          "Frischkäsetopping und Walnüsse nach Belieben auf dem Kuchen verteilen. Genießen."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "The steps use Leinsamen, Natron and Apfelmark, but none of them is in the ingredient list and no amounts are given. They were not added.",
+      "quote": "Die Leinsamen mit {3 tbsp} heißem Wasser verrühren. Quellen lassen."
+    },
+    {
+      "message": "This step uses Kokosöl and two kinds of sugar, but the Carrot Cake list has only Rohrzucker and {85 g} melted vegan butter, which no step mentions by name. The butter may be what replaces the Kokosöl. The second sugar is missing.",
+      "quote": "Die Leinsamen mit dem Kokosöl, den zwei Zuckersorten und dem Apfelmark verrühren."
+    },
+    {
+      "message": "No step says when to use the Cheesecake Mix listed for the Carrot Cake (presumably some of the cheesecake mixture goes into the carrot batter).",
+      "quote": "{2-3 tbsp} Cheesecake Mix"
+    }
+  ],
+  "images": []
+}

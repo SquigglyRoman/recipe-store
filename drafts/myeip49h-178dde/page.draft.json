@@ -1,0 +1,116 @@
+{
+  "name": "Paneer Korma",
+  "tags": [
+    "Indisch",
+    "Curry",
+    "Reis",
+    "Käse",
+    "Basis",
+    "Tomaten",
+    "Gemüse",
+    "Kochkurs"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [
+    "Reis",
+    "Brot"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 6,
+      "unit": "servings"
+    },
+    "ingredients": [
+      {
+        "items": [
+          "{800 g} Panir (indischer Frischkäse)",
+          "{3} grüne Chilis",
+          "{250 g} geschälte Schalotten oder Zwiebeln",
+          "{3} Tomaten",
+          "{2 tsp} Knoblauch-Ingwer-Paste",
+          "{6} Kardamomkapseln, geschlitzt",
+          "{1 tsp} Pfefferkörner",
+          "{3} Nelken",
+          "{1} Sternanis",
+          "{60 g} Cashewkerne",
+          "{1 tbsp} + {2 tbsp} gelbes Currypulver (nach Rezept oder fertig gekauft, siehe Vorschläge im PDF)",
+          "{1 tsp} gemahlener weißer Pfeffer",
+          "{1 tsp} milder Chilipulver",
+          "{1/2 tsp} Muskatnuss",
+          "{150 g} Sahne oder Joghurt (Optional)",
+          "{1 tbsp} getrocknete Bockshornkleeblätter",
+          "{5 tbsp} Öl",
+          "{1 tsp} Salz",
+          "{1/4 cup} Wasser",
+          "Reis oder Naan (optional)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Paneer vorbereiten",
+        "text": [
+          "In eine Schüssel {1 tbsp} Öl geben, {1 tsp} Salz und {1} schwache EL Currypulver sowie optional {1 tsp} Chilipulver hinzufügen und gut vermengen. Den Paneer-Block {+800 g} in zwei Blöcke schneiden und von allen Seiten mit dieser Öl-Mischung bestreichen. Beiseite stellen."
+        ]
+      },
+      {
+        "title": "Gemüse vorbereiten",
+        "text": [
+          "Zwiebeln {+250 g} und Tomaten {+3} in kleine Würfel schneiden. Die grünen Chilis {+3} fein hacken."
+        ]
+      },
+      {
+        "title": "Paneer anbraten",
+        "text": [
+          "In einem Topf {3 tbsp} Öl, Ghee oder Butter erhitzen. Den Paneer-Block kurz von allen Seiten anbraten, dann herausnehmen und ruhen lassen. Anschließend in Würfel schneiden."
+        ]
+      },
+      {
+        "title": "Zwiebeln und Gewürze anbraten",
+        "text": [
+          "Im gleichen Topf {1 tbsp} Öl hinzufügen. Die Zwiebeln bei mittlerer Hitze 2 Minuten glasig dünsten. Dann die geschlitzten Kardamomkapseln {+6}, Nelken {+3} und den Sternanis {+1} dazugeben und weitere 2 Minuten braten.",
+          "Anschließend die Knoblauch-Ingwer-Paste {+2 tsp} hinzufügen, gefolgt von den Tomaten und Cashewkernen {+60 g}. Alles weitere 2 Minuten braten."
+        ]
+      },
+      {
+        "title": "Gemahlene Gewürze zubereiten",
+        "text": [
+          "Currypulver {+2 tbsp}, Muskatnuss {+1/2 tsp} und weißen Pfeffer {+1 tsp} hinzufügen und weitere 3 Minuten bei mittlerer Hitze anbraten.",
+          "Dann {1/4 cup} Wasser angießen und alles köcheln lassen, bis die Zwiebel-Tomaten-Mischung zu einer cremigen Paste eingedickt ist und das Öl sichtbar wird.",
+          "Die Mischung abkühlen lassen, den Sternanis entfernen und alles in einer Küchenmaschine verarbeiten. Bei Bedarf noch etwas Wasser hinzufügen. Die Paste wieder in den Topf geben."
+        ]
+      },
+      {
+        "title": "Soße vollenden",
+        "text": [
+          "Joghurt {+150 g} mit einem Schneebesen glatt rühren und unter die Zwiebel-Tomaten-Paste mischen. Panir {+800 g} und Bockshornkleeblätter {+1 tbsp} hinzufügen und alles gut vermengen. Das Gericht ca. 15–20 Minuten köcheln lassen."
+        ]
+      },
+      {
+        "title": "Servieren",
+        "text": [
+          "Mit frisch gekochtem Reis oder Naan servieren."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "Peppercorns are listed but no step uses them. They probably belong with the whole spices in this step.",
+      "quote": "{1 tsp} Pfefferkörner"
+    },
+    {
+      "message": "The green chilis are chopped, but no later step says when to add them to the dish.",
+      "quote": "Die grünen Chilis {+3} fein hacken."
+    }
+  ],
+  "images": []
+}

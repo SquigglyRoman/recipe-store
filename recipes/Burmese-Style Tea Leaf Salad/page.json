@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "ingredients": [
+    {
+      "title": "Tea Leaf Paste",
+      "items": [
+        "{1/2 cup} dried Gunpowder Green Tea leaves",
+        "{2/3 cup} safflower or canola oil",
+        "{4} cloves garlic, roughly chopped",
+        "{2 tbsp} minced ginger",
+        "{2 tbsp} lime juice",
+        "{1 tsp} kosher salt",
+        "{1/4 tsp} red pepper flakes",
+        "water, for soaking"
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        "{6 cup} sliced romaine lettuce leaves",
+        "{2} medium roma tomatoes, chopped",
+        "{1/4 cup} sunflower seeds, lightly toasted",
+        "{1/4 cup} roasted peanuts",
+        "{2-3 tbsp} fried garlic (see note for directions)",
+        "Juice from {1} lime",
+        "{2 tbsp} safflower or canola oil",
+        "small pinch of salt",
+        "{1/8 tsp} red pepper flakes",
+        "{1 tbsp} sesame seeds (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the tea leaves",
+      "text": [
+        "Add the green tea leaves {+1/2 cup} to a medium-sized heat-safe bowl. Pick out any twigs or hard stems. Pour hot water over the tea leaves and let it soak for at least an hour, until the tea leaves soften. Use a strainer to help drain the tea leaves. Rinse the leaves under water. Transfer the leaves back to the bowl and cover it with water once again. Let the leaves soak overnight."
+      ]
+    },
+    {
+      "title": "Make the tea leaf paste",
+      "text": [
+        "Drain the tea leaves and squeeze out the excess liquid. Transfer the leaves to a food processor. Add the oil {+2/3 cup}, garlic {+4}, ginger {+2 tbsp}, lime juice {+2 tbsp}, salt {+1 tsp} and red pepper flakes {+1/4 tsp} and blitz until you get a tea leaf paste, scraping the sides of the bowl if necessary. Transfer the tea leaf paste to a jar, close tightly with the lid and let it refrigerate for at least 2 days."
+      ]
+    },
+    {
+      "title": "Prepare the dressing",
+      "text": [
+        "When you’re ready to serve the salad, scoop out {1/2 cup} of the tea leaf paste. Mix it with a small pinch of salt, {2 tbsp} of safflower or canola oil, {1 1/2 tsp} lime juice and {1/8 tsp} red pepper flakes."
+      ]
+    },
+    {
+      "title": "Assemble the salad",
+      "text": [
+        "Cover a large plate with the lettuce leaves {+6 cup}. Sprinkle about {1 tsp} lime juice over the lettuce. Place the tea leaf dressing in the center of the plate into a mound. Arrange separate piles of the chopped tomatoes {+2}, sunflower seeds {+1/4 cup}, peanuts {+1/4 cup} and fried garlic {+2-3 tbsp}. Toss everything together to serve. Sprinkle the sesame seeds {+1 tbsp} over the salad, if you like."
+      ]
+    }
+  ]
+}

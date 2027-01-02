@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 7,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit ca. 25 Minuten",
+    "Koch-/Backzeit ca. 10 Minuten",
+    "Gesamtzeit ca. 35 Minuten",
+    "Schwierigkeitsgrad normal",
+    "Kcal p. P. ca. 120",
+    "Rezept von: hulkholler"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{500 g} Fischfilet(s)",
+        "{1} Zwiebel(n), gewürfelt",
+        "{2} Knoblauchzehe(n), fein gewürfelt",
+        "{2 tbsp} Petersilie, fein gewiegt",
+        "{1} Ei(er)",
+        "{1 tbsp} Paniermehl",
+        "{1 tsp}, gestr. Salz",
+        "{1} Prise(n) Pfeffer, weißer",
+        "{1} Prise(n) Muskat",
+        "{1 tsp} Senf, mittelscharf",
+        "Olivenöl, zum Braten"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fisch hacken",
+      "text": [
+        "Das Fischfilet {+500 g} waschen, in Streifen schneiden, in den Mixer geben und fein hacken."
+      ]
+    },
+    {
+      "title": "Frikadellen formen",
+      "text": [
+        "Das Fischhack in eine Schüssel geben und die übrigen Zutaten der Reihe nach hinzufügen. Zu einem Teig verkneten und {7} Fischfrikadellen formen."
+      ]
+    },
+    {
+      "title": "Braten",
+      "text": [
+        "Das Olivenöl in eine 28er Pfanne geben und erhitzen. Die Fischfrikadellen auf beiden Seiten in ca. 5 Minuten bei mittlerer Temperatur goldbraun braten."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "language": "de",
+  "meta": [
+    "In unter 15 min"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{250 g} Nudeln (z. B. Farfalle)",
+        "{200 g} Halloumi",
+        "{1} Romana-Salat",
+        "{200 g} Cherrytomaten",
+        "{40-50 g} frisch geriebener Parmesan",
+        "Wasser"
+      ]
+    },
+    {
+      "title": "Für den Halloumi",
+      "items": [
+        "{2 tbsp} Olivenöl",
+        "{1 tbsp} Honig",
+        "{1 tbsp} Chiliöl",
+        "{1 tsp} Paprikapulver",
+        "{1/2 tsp} Knoblauchpulver",
+        "etwas Pfeffer"
+      ]
+    },
+    {
+      "title": "Für das Dressing",
+      "items": [
+        "{200 g} griechischer Joghurt",
+        "{2 tbsp} Mayonnaise",
+        "{1 tbsp} Zitronensaft",
+        "{1 tsp} Senf",
+        "{1} kleine Knoblauchzehe (gepresst)",
+        "{30 g} fein geriebener Parmesan",
+        "{1 tbsp} Chiliöl",
+        "Salz & Pfeffer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Nudeln kochen",
+      "text": [
+        "Nudeln {+250 g} nach Packungsanweisung kochen und vollständig abkühlen lassen."
+      ]
+    },
+    {
+      "title": "Halloumi würzen und braten",
+      "text": [
+        "Halloumi {+200 g} in Scheiben schneiden und mit Olivenöl {+2 tbsp}, Honig {+1 tbsp}, Chiliöl {+1 tbsp}, Paprikapulver {+1 tsp}, Knoblauchpulver {+1/2 tsp} und Pfeffer würzen.",
+        "Anschließend in der Pfanne goldbraun anbraten oder im Airfryer bei {200 °C} ca. 10-12 Minuten knusprig backen."
+      ]
+    },
+    {
+      "title": "Dressing und Gemüse vorbereiten",
+      "text": [
+        "Für das Dressing alle Zutaten verrühren und parallel den Salat {+1} grob schneiden und Tomaten {+200 g} halbieren."
+      ]
+    },
+    {
+      "title": "Vermengen und servieren",
+      "text": [
+        "Nudeln, Salat, Tomaten und Parmesan {+40-50 g} mit dem Dressing vermengen und den warmen Halloumi darauf verteilen.",
+        "Nach Belieben mit extra Parmesan, schwarzem Pfeffer und etwas Chiliöl toppen."
+      ]
+    }
+  ]
+}

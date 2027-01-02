@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 30,
+    "unit": "Kekse"
+  },
+  "meta": [
+    "Gesamtzeit: 20 Min.",
+    "Vorbereitung: 20 Min.",
+    "Niveau: Einfach"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{180 g} Weizenmehl (Type 405)",
+        "{80 g} Puderzucker",
+        "{1} Pck. Vanillepuddingpulver ({=37 g} Pulver)",
+        "{1} Pck. Vanillezucker",
+        "{180 g} weiche Butter",
+        "etwas Puderzucker zum Bestreuen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig kneten",
+      "text": [
+        "Blech mit einem Stück Backpapier belegen. Mehl {+180 g}, Puderzucker {+80 g}, Puddingpulver {+1} Pck. und Vanillezucker {+1} Pck. in einer Schüssel mischen. Die weiche Butter {+180 g} zugeben und rasch zu einem glatten Teig kneten."
+      ]
+    },
+    {
+      "title": "Kühlen und Kugeln formen",
+      "text": [
+        "Teig 45-60 Minuten kühl stellen. Backofen auf {=180 °C} (Umluft: {=160 °C}) vorheizen. Teig in ca. {30} gleich große Stücke teilen und mit den Händen zu Kugeln formen."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Kugeln mit Abstand auf das Blech legen und die Kugeln mit einer Gabel flach drücken, sodass das Gabelmuster auf den Plätzchen erkennbar ist. Im vorgeheizten Ofen ca. 12-14 Minuten backen."
+      ]
+    }
+  ]
+}

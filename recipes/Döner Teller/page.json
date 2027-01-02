@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "title": "Dönerfleisch",
+      "items": [
+        "{400 g} Räuchertofu",
+        "{5 tbsp} Öl",
+        "{4 tbsp} Sojasauce",
+        "{2 tbsp} Tomatenmark",
+        "{2 tsp} Paprikapulver",
+        "{2 tsp} Kräuter",
+        "{4} Zehen Knoblauch",
+        "{2} Zwiebeln"
+      ]
+    },
+    {
+      "title": "Knoblauchsauce",
+      "items": [
+        "{600 g} Griechischer Joghurt",
+        "{4} Knoblauchzehen",
+        "Thymian",
+        "Salz",
+        "Chiliflocken"
+      ]
+    },
+    {
+      "title": "Rotkraut",
+      "items": [
+        "{1 kg} Rotkraut",
+        "{80 ml} Apfelessig",
+        "{40 ml} Öl",
+        "{1 tbsp} Zucker",
+        "{1} Schuss Zitronensaft",
+        "Salz",
+        "Wasser",
+        "Nebenbei Reis"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tofu schneiden",
+      "text": [
+        "Räuchertofu {+400 g} mit einem Schäler in feine Scheiben schneiden."
+      ]
+    },
+    {
+      "title": "Tofu marinieren",
+      "text": [
+        "Öl {+5 tbsp}, Knoblauch {+4} Zehen, Zwiebeln {+2}, Sojasauce {+4 tbsp}, Tomatenmark {+2 tbsp}, Paprikapulver {+2 tsp} und Kräuter {+2 tsp} in eine Schüssel gründlich vermengen. Den Tofu untermischen."
+      ]
+    },
+    {
+      "title": "Tofu backen",
+      "text": [
+        "Im vorgeheizten Ofen (15 Minuten bei {=180 °C} Umluft) backen bis sie knusprig sind."
+      ]
+    },
+    {
+      "title": "Knoblauchsauce mischen",
+      "text": [
+        "Für die Sauce Joghurt {+600 g} mit Knoblauch {+4}, Kräutern und Chili mischen."
+      ]
+    },
+    {
+      "title": "Rotkraut kochen",
+      "text": [
+        "Rotkraut {+1 kg} in feine Scheiben schneiden. In Salzwasser kochen, sodass er noch Biss hat, aber beißenden Geschmack verliert."
+      ]
+    },
+    {
+      "title": "Rotkraut marinieren",
+      "text": [
+        "Essig {+80 ml}, Öl {+40 ml}, Zucker {+1 tbsp} und Zitronensaft {+1} Schuss zu einer Vinaigrette vermischen und mit dem gekochten Rotkraut vermengen. Über Nacht ziehen lassen."
+      ]
+    },
+    {
+      "title": "Anrichten",
+      "text": [
+        "Veganes Dönerfleisch und Rotkrautsalat auf Reis servieren und mit Knoblauchsauce toppen."
+      ]
+    }
+  ]
+}

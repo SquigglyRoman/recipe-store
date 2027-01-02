@@ -1,0 +1,72 @@
+{
+  "name": "Beilage Rosenkohl",
+  "tags": [
+    "Beilage",
+    "Gemüse",
+    "Rosenkohl"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 4,
+      "unit": "servings"
+    },
+    "meta": [
+      "Arbeitszeit: ca. 30 Minuten",
+      "Koch-/Backzeit: ca. 20 Minuten",
+      "Gesamtzeit: ca. 50 Minuten",
+      "Schwierigkeitsgrad: simpel",
+      "Rezept von: ahrtaler"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "{50 g} Speck, fett",
+          "{1} Zwiebel(n)",
+          "{1 kg} Rosenkohl",
+          "Mehl",
+          "Salz",
+          "Pfeffer",
+          "{1 tsp} Brühe, gekörnt",
+          "{1} Becher Sahne"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Vorbereiten",
+        "text": [
+          "Den Speck {+50 g} und die Zwiebel {+1} in kleine Würfel schneiden. Den Rosenkohl {+1 kg} säubern und mit einem Gurkenhobel in feine Streifen schneiden. Wenn der Strunk dran bleibt, hat man einen besseren Griff beim Hobeln."
+        ]
+      },
+      {
+        "title": "Dünsten und abschmecken",
+        "text": [
+          "Den Speck auslassen und die Zwiebeln darin glasig dünsten. Nun den Rosenkohl dazugeben und ca. fünf Minuten mit dünsten. Das Mehl einrühren, jetzt die Sahne dazugeben und gut untermischen. Mit Salz, Pfeffer und gekörnter Brühe {+1 tsp} abschmecken und alles zusammen kurz aufkochen lassen."
+        ]
+      }
+    ],
+    "notes": [
+      "Statt fettem Speck geht natürlich auch durchwachsener Speck. Anstatt Sahne kann man auch Schmand oder Crème fraîche nehmen, dann muss nicht soviel Stärkemehl dazu."
+    ]
+  },
+  "flags": [
+    {
+      "message": "The steps use flour, but the ingredient list does not include it and no amount is given. \"Mehl\" was added without an amount.",
+      "quote": "Mehl"
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ],
+  "image": "image-1.webp"
+}

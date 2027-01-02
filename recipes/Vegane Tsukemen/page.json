@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Cook Time: 1 hr",
+    "Author: Thomas"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{2} servings ramen noodles, preferably fresh or frozen",
+        "Water"
+      ]
+    },
+    {
+      "title": "Choose either",
+      "items": [
+        "{1 cup} raw cashews, soaked overnight then drained OR",
+        "{1/2 cup} cashew butter, unsweetened and unsalted"
+      ]
+    },
+    {
+      "title": "For the broth",
+      "items": [
+        "{2 tbsp} peanut oil or neutral cooking oil",
+        "{8} cloves garlic, minced or pressed",
+        "{1.5 tbsp} ginger, minced or grated",
+        "{2 tbsp} miso, preferably white or yellow",
+        "{1 tsp} doubanjiang, can add more for higher spice level, see note",
+        "{1/4 cup} sake or water",
+        "{2 cup} vegetable stock",
+        "{1} dried shiitake mushroom",
+        "{1} piece kombu, {=5}x{=10 cm}"
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        "{1} large king oyster mushroom, {=150-230 g}",
+        "Oil spray",
+        "Salt and pepper",
+        "Menma",
+        "Baked tofu",
+        "{8} small strips of roasted nori seaweed"
+      ]
+    },
+    {
+      "title": "Garnishes",
+      "items": [
+        "Toasted sesame oil",
+        "{1} green onion, chopped finely",
+        "Shichimi togarashi, optional",
+        "Lime wedges, optional"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Preheat the oven",
+      "text": [
+        "If you’re making the king oyster mushroom shredded “chicken”, preheat the oven to {=220 °C}."
+      ]
+    },
+    {
+      "title": "Cook the noodles",
+      "text": [
+        "Bring a large pot of water to a boil and cook the noodles until just done. For fresh noodles this should take 2-3 minutes of boiling. Drain the noodles when done and give them a rinse under the tap with cold water. Set them aside to cool. You can cover and refrigerate them if you prefer them chilled."
+      ]
+    },
+    {
+      "title": "Prepare the king oyster mushroom",
+      "text": [
+        "While waiting for the water for the noodles to boil, you can prepare the mushroom. Use a fork to carve deep slits in 4 sides of the mushroom stem. Use your hands to pull apart the strands and shred the mushroom. Place the mushroom strands on a lined baking sheet in a single layer. Spray briefly with oil and season with salt and pepper, stirring as you do both."
+      ]
+    },
+    {
+      "title": "Make the broth",
+      "text": [
+        "Heat the peanut (or neutral cooking) oil {+2 tbsp} in a medium saucepan over medium heat. When hot, add the ginger {+1.5 tbsp} and garlic {+8}. Stir until the herbs are nearly cooked through, 4-5 minutes.",
+        "Add the miso {+2 tbsp} and doubanjiang {+1 tsp}. Mix it with the ginger and garlic to form an even paste. Stir until the paste is slightly browned, 3-4 minutes.",
+        "Add the cashews {+1 cup} or cashew butter {+1/2 cup}. If using cashews, stir and cook until the cashews are blended with the paste and slightly toasted, 4-5 minutes. If using cashew butter, stir until the butter is integrated with the other paste and slightly toasted, 2-3 minutes.",
+        "Pour in the sake (or water) {+1/4 cup} and stir well to scrape up any bits stuck to the bottom of the saucepan.",
+        "Turn off the heat and stir in the vegetable broth {+2 cup}.",
+        "Transfer the contents of the saucepan to a high-speed blender. Blend until the mixture is smooth and uniform, about 1 minute on high. Transfer the mixture back to the saucepan. Add the dried shiitake mushroom {+1} and kombu {+1}. Cover and heat over low heat."
+      ]
+    },
+    {
+      "title": "Cook the king oyster mushroom",
+      "text": [
+        "By now, the oven should be preheated. Place the baking tray in the oven and bake until the mushrooms are cooked through and crispy around the edges, 15-20 minutes. Stir the mushrooms at least once during baking."
+      ]
+    },
+    {
+      "title": "Make final adjustments and prepare to serve",
+      "text": [
+        "While the mushrooms are baking, you can prepare the other toppings.",
+        "You should also adjust the consistency of the broth as needed. It should be quite thick, much thicker than a typical soup. Uncover the saucepan and turn up the heat slightly to help the broth thicken more quickly. Stir in more vegetable broth (or water) to thin the broth out.",
+        "If you want the broth to be very hot at the time of serving, you can heat the small broth bowls by filling them with boiling water. You should discard the hot water before filling the bowls and be VERY careful handling the hot bowls."
+      ]
+    },
+    {
+      "title": "Assemble and serve",
+      "text": [
+        "Distribute the noodles evenly between two large bowls. Add the menma, shredded king oyster “chicken”, baked tofu, nori sheets {+8}, and/or whatever other toppings you plan to use.",
+        "Distribute the broth among the small bowls, taking care to remove and discard the shiitake mushroom and kombu. Garnish each bowl of broth with some sesame oil, green onion {+1}, lime juice, and shichimi togarashi (if using).",
+        "Serve immediately."
+      ]
+    }
+  ],
+  "notes": [
+    "The recipe makes two large meal-sized portions or four appetizer-sized portions.",
+    "You can increase the amount of doubanjiang if you'd like a spicier broth, up to {1 tbsp}.",
+    "If you have more than one person cooking, it's possible to do some of the cooking in parallel. Have one person focus on the noodles and mushrooms and the other on the broth. This way, the cooking time can be cut down to 35-40 minutes.",
+    "In any case the broth should simmer with the shiitake mushroom and kombu for at least 15 minutes to infuse more flavor. Up to 60 minutes of simmering can be helpful, but keep an eye on the thickness of the broth and add vegetable stock (or water) to thin it out."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 8,
+    "unit": "Stück"
+  },
+  "meta": [
+    "Ruhezeit: 30 bis 60 Minuten"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{500 g} Mehl",
+        "{250-270 ml} Wasser",
+        "Salz",
+        "{2 tbsp} Öl",
+        "Viel zerlassene Butter"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig zubereiten",
+      "text": [
+        "Aus Mehl {+500 g}, Salz, Wasser {+250-270 ml} und Öl {+2 tbsp} einen Teig formen und kneten. 30 bis 60 Minuten ruhen lassen."
+      ]
+    },
+    {
+      "title": "Ausrollen und falten",
+      "text": [
+        "In acht Stücke teilen. So dünn wie möglich mit Mehl ausrollen. Großzügig mit Butter bestreichen. Lange Seiten zuklappen. Wieder mit Butter bestreichen. Von der einen Seite aus zuklappen in mehreren Faltungen. Kurz ruhen lassen."
+      ]
+    },
+    {
+      "title": "Braten",
+      "text": [
+        "Mit den Händen dünn ausdrücken und in einer fettfreien Pfanne knusprig anbraten."
+      ]
+    }
+  ]
+}

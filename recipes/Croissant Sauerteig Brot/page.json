@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "items": [
+        "{100 g} Sourdough Starter",
+        "{350 g} warmes Wasser",
+        "{500 g} Mehl",
+        "{10 g} Salz",
+        "{120 g} kalte Butter"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig mischen",
+      "text": [
+        "In einer großen Schüssel Starter {+100 g} und Wasser {+350 g} mischen. Mehl {+500 g} und Salz {+10 g} hinzufügen und gut mischen. Dann für eine Stunde ruhen lassen."
+      ]
+    },
+    {
+      "title": "Coil Folds",
+      "text": [
+        "Nun viermal Coil Folds durchführen. Dazwischen jeweils 30 Minuten warten. Die kalte Butter {+120 g} reiben und bei der zweiten Coil Fold dazu geben."
+      ]
+    },
+    {
+      "title": "Bulk Fermentation",
+      "text": [
+        "Bulk Fermentation für vier bis sechs Stunden."
+      ]
+    },
+    {
+      "title": "Formen",
+      "text": [
+        "Teig zu einem Rechteck formen. Linke und rechte Seite einklappen, dann von oben nach unten aufrollen und Oberflächendruck aufbauen."
+      ]
+    },
+    {
+      "title": "Kalte Gare",
+      "text": [
+        "Über Nacht im Kühlschrank lagern."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Ofen auf {=250 °C} Ober-/Unterhitze vorheizen. Teig aus dem Kühlschrank nehmen und in der Mitte einschneiden. Für 40 Minuten backen."
+      ]
+    }
+  ]
+}

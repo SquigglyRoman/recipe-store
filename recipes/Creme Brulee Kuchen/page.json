@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "language": "de",
+  "meta": [
+    "Backzeit: 60 Minuten",
+    "Temperatur: {=175 °C} (Ober-/Unterhitze)",
+    "Backform: 1 x Springform {=26 cm} Durchmesser"
+  ],
+  "ingredients": [
+    {
+      "title": "Mürbeteig",
+      "items": [
+        "{250 g} Mehl",
+        "{7 g} Backpulver",
+        "{100 g} Zucker",
+        "{1} Pck. Vanillezucker",
+        "{150 g} Butter, kalt",
+        "{1} Ei",
+        "Butter zum Einfetten",
+        "Mehl zum Bestäuben"
+      ]
+    },
+    {
+      "title": "Schmand-Sahne-Mischung",
+      "items": [
+        "{3} Eier, zimmerwarm",
+        "{140 g} Zucker",
+        "{1} Pck. Vanillezucker",
+        "{600 g} Schmand, zimmerwarm",
+        "{600 g} Schlagsahne, zimmerwarm",
+        "{1 tsp} Vanilleextrakt",
+        "{60 g} Stärke"
+      ]
+    },
+    {
+      "title": "Zimt-Zucker-Mischung",
+      "items": [
+        "{1 tsp} Zimt",
+        "{3 tsp} Zucker"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Zubereitung Mürbeteig",
+      "text": [
+        "Mehl {+250 g}, Backpulver {+7 g}, Zucker {+100 g}, Vanillezucker {+1} und die kalte Butter {+150 g} zügig vermengen bis eine krümelige Masse entsteht. Anschließend das Ei {+1} hinzugeben und alles zu einem homogenen Teig verkneten. Den Mürbeteig zu einer Kugel formen, flach andrücken und in Frischhaltefolie gewickelt etwa 60 Minuten im Kühlschrank kalt stellen.",
+        "Die Springform mit dem Durchmesser von {=26 cm} mit Backpapier auslegen, den Springformrand mit etwas Butter leicht einfetten und mit Mehl bestäuben.",
+        "Nach der angegebenen Kühlzeit, den Mürbeteig zwischen zwei Streifen Frischhaltefolie zu einem etwa 3–4 mm dicken Kreis ausrollen und die vorbereitete Springform damit auskleiden, dabei einen etwa {=5 cm} hohen Rand formen. Die Form mit dem Teig für nochmals 30 Minuten kalt stellen."
+      ]
+    },
+    {
+      "title": "Zubereitung Schmand-Sahne-Mischung",
+      "text": [
+        "Für die Schmand-Sahne-Mischung alle Zutaten in eine Rührschüssel geben und mit einem Schneebesen alles zu einer glatten Masse verrühren. Die Schmand-Sahne-Mischung auf den Mürbeteig geben und glatt streichen. Anschließend den Kuchen im vorgeheizten Ofen bei {=175 °C} Ober-/Unterhitze etwa 45 Minuten backen."
+      ]
+    },
+    {
+      "title": "Zubereitung Zimt-Zucker-Mischung",
+      "text": [
+        "In der Zwischenzeit Zimt {+1 tsp} mit Zucker {+3 tsp} in einer kleinen Schüssel vermischen."
+      ]
+    },
+    {
+      "title": "Fertigstellung",
+      "text": [
+        "Den Kuchen nun mit der Zimt-Zucker-Mischung bestreuen und nochmal für 15 Minuten in den Ofen geben. Falls die Zuckerkruste im Ofen nicht vollständig karamellisiert, kann man diese auch vorsichtig mit einem Küchenbunsenbrenner abflämmen. Der Kuchen sollte gut auskühlen, bevor man ihn aus der Form nimmt."
+      ]
+    }
+  ]
+}

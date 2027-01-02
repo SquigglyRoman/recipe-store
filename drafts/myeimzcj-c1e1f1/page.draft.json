@@ -1,0 +1,117 @@
+{
+  "name": "Vegane Himbeertorte",
+  "tags": [
+    "Süß",
+    "Kuchen",
+    "Himbeere",
+    "Vegan"
+  ],
+  "categories": [
+    "dessert"
+  ],
+  "carbs": [],
+  "kitchens": [],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 12,
+      "unit": "Stücke"
+    },
+    "meta": [
+      "Vorbereitungszeit: 45 Min.",
+      "Zubereitungszeit: 45 Min.",
+      "Arbeitszeit: 1 Std. 30 Min.",
+      "Autor: Bianca Zapatka"
+    ],
+    "ingredients": [
+      {
+        "title": "Stracciatella-Biskuit",
+        "items": [
+          "Mehl (Weizen- oder Dinkelmehl oder glutenfreies Mehl)",
+          "Speisestärke (oder Vanille-Puddingpulver)",
+          "Backpulver",
+          "Zucker",
+          "Salz",
+          "Vanille (oder Vanilleextrakt)",
+          "Sojamilch (oder andere Pflanzenmilch)",
+          "Pflanzenöl (z. B. Raps-, Sonnenblumen- oder Albaöl)",
+          "Apfelessig (oder weißer Essig oder Zitronensaft)",
+          "{50 g} geraspelte Schokolade (optional)",
+          "Fett zum Einfetten"
+        ]
+      },
+      {
+        "title": "Himbeer-Sahne-Creme",
+        "items": [
+          "{200 g} vegane Schlagcreme (oder andere aufschlagbare Pflanzensahne)",
+          "{300 g} veganer Frischkäse, zimmerwarm (oder stattdessen vegane Butter)",
+          "{100 g} Himbeerkonfitüre ohne Stückchen (oder selbstgemachte Himbeerfüllung)",
+          "{3 tsp} San-apart (optional)",
+          "Rosa Lebensmittelfarbe (optional)"
+        ]
+      },
+      {
+        "title": "Zum Garnieren",
+        "items": [
+          "Erdbeeren, Himbeeren, Granatapfelkerne",
+          "Herz-Streusel"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Kuchenteig herstellen",
+        "text": [
+          "Zunächst den Rührteig für 4 Tortenböden nach diesem Rezept zubereiten. Hierfür zuerst Mehl, Stärke und Backpulver in eine Schüssel sieben. Dann Zucker, Salz und Vanille hinzugeben und alles mit einem Schneebesen vermischen. In einem Gefäß Pflanzenmilch, Öl und Apfelessig miteinander verquirlen und dann mit dem Schneebesen in die Mehlmischung rühren. Zum Schluss noch geraspelte Schokolade {+50 g} unterheben."
+        ]
+      },
+      {
+        "title": "Springform vorbereiten und Kuchen backen",
+        "text": [
+          "Die Seiten von 2 x {=20 cm}-Springformen einfetten und die Böden mit Backpapier auslegen. Den Teig auf die Backformen aufteilen und im Backofen bei {=180 °C} Ober-/Unterhitze ca. 45 Minuten backen, bis beim Stäbchentest kein roher Teig mehr hängen bleibt. Anschließend vollständig abkühlen lassen und am besten über Nacht kühlen."
+        ]
+      },
+      {
+        "title": "Himbeer-Sahne-Frosting herstellen",
+        "text": [
+          "In einem Rührgefäß die vegane Schlagcreme {+200 g} mit San-apart {+3 tsp} steif schlagen. Beiseite stellen. In einem anderen Gefäß den veganen Frischkäse {+300 g} und die Himbeerkonfitüre {+100 g} cremig mixen (optional kann man noch rosa Lebensmittelfarbe hinzufügen). Dann die aufgeschlagene Schlagcreme kurz unterrühren, bis alles gut vermischt ist."
+        ]
+      },
+      {
+        "title": "Die Torte schichten",
+        "text": [
+          "Jeden Kuchen zunächst waagerecht in zwei gleiche Schichten schneiden. Eine Kuchenschicht auf eine Servierplatte legen und etwa ¼ der Himbeer-Sahne-Creme gleichmäßig darauf verteilen. Den nächsten Tortenboden darauflegen und wieder ¼ der Himbeer-Sahne-Creme darauf verteilen. Diesen Vorgang auch für die dritte Schicht wiederholen. Dann die vierte Schicht darauflegen und die ganze Torte mit der restlichen Himbeer-Sahne-Creme einstreichen."
+        ]
+      },
+      {
+        "title": "Vegane Torte dekorieren",
+        "text": [
+          "Anschließend kannst du deine Stracciatella-Torte nach Belieben mit frischen Himbeeren, Erdbeeren, Granatapfelkernen, Herz-Streuseln oder anderen Toppings dekorieren! Sofort servieren oder bis zum Servieren kühl stellen. Guten Appetit!"
+        ]
+      }
+    ],
+    "notes": [
+      "Biskuitboden: Wer möchte, kann diese Torte auch mit anderen Tortenböden zubereiten wie Schokobiskuit, Nusskuchen, Zitronenkuchen oder Mandelkuchen.",
+      "Backzeit: Da jeder Ofen ein wenig unterschiedlich ist, empfehle ich einen Stäbchentest durchzuführen, um zu testen, ob der Kuchen fertig ist.",
+      "Kühlen: Die frisch gebackenen Kuchen nach dem Auskühlen am besten in Frischhaltefolie eingewickelt über Nacht in den Kühlschrank stellen. Gekühlte Kuchen lassen sich nämlich leichter schneiden und schichten.",
+      "Konfitüre: Man kann die Himbeerfüllung auch nach diesem Himbeer-Kompott-Rezept selber machen und statt Konfitüre verwenden. Auch andere Marmeladen und andere Beeren sind möglich.",
+      "Frisches Obst: Falls du die Torte mit frischen Früchten dekorierst, empfehle ich diese erst kurz vor dem Servieren darauf zu legen.",
+      "Aufbewahrung: Die Himbeer-Creme-Torte kann abgedeckt im Kühlschrank bis zu 4 Tage aufbewahrt werden, je nachdem wie stabil die Creme ist.",
+      "Einfrieren: Sowohl die verzierte Torte als auch nur die Kuchen ohne Frosting lassen sich problemlos einfrieren. Restliche Kuchenstücke sollte man am besten zunächst vorsichtig mit Frischhaltefolie einwickeln und anschließend in einen Gefrierbeutel oder gefriergeeigneten Behälter legen. Um die Tortenstücke aufzutauen, kannst du sie einfach 1-2 Stunden in der Küche stehen lassen oder über Nacht in den Kühlschrank stellen."
+    ]
+  },
+  "flags": [
+    {
+      "message": "The source gives no amounts for the cake batter (flour, starch, baking powder, sugar, salt, vanilla, plant milk, oil, vinegar). It only refers to a linked recipe that is not included. The ingredients are listed without amounts, so you need to add them.",
+      "quote": "Zunächst den Rührteig für 4 Tortenböden nach diesem Rezept zubereiten."
+    }
+  ],
+  "images": [
+    "image-1.webp",
+    "image-2.webp",
+    "image-3.webp",
+    "image-4.webp"
+  ],
+  "image": "image-1.webp"
+}

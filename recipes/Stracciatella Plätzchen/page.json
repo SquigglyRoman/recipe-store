@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 30,
+    "unit": "Stücke"
+  },
+  "meta": [
+    "Gesamtzeit: 1 Std. 17 Min.",
+    "Vorbereitung: 35 Min.",
+    "Backen: 12 Min.",
+    "Kühlen: 30 Min.",
+    "Niveau: Einfach"
+  ],
+  "ingredients": [
+    {
+      "title": "Für den Teig",
+      "items": [
+        "{200 g} Weizenmehl (Type 405)",
+        "{120 g} kalte Butter",
+        "{65 g} Zucker",
+        "{1} Pck. Vanillezucker",
+        "{1} Prise Salz",
+        "{1} Ei (Größe M)",
+        "{1 tbsp} Milch",
+        "{60 g} Zartbitter-Schokostreusel"
+      ]
+    },
+    {
+      "title": "Außerdem",
+      "items": [
+        "Etwas Mehl für die Arbeitsfläche",
+        "{120 g} Zartbitter-Schokoglasur"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Für den Teig",
+      "text": [
+        "Mehl {+200 g} in eine Schüssel sieben. Kalte Butter {+120 g} in kleinen Stücken hinzufügen, dann Zucker {+65 g}, Vanillezucker {+1} Pck. und eine Prise Salz einstreuen. Ei {+1} und Milch {+1 tbsp} dazugeben und alles zu einem glatten Teig verkneten. Schokostreusel {+60 g} von Hand untermischen, sodass sie gleichmäßig im Teig verteilt sind. Den Teig flach drücken, in Frischhaltefolie wickeln und für 30 Minuten im Kühlschrank kaltstellen."
+      ]
+    },
+    {
+      "title": "Backofen vorheizen",
+      "text": [
+        "Backofen auf {=200 °C} Ober-/Unterhitze ({=180 °C} Umluft) vorheizen."
+      ]
+    },
+    {
+      "title": "Ausstechen und backen",
+      "text": [
+        "Teig auf einer leicht bemehlten Arbeitsfläche etwa 3 mm dick ausrollen. Mit einem runden Kreisausstecher ({=5 cm}) {30} Plätzchen ausstechen und auf ein mit Backpapier belegtes Blech legen. Die Plätzchen im vorgeheizten Backofen auf mittlerer Schiene 12 Minuten backen, bis sie leicht goldbraun sind. Danach auf einem Kuchengitter komplett auskühlen lassen."
+      ]
+    },
+    {
+      "title": "Für die Dekoration",
+      "text": [
+        "Schokoglasur {+120 g} nach Packungsanweisung schmelzen. Abgekühlte Plätzchen zur Hälfte in die Schokolade tauchen und auf einem Gitter trocknen lassen. In einer Vorratsdose verpackt halten sich die Kekse rund 3 Wochen."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 1.33,
+    "unit": "cups"
+  },
+  "meta": [
+    "Prep Time: 15 mins",
+    "Author: Erika Kwee"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{85 g} semisweet chocolate",
+        "{42 g} unsalted butter",
+        "{3/4 tsp} vanilla",
+        "pinch kosher salt",
+        "{76 g} powdered sugar",
+        "{21 g} unsweetened cocoa powder, natural or Dutch-process",
+        "{85 g} Greek yogurt, cold"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Melt chocolate and butter",
+      "text": [
+        "In a large microwave-safe bowl, melt {1/2 cup} semisweet chocolate and {3 tbsp} unsalted butter together until the chocolate has just started to melt (about 30-60 seconds), then stir together until smooth. Whisk {3/4 tsp} vanilla and pinch kosher salt into the chocolate mixture."
+      ]
+    },
+    {
+      "title": "Add sugar and cocoa",
+      "text": [
+        "Sift {2/3 cup} powdered sugar and {2 tbsp} unsweetened cocoa powder, natural or Dutch-process over the melted chocolate mixture (I recommend this step to try to avoid lumps as much as possible, though they are a bit unavoidable). Whisk to mix together about 60% of the way."
+      ]
+    },
+    {
+      "title": "Whisk in yogurt",
+      "text": [
+        "Add {6 tbsp} Greek yogurt, cold and continue whisking until smooth. There may be a few lumps in the frosting, but they should start to smooth out the more you whisk (the final product may still have a few lumps). Use immediately (or save for later and rewhip before using)."
+      ]
+    }
+  ]
+}

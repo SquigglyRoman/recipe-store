@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Wartezeit zum Abkühlen der Sojaschnetzel: 3 Stunden",
+    "Fertig in: 50 Minuten"
+  ],
+  "ingredients": [
+    {
+      "title": "Sojaschnetzel",
+      "items": [
+        "{160 g} grobe Sojaschnetzel oder Sojawürfel",
+        "{45 g} Gemüsebrühe Pulver",
+        "{2.5 l} Wasser"
+      ]
+    },
+    {
+      "title": "Gemüse",
+      "items": [
+        "{2-4} Zwiebeln ca. {375-400 g}",
+        "{3-4} Möhren ca. {375-400 g}",
+        "{2-4} Zehen Knoblauch"
+      ]
+    },
+    {
+      "title": "Außerdem",
+      "items": [
+        "{75 g} Bratöl",
+        "{250 g} Langkornreis Parboiled",
+        "{50 g} Rosinen / Sultaninen oder Berberitzen",
+        "{550 g} Wasser"
+      ]
+    },
+    {
+      "title": "Gewürze",
+      "items": [
+        "{1-2} Lorbeerblätter",
+        "{30 g} Gemüsebrühe Pulver",
+        "{1.5 tbsp} Paprika edelsüß Pulver",
+        "{1 tsp} Paprika rosenscharf Pulver",
+        "{1/2 tsp} gemahlener Kreuzkümmel (Kumin)",
+        "Salz und Pfeffer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Sojaschnetzel kochen",
+      "text": [
+        "In einem großen Topf {2.5 l} Wasser mit {3 tbsp} Gemüsebrühe Pulver zum Kochen bringen.",
+        "{160 g} grobe Sojaschnetzel (oder Sojawürfel) zufügen.",
+        "12 bis 15 Minuten bei kleiner Hitze köcheln lassen.",
+        "Die gekochten Sojaschnetzel in einen Durchschlag (Seiher) oder in ein Sieb abgießen.",
+        "(Die Brühe weggießen. Sie schmeckt nach Soja.)",
+        "Die Sojaschnetzel ganz abkühlen lassen.",
+        "Einfach im Sieb stehen lassen und vollständig abkühlen lassen.",
+        "Dabei werden die Sojaschnetzel trockener und fester.",
+        "Das dauert ca. 2 bis 3 Stunden.",
+        "Du kannst die Sojaschnetzel auch einen Tag vorher vorbereiten.",
+        "Es ergibt ca. {500 g} gekochte, abgekühlte Sojaschnetzel."
+      ]
+    },
+    {
+      "title": "Gemüse vorbereiten",
+      "text": [
+        "{2-4} Zwiebeln schälen.",
+        "Halbieren und in feine halbe Ringe schneiden.",
+        "Du brauchst ca. {375-400 g} Zwiebelhalbringe.",
+        "{3-4} Möhren schälen.",
+        "(Du kannst sie auch ungeschält verwenden.)",
+        "Auf einer Reibe grob raspeln.",
+        "Du brauchst {375-400 g} Möhrenraspel.",
+        "{2-4} Zehen Knoblauch schälen und pressen."
+      ]
+    },
+    {
+      "title": "Anbraten",
+      "text": [
+        "In einem großen Topf oder einer sehr großen Pfanne {75 g} Bratöl erhitzen.",
+        "Zufügen:",
+        "Die gekochten, kalten Sojaschnetzel (ca. {500 g})",
+        "Die Zwiebel-Halbringe",
+        "20 Minuten anbraten.",
+        "Den gepressten Knoblauch zufügen.",
+        "1 Minute mit anbraten.",
+        "Dabei alles gut umrühren.",
+        "Die Möhrenraspel zufügen.",
+        "2 Minuten mit anbraten.",
+        "Dabei alles gut umrühren."
+      ]
+    },
+    {
+      "title": "Kochen",
+      "text": [
+        "Zufügen:",
+        "{250 g} Parboiled Langkornreis (trocken, ungekocht)",
+        "{550 g} Wasser (= {550 ml})",
+        "{2 tbsp} Gemüsebrühe Pulver (= {30 g})",
+        "{1-2} Lorbeerblätter",
+        "{50 g} Rosinen (oder Berberitzen)",
+        "{1.5 tbsp} Paprika edelsüß Pulver",
+        "{1 tsp} Paprika rosenscharf Pulver",
+        "{0.5 tsp} Kumin (Kreuzkümmel)",
+        "Mit Deckel zum Kochen bringen.",
+        "Dann bei kleiner Hitze mit Deckel 20 Minuten köcheln lassen.",
+        "Ab und zu umrühren.",
+        "Die Lorbeerblätter wieder raus nehmen.",
+        "Abschmecken mit Salz und Pfeffer."
+      ]
+    }
+  ]
+}

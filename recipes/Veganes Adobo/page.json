@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 3,
+    "unit": "servings"
+  },
+  "meta": [
+    "Prep Time: 5 mins",
+    "Cook Time: 35 mins",
+    "Total Time: 40 mins",
+    "Author: Kaitlin"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{30 ml} oil (can use vegetable oil or coconut oil; divided)",
+        "{1} large onion (halved and thinly sliced)",
+        "{4} cloves garlic (peeled and smashed)",
+        "{400 ml} coconut milk (make sure you're using a full-fat coconut milk, preferably a brand like Aroy-D)",
+        "{45 ml} cane vinegar",
+        "{30 ml} dark soy sauce (you can also start with half this amount and adjust to taste)",
+        "{2 tsp} light soy sauce",
+        "{12 g} sugar",
+        "{0.5 tsp} ground black pepper (or {1 tsp} whole black peppercorns; they're more traditional, but will have to be picked out)",
+        "{1} bay leaf",
+        "{2} dried red chili peppers",
+        "{225 g} chicken-style seitan (or other vegan protein substitute of choice: tofu, oyster mushrooms, etc.)",
+        "{2 tbsp} cilantro (chopped, optional)",
+        "steamed rice (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Sauté onion and garlic",
+      "text": [
+        "Heat a pan over medium-high heat. Add {1 tbsp} of oil, along with the onion {+1} and garlic {+4}. Saute until softened. The onions can crisp ever so slightly at the edges, but they shouldn’t take on too much color."
+      ]
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": [
+        "Add the coconut milk {+400 ml}, cane vinegar {+45 ml}, dark soy sauce {+30 ml}, light soy sauce {+2 tsp}, sugar {+12 g}, black pepper {+0.5 tsp}, bay leaf {+1}, and {2} dried red chili peppers. Turn the heat down to a low simmer, and cook for about 20 minutes."
+      ]
+    },
+    {
+      "title": "Brown the seitan",
+      "text": [
+        "Meanwhile, heat another tablespoon of oil in a skillet (nonstick works great). Break up the seitan {+225 g} or cut it into desired shapes, and add it to the pan. Brown it until it’s golden all over. Add it to the sauce, and cook for another 5 minutes."
+      ]
+    },
+    {
+      "title": "Serve",
+      "text": [
+        "Serve with steamed rice and chopped cilantro {+2 tbsp} on top, if using."
+      ]
+    }
+  ],
+  "notes": [
+    "Nutrition information is for adobo only; does not include rice."
+  ]
+}

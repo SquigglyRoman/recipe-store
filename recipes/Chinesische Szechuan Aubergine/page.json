@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "items": [
+        "{1} Aubergine",
+        "{2 tsp} gehackter Knoblauch",
+        "{2 tsp} Chilis",
+        "{2 tsp} helle Sojasauce",
+        "{0.5 tsp} dunkle Sojasauce",
+        "{1 tsp} Austernsauce",
+        "{1 tsp} Zucker",
+        "{1 tsp} Salz",
+        "Wasser",
+        "Stärke",
+        "Öl"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Aubergine salzen",
+      "text": [
+        "Aubergine klein schneiden. Salz {+1 tsp} hinzufügen und drei Minuten ziehen lassen."
+      ]
+    },
+    {
+      "title": "Sauce anrühren",
+      "text": [
+        "Sauce aus den restlichen Zutaten vermengen und mit Wasser verdünnen."
+      ]
+    },
+    {
+      "title": "Anbraten und einkochen",
+      "text": [
+        "Die Auberginen mit Wasser vom Salz abwaschen und mit Stärke in Öl kräftig anbraten. Sauce darüber geben und einkochen lassen."
+      ]
+    }
+  ]
+}

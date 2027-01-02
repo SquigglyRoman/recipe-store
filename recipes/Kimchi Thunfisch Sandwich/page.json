@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Prep: 5 min",
+    "Cook: 5 min",
+    "Miso Jen Kitchen"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "Sliced sourdough bread",
+        "shredded mozzarella cheese",
+        "{1 tbsp} butter",
+        "mayonnaise"
+      ]
+    },
+    {
+      "title": "Kimchi Tuna Salad",
+      "items": [
+        "{135 g} canned tuna, drained",
+        "{1/4 cup} kimchi, chopped",
+        "{2 tbsp} Kewpie Japanese Mayo",
+        "{1/4 tsp} sesame oil",
+        "{1} green onion, chopped",
+        "{1/2 tbsp} gochujang",
+        "salt",
+        "pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the tuna salad",
+      "text": [
+        "In a bowl, mix together the canned tuna {+135 g}, kimchi {+1/4 cup}, Japanese mayo {+2 tbsp} (you can also use normal mayo but I prefer Japanese mayo), sesame oil {+1/4 tsp}, gochujang {+1/2 tbsp} and green onions {+1}. Season to taste with salt and pepper."
+      ]
+    },
+    {
+      "title": "Spread the bread",
+      "text": [
+        "Slather mayo on one side of each bread slice."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "text": [
+        "Top the side without mayo with the tuna salad and some shredded mozzarella cheese. Top with another slice of bread, mayo side up."
+      ]
+    },
+    {
+      "title": "Toast",
+      "text": [
+        "In a pan over medium low heat, melt some butter {+1 tbsp}, cook each side of the tuna melt until slightly golden and the cheese has melted."
+      ]
+    },
+    {
+      "title": "Serve",
+      "text": [
+        "Enjoy immediately!"
+      ]
+    }
+  ]
+}

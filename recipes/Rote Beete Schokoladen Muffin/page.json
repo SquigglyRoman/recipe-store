@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 12,
+    "unit": "muffins"
+  },
+  "meta": [
+    "Submitted by Crafty Cookie",
+    "Baking time: 30 minutes"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{75 g} cocoa powder",
+        "{180 g} plain flour",
+        "{2 tsp} baking powder",
+        "{250 g} golden caster sugar",
+        "{250 g} peeled and diced cooked beetroot",
+        "{3} large beaten eggs",
+        "{200 ml} corn oil",
+        "{1 tsp} vanilla extract",
+        "icing sugar for dusting"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the tin",
+      "text": [
+        "Arrange paper muffin cases in a 12-hole mould muffin tin."
+      ]
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": [
+        "Sieve the cocoa powder {+75 g}, flour {+180 g} and baking powder {+2 tsp} into a large mixing bowl.",
+        "Add the sugar {+250 g}, mix in and set aside."
+      ]
+    },
+    {
+      "title": "Make the beetroot mixture",
+      "text": [
+        "Puree the beetroot {+250 g} in a food processor.",
+        "Add the eggs {+3}, a little at a time.",
+        "Add the vanilla {+1 tsp} and oil {+200 ml} and blend until smooth."
+      ]
+    },
+    {
+      "title": "Combine and fill",
+      "text": [
+        "Make a well in the centre of the dry ingredients.",
+        "Add the beetroot mixture and lightly mix.",
+        "Pour into the muffin cases."
+      ]
+    },
+    {
+      "title": "Bake and cool",
+      "text": [
+        "Bake at {=180 °C}/gas 5, for 30 minutes or until the top is firm when pressed with a finger.",
+        "Cool on a wire cooling rack."
+      ]
+    }
+  ],
+  "notes": [
+    "Dust with sieved icing sugar to serve.",
+    "Powdered drinking chocolate can be substituted for cocoa powder but the cakes will be much sweeter.",
+    "White caster sugar may be used instead of the golden variety.",
+    "Store in an air tight container.",
+    "These muffins can be successfully frozen for 1 month at -{=18 °C}."
+  ]
+}

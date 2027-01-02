@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 9,
+    "max": 12,
+    "unit": "Muffins"
+  },
+  "meta": [
+    "Arbeitszeit: ca. 15 Minuten",
+    "Koch-/Backzeit: ca. 20 Minuten",
+    "Gesamtzeit: ca. 35 Minuten",
+    "Schwierigkeitsgrad: simpel",
+    "Rezept von: Lea_mouse"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{280 g} Mehl",
+        "{125 g} Zucker",
+        "{1} Prise(n) Salz",
+        "{15 g} Weinsteinbackpulver",
+        "{1/2} Apfel, püriert (ca. {2 tbsp})",
+        "{100 ml} Öl",
+        "{150 ml} Mineralwasser",
+        "evtl. ca. {150-200 g} Früchte oder Schokolade oder Nüsse",
+        "evtl. Gewürz(e) (Zimtpulver, Vanille)",
+        "Papierförmchen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig rühren",
+      "text": [
+        "Alle trockenen Zutaten mischen. Das Apfelmus {+2 tbsp} unterrühren. Öl {+100 ml} und Wasser {+150 ml} mischen und schnell unterrühren. Jetzt nach Belieben noch ca. {150-200 g} Früchte (z. B. Heidelbeeren, Apfelstücke, ...) oder Schokoladenstücke, Nüsse, Gewürze (Zimt, Vanille, ...) etc. untermischen."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Den Teig in Muffinförmchen füllen. Je nach Menge der weiteren Zutaten reicht der Teig für {9-12} Muffins. Bei {=180 °C} (Umluft) ca. 20 - 25 min. backen."
+      ]
+    }
+  ],
+  "notes": [
+    "Locker werden die Muffins durch das Mineralwasser und das Backpulver und die Bindung kommt vom Apfelmus - das kann man also nicht weglassen (schmeckt man nicht wirklich raus)."
+  ]
+}

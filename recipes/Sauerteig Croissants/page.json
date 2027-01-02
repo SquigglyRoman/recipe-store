@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "language": "en",
+  "ingredients": [
+    {
+      "title": "Stiff levain ingredients",
+      "items": [
+        "{15 g} sourdough (very active)",
+        "{45 g} flour",
+        "{20 ml} water",
+        "{10 g} sugar"
+      ]
+    },
+    {
+      "title": "Dough Ingredients",
+      "items": [
+        "All stiff levain",
+        "{220 g} flour",
+        "{110 ml} water",
+        "{5 g} salt",
+        "{30 g} sugar",
+        "{25 g} butter",
+        "{130 g} butter (for lamination)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Day 1",
+      "text": [
+        "Midday feed your sourdough starter and make the stiff levain in the evening.",
+        "After 8-12 hours, when the stiff levain rises by 1.5 times, you can knead the main dough."
+      ]
+    },
+    {
+      "title": "Day 2",
+      "text": [
+        "Make your dough, after 3 to 6 hours (until doubled in size) put it in the fridge for overnight."
+      ]
+    },
+    {
+      "title": "Day 3",
+      "text": [
+        "Encase butter in dough, roll and fold, after one hour repeat the procedure. {130 g} of butter will be needed for lamination, after shaping the croissant, the final proofing time takes about 5-8 hours.",
+        "Bake for 20 minutes at {=190 °C} / {=375 °F} degrees."
+      ]
+    }
+  ]
+}

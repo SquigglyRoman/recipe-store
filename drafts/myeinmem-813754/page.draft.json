@@ -1,0 +1,905 @@
+{
+  "name": "Thailand Kochkurs - Sammlung",
+  "tags": [
+    "Vegan",
+    "Nudeln",
+    "Schnell",
+    "Pad Thai",
+    "Thai",
+    "Curry",
+    "Thailand",
+    "Glasnudeln",
+    "Sommerrollen",
+    "Frühlingsrollen",
+    "Kokosmilch"
+  ],
+  "categories": [
+    "lunch",
+    "dinner",
+    "dessert"
+  ],
+  "carbs": [
+    "Reis",
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Thailändisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "en",
+    "meta": [
+      "Zabb-E-Lee Thai Cooking School",
+      "Recipe Editor: Anne Pakawan Kunasri"
+    ],
+    "ingredients": [
+      {
+        "title": "How to cook sticky rice (Glutinous rice)",
+        "items": [
+          "sticky rice",
+          "water"
+        ]
+      },
+      {
+        "title": "How to cook jasmine rice (For 4 serves)",
+        "items": [
+          "{3 cup} jasmine rice",
+          "{5 cup} water (for cooking rice with pot)",
+          "water (for cooking rice with rice cooker)"
+        ]
+      },
+      {
+        "title": "Spring rolls",
+        "items": [
+          "{5} cloves garlic, finely chopped",
+          "{50 g} tofu, cut small cube",
+          "{100 g} minced chicken",
+          "{50 g} mushroom, thin sliced",
+          "{200 g} bean sprouts or cabbage, thin sliced",
+          "{50 g} garlic chives or spring onion, cut in {=1 in} length",
+          "{20 g} shredded carrot",
+          "{20 g} sliced red cabbage",
+          "{50 g} glass noodle, cut into {=1 in} length",
+          "{4 cup} cooking oil for deep frying",
+          "{10} sheet spring roll sheet",
+          "{1} beaten egg (Veg: wheat flour mix with water)"
+        ]
+      },
+      {
+        "title": "Spring rolls – Seasoning",
+        "items": [
+          "{2 tbsp} cooking oil",
+          "{1 tsp} sugar",
+          "{1 tbsp} fish sauce",
+          "{1 tbsp} light soy sauce",
+          "{2 tbsp} oyster sauce (Veg: mushroom sauce)"
+        ]
+      },
+      {
+        "title": "Spring rolls – Sweet chili sauce",
+        "items": [
+          "{1 tbsp} crushed red spur chili",
+          "{1 tbsp} garlic, finely chopped",
+          "{1 cup} water",
+          "{1 cup} sugar",
+          "{2 tbsp} vinegar",
+          "{1 tsp} salt"
+        ]
+      },
+      {
+        "title": "Thai fresh spring roll",
+        "items": [
+          "{5} pieces rice paper",
+          "{5} cloves garlic finely chopped",
+          "{2} shallots, finely chopped",
+          "{50 g} tofu, cut small cube",
+          "{200 g} minced chicken (Veg: tofu)",
+          "{100 g} mushroom, thin sliced",
+          "{2 tbsp} cooking oil",
+          "{1 tbsp} sweet pickled radish",
+          "fresh vegetable, lettuce, coriander, cucumber, carrot slice, mint, red cabbage, sweet basil",
+          "water",
+          "spicy sauce or sweet chili sauce (optional)"
+        ]
+      },
+      {
+        "title": "Thai fresh spring roll – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{2 tsp} light soy sauce",
+          "{1 tsp} fish sauce",
+          "{1 tbsp} oyster sauce (Veg: mushroom sauce)"
+        ]
+      },
+      {
+        "title": "Papaya Salad",
+        "items": [
+          "{3-5} fresh chilies",
+          "{3} cloves garlic",
+          "{1} yard long bean, cut into {=1 in} length",
+          "{2/4} tomato, cut in quarter",
+          "{100 g} papaya, shredded",
+          "{50 g} carrot, shredded",
+          "{1 tbsp} dried shrimp",
+          "{1 tbsp} roasted peanuts",
+          "fresh cabbage (optional)",
+          "sticky rice (optional)",
+          "grilled chicken (optional)"
+        ]
+      },
+      {
+        "title": "Papaya Salad – Seasoning",
+        "items": [
+          "{2 tsp} palm sugar",
+          "{1 tbsp} fish sauce (Veg: soy sauce)",
+          "{1 tbsp} lime juice"
+        ]
+      },
+      {
+        "title": "Fried noodles Thai style (Pad Thai)",
+        "items": [
+          "{3} cloves garlic, finely chopped",
+          "{1} shallot, finely chopped",
+          "{1 tsp} sweet pickled radish, chopped",
+          "{1 tbsp} dried shrimp",
+          "{50 g} chicken, cut in bite size pieces",
+          "{20 g} tofu, diced",
+          "{1} egg",
+          "{50 g} thin rice noodles, soaked for 10 minutes",
+          "{3 tbsp} water",
+          "{50 g} bean sprouts",
+          "{5} garlic chives cut into {=1 in} length",
+          "{20 g} carrot, shredded",
+          "{2 tbsp} cooking oil",
+          "chili powder (optional)",
+          "lime juice (optional)",
+          "grounded peanut (optional)"
+        ]
+      },
+      {
+        "title": "Pad Thai sauce",
+        "items": [
+          "{2 tbsp} tamarind paste",
+          "{1/2 tbsp} fish sauce",
+          "{2 tbsp} oyster sauce",
+          "{1/2 tbsp} palm sugar"
+        ]
+      },
+      {
+        "title": "Stir fried chicken with cashew nuts",
+        "items": [
+          "{50 g} chicken, cut in bite size pieces",
+          "{1} large red dried chilies cut in bite size pieces",
+          "{3} cloves garlic, finely chopped",
+          "{2 tbsp} roasted cashew nuts",
+          "{2/4} onion, cut in quarter and separate",
+          "{20 g} carrot, sliced",
+          "{20 g} baby corn, sliced",
+          "{20 g} bell pepper, cut in quarter",
+          "{2} spring onions cut into {=1 in} length",
+          "{2 tbsp} cooking oil (for cooking)",
+          "rice (optional)"
+        ]
+      },
+      {
+        "title": "Stir fried chicken with cashew nuts – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{1/2 tbsp} fish sauce",
+          "{1 tsp} Thai chili paste",
+          "{1/2 tbsp} light soy sauce",
+          "{1 tbsp} oyster sauce (Veg: mushroom sauce)"
+        ]
+      },
+      {
+        "title": "Fried rice with pineapple",
+        "items": [
+          "{5} cloves garlic, finely chopped",
+          "{150 g} chicken / prawn / pork",
+          "{1 tbsp} onion, diced",
+          "{1 tbsp} carrot, diced",
+          "{1 tbsp} bell pepper, diced",
+          "{1} egg",
+          "{100 g} cooked jasmine rice",
+          "{20 g} pineapple, cut into small cubes",
+          "{2} stalks spring onion, finely chopped",
+          "{20} roasted cashew nuts",
+          "{2 tbsp} cooking oil"
+        ]
+      },
+      {
+        "title": "Fried rice with pineapple – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{1/2 tsp} salt",
+          "{1/2 tbsp} soy sauce",
+          "{1/2 tsp} ground white pepper",
+          "{1/2 tsp} curry powder"
+        ]
+      },
+      {
+        "title": "Hot and sour seafood stir-fried",
+        "items": [
+          "{3} cloves garlic, finely chopped",
+          "{3-5} chilies, crushed or chopped",
+          "{1} stalk lemongrass, thin sliced in diagonally",
+          "{2} pieces galangal, thin sliced",
+          "{5} leaves kaffir lime leaf, torn in half",
+          "{50 g} straw mushroom cut in quarter",
+          "{100 g} seafood, boiled",
+          "{2} red spur chilies, thin sliced",
+          "{1 tbsp} sweet basil",
+          "{2/4} onion cut in quarter and separate",
+          "cooking oil"
+        ]
+      },
+      {
+        "title": "Hot and sour seafood stir-fried – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{2 tsp} Thai chili paste in oil",
+          "{1 tbsp} fish sauce (Veg: soy sauce)",
+          "{1 tbsp} lime juice"
+        ]
+      },
+      {
+        "title": "Hot and sour prawn creamy soup",
+        "items": [
+          "{2 cup} water or chicken stock",
+          "{2} stalks lemongrass, sliced {=1 in} in diagonally",
+          "{5} pieces fresh galangal, thin sliced",
+          "{5} leaves kaffir lime leaf, torn in half",
+          "{2} shallot, break",
+          "{5-10} fresh chili, crushed",
+          "{100 g} fresh prawn, seafood",
+          "{20 g} straw mushroom cut in quarter",
+          "{2/4} onion, cut in quarter",
+          "{2/4} tomato, cut in quarter",
+          "{2 tbsp} coriander, spring onion, cut in {=1 in} length",
+          "{1 tbsp} saw leaf coriander"
+        ]
+      },
+      {
+        "title": "Hot and sour prawn creamy soup – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{1 tbsp} fish sauce (Veg: soy sauce)",
+          "{1 tbsp} lime juice",
+          "{1-2 tsp} Thai chili paste in oil",
+          "{1/2 cup} evaporated milk, or coconut milk"
+        ]
+      },
+      {
+        "title": "Chicken in coconut milk soup",
+        "items": [
+          "{2 cup} coconut milk",
+          "{2} stalks lemongrass, sliced {=1 in} in diagonally",
+          "{5} pieces fresh young galangal, thin sliced",
+          "{5} leaves kaffir lime leaf, torn in half",
+          "{2} shallot, break",
+          "{5-10} chilies break",
+          "{100 g} chicken breast cut in bite size pieces",
+          "{20 g} straw mushroom cut in quarter",
+          "{2/4} onion, cut in quarter",
+          "{2/4} tomato, cut in quarter",
+          "{2 tbsp} coriander, spring onion, cut {=1 in} length"
+        ]
+      },
+      {
+        "title": "Chicken in coconut milk soup – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{1 tbsp} fish sauce",
+          "{1 tbsp} lime juice"
+        ]
+      },
+      {
+        "title": "Tom Zabb (Local Spicy Soup)",
+        "items": [
+          "{2 cup} water or chicken stock",
+          "{2} stalks lemongrass, sliced {=1 in} in diagonally",
+          "{5} pieces fresh galangal, thin sliced",
+          "{5} leaves kaffir lime leaf, torn in half",
+          "{2} shallot, break",
+          "{5-10} fresh chili, crushed",
+          "{100 g} chicken, beef, pork",
+          "{20 g} mushroom",
+          "{2/4} onions, cut in quarter",
+          "{2/4} tomato, cut in quarter",
+          "{1 tbsp} coriander, spring onion cut in {=1 in} length",
+          "{1 tbsp} saw leaf coriander",
+          "{1 tbsp} hot basil leaf"
+        ]
+      },
+      {
+        "title": "Tom Zabb – Seasoning",
+        "items": [
+          "{1 tsp} sugar",
+          "{2 tbsp} fish sauce",
+          "{1 1/2 tbsp} lime juice",
+          "{1 tsp} chili powder / fried chili"
+        ]
+      },
+      {
+        "title": "Stuffed cabbage clear soup",
+        "items": [
+          "{50 g} minced chicken",
+          "{50 g} glass noodles, cut in small piece",
+          "{20 g} carrot, thin sliced",
+          "{2} cloves garlic, finely chopped",
+          "{20 g} mushroom",
+          "{2 cup} water or chicken stock",
+          "coriander (optional)"
+        ]
+      },
+      {
+        "title": "Stuffed cabbage clear soup – Seasoning",
+        "items": [
+          "{1/2 tsp} ground pepper",
+          "{2 tsp} sugar",
+          "{1 tbsp} light soy sauce",
+          "{1 tsp} salt",
+          "{1 tsp} fish sauce",
+          "{4 tsp} oyster sauce",
+          "{10} pieces boiled cabbage",
+          "{10} pieces boiled spring onion"
+        ]
+      },
+      {
+        "title": "Deep fried fish topped with sweet and sour sauce",
+        "items": [
+          "{1 cup} cooking oil",
+          "{3 tbsp} hot basil leaves",
+          "{300 g} sea bass fish, cut in bite size",
+          "{5} red chili, finely chopped",
+          "{2} shallot, finely chopped",
+          "{5} cloves garlic, chopped",
+          "{100 g} pineapple, cut into small cubes",
+          "{1 tbsp} red bell pepper cut into small cubes",
+          "{1 tbsp} yellow bell pepper cut into small cubes",
+          "{1 cup} rice flour"
+        ]
+      },
+      {
+        "title": "Deep fried fish – Seasoning",
+        "items": [
+          "{2 tbsp} tamarind paste",
+          "{2 tbsp} fish sauce (veg. soy sauce)",
+          "{1 tbsp} palm sugar",
+          "{2 tbsp} water"
+        ]
+      },
+      {
+        "title": "Baked prawns with vermicelli",
+        "items": [
+          "{5} cloves garlic, crushed",
+          "{5} pieces ginger, sliced",
+          "{2} pieces coriander roots, crushed",
+          "{1 tsp} black pepper, crushed",
+          "{2 tbsp} cooking oil",
+          "{150 g} glass noodles: soaked in water 20 mins, cut into big pieces",
+          "{200 g} prawn / chicken / mushroom",
+          "celery, spring onion, coriander cut into {=1 in} length"
+        ]
+      },
+      {
+        "title": "Baked prawns with vermicelli – Seasoning",
+        "items": [
+          "{1 1/2 tbsp} soy sauce",
+          "{2 tbsp} oyster sauce (veg. mushroom sauce)",
+          "{1 tsp} black sweet soy sauce",
+          "{1 tsp} sesame oil",
+          "{100 ml} broth, water"
+        ]
+      },
+      {
+        "title": "Green curry paste",
+        "items": [
+          "{10} fresh green chilies, finely chopped",
+          "{1/2 tsp} salt",
+          "{1 tbsp} galangal, finely chopped",
+          "{1 tbsp} lemongrass, finely chopped",
+          "{5} cloves garlic, finely chopped",
+          "{3} shallot, sliced",
+          "{1 tsp} kaffir lime rind, finely sliced",
+          "{1 tbsp} coriander roots, chopped",
+          "{1 tsp} fresh turmeric or turmeric powder",
+          "{1 tsp} shrimp paste",
+          "{1 tsp} black pepper",
+          "{1 tsp} roasted coriander seeds",
+          "{1/2 tsp} roasted cumin",
+          "{1 tsp} lesser ginger"
+        ]
+      },
+      {
+        "title": "Red curry paste",
+        "items": [
+          "{5} large dried chilies, seeded and boiled 5 minutes",
+          "{1/2 tsp} salt",
+          "{1 tbsp} galangal, finely chopped",
+          "{1 tbsp} lemongrass, finely chopped",
+          "{5} cloves garlic, finely chopped",
+          "{3} shallot, sliced",
+          "{1 tsp} kaffir lime rind, finely sliced",
+          "{1 tbsp} coriander roots, chopped",
+          "{1 tsp} lesser ginger (Thai ginseng)",
+          "{1 tsp} fresh turmeric or turmeric powder",
+          "{1 tsp} shrimp paste",
+          "{1 tsp} black pepper",
+          "{1 tsp} roasted coriander seeds",
+          "{1/2 tsp} roasted cumin"
+        ]
+      },
+      {
+        "title": "Massamun curry paste",
+        "items": [
+          "{5-10} dried red spur chilies, seeded and boiled",
+          "{5} shallot, sliced",
+          "{5} cloves garlic",
+          "{1/2 tsp} salt",
+          "{1 tsp} shrimp paste",
+          "{1 tsp} lemongrass, finely chopped",
+          "{1 tsp} galangal, finely chopped",
+          "{1 tsp} roasted coriander seeds",
+          "{1 tsp} roasted cumin",
+          "{1/2 tsp} roasted cloves",
+          "{1} white pepper",
+          "{2 tbsp} cooking oil"
+        ]
+      },
+      {
+        "title": "Phanaeng curry paste",
+        "items": [
+          "{5} large dried red spur chilies, boiled 5 minutes",
+          "{1 tbsp} galangal, finely chopped",
+          "{1 tbsp} lemongrass, finely chopped",
+          "{1 tsp} kaffir lime rind, finely chopped",
+          "{1 tsp} coriander root, finely chopped",
+          "{1/2 tsp} turmeric",
+          "{1 tsp} white pepper",
+          "{1 tbsp} shallot, finely chopped",
+          "{1 tbsp} garlic, finely chopped",
+          "{1 tsp} roasted coriander seed",
+          "{1 tbsp} roasted ground peanut",
+          "{1 tsp} salt",
+          "{1 tsp} shrimp paste"
+        ]
+      },
+      {
+        "title": "Khaw soi curry paste",
+        "items": [
+          "{5} large red spur chilies seeded and boil 5 minutes",
+          "{1 tsp} salt",
+          "{1 tsp} shrimp paste",
+          "{5} shallots, sliced",
+          "{10} cloves garlic, finely chopped",
+          "{1 tbsp} lemongrass, finely chopped",
+          "{1 tbsp} galangal, finely chopped",
+          "{1 tsp} ginger, finely chopped",
+          "{1 tsp} kaffir lime rind, finely sliced",
+          "{1 tsp} curry powder",
+          "{1 tsp} roasted coriander seeds"
+        ]
+      },
+      {
+        "title": "Green curry",
+        "items": [
+          "{1 tbsp} green curry paste",
+          "{100 g} chicken, cut in bite-size pieces",
+          "{1/2 cup} coconut cream",
+          "{1 cup} coconut milk",
+          "{50 g} eggplant, cut in quartered",
+          "{2 tbsp} sweet basil",
+          "{3} leaves kaffir lime leaf, torn in half",
+          "{1 tbsp} pea eggplant",
+          "{2} red spur chili, sliced in diagonally",
+          "rice or fermented rice noodles (optional)"
+        ]
+      },
+      {
+        "title": "Green curry – Seasoning",
+        "items": [
+          "{2 tsp} palm sugar",
+          "{1-2 tbsp} fish sauce"
+        ]
+      },
+      {
+        "title": "Steamed red curry with seafood in coconut",
+        "items": [
+          "{1 tbsp} red curry paste",
+          "{100 g} boiled seafood",
+          "{1} egg",
+          "{1/2 cup} coconut cream",
+          "{1/2 cup} soft coconut meat (Thin Sliced)",
+          "{1/2 tsp} kaffir lime leaf (Thin Sliced)",
+          "{2 tbsp} cooking oil",
+          "coconut, for serving (optional)"
+        ]
+      },
+      {
+        "title": "Steamed red curry – Seasoning",
+        "items": [
+          "{1 tsp} palm sugar",
+          "{1 tsp} fish sauce (veg: soy sauce)"
+        ]
+      },
+      {
+        "title": "Massamun curry",
+        "items": [
+          "{1 tbsp} massamun curry paste",
+          "{1/2 cup} coconut cream",
+          "{1 cup} coconut milk",
+          "{100 g} chicken, cut in bite size pieces (Or Beef)",
+          "{100 g} potato, boiled and cut bite size pieces",
+          "{2/4} onion cut in quarter",
+          "{30 g} carrot cut in quarter",
+          "{5} roasted cardamom pods",
+          "{1} roasted cinnamon stick",
+          "{3} roasted star anise",
+          "{2 tbsp} roasted peanut / cashew nuts"
+        ]
+      },
+      {
+        "title": "Massamun curry – Seasoning",
+        "items": [
+          "{2 tsp} palm sugar",
+          "{1-2 tbsp} fish sauce (Veg: soy sauce)",
+          "{1 tbsp} tamarind paste"
+        ]
+      },
+      {
+        "title": "Chiang mai curry with egg noodles (Khow soi)",
+        "items": [
+          "{1/2 cup} coconut cream",
+          "{2 cup} coconut milk",
+          "{1 tbsp} khow-soi curry paste",
+          "{100 g} chicken (Veg: tofu)",
+          "{100 g} boiled egg noodles",
+          "{50 g} deep-fried egg noodles",
+          "{2} shallots, slice",
+          "{2 tbsp} pickled cabbage",
+          "{1 tbsp} coriander and spring onion, chopped",
+          "{1 cup} cooking oil",
+          "{1 cup} water",
+          "lime (optional)"
+        ]
+      },
+      {
+        "title": "Khow soi – Seasoning",
+        "items": [
+          "{2 tsp} sugar",
+          "{1 tbsp} fish sauce (Veg: soy sauce)"
+        ]
+      },
+      {
+        "title": "Panaeng with Chicken",
+        "items": [
+          "{1 tbsp} panaeng paste",
+          "{1 cup} coconut milk",
+          "{100 g} chicken, sliced",
+          "{1 tbsp} kaffir lime leaves, thin sliced",
+          "{1 tsp} red spur chili, thin sliced",
+          "{2 tbsp} cooking oil"
+        ]
+      },
+      {
+        "title": "Panaeng with Chicken – Seasoning",
+        "items": [
+          "{1 tsp} palm sugar",
+          "{2 tsp} fish sauce"
+        ]
+      },
+      {
+        "title": "Sticky rice with mango (Sweet sticky rice)",
+        "items": [
+          "{500 g} cooked sticky rice",
+          "{1 cup} coconut cream",
+          "{2 tbsp} palm sugar",
+          "{3} leaves pandan leaves"
+        ]
+      },
+      {
+        "title": "Sticky rice with mango (Salted coconut cream)",
+        "items": [
+          "{1/2 cup} coconut cream",
+          "{1 tsp} salt",
+          "{1 tsp} rice flour",
+          "{2} leaves pandan leaves"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "How to cook sticky rice (Glutinous rice)",
+        "text": [
+          "Soak sticky rice with room temperature water for about 4-5 hours. Then wash and drain for 3 times after that wrap it with sheet cloth and put in steamer or bamboo basket. In the pot pour water for steaming about {=3 in} and steam sticky rice for 15 minutes. When rice is soft and change to creamy color, it is done. After that remove it from a pot and stir it for a moment to make it cooler and then put it in a bowl or individual bamboo basket."
+        ]
+      },
+      {
+        "title": "How to cook jasmine rice – Cooking rice with pot",
+        "text": [
+          "Wash {3 cup} of rice before cooking for 2 times and then put rice in pot. Add water for {5 cup} then boil rice over medium heat about 15 minutes. Until rice is cooked then use lid cover a pot. Drain water and leave rice over low heat for 5 minutes."
+        ]
+      },
+      {
+        "title": "How to cook jasmine rice – Cooking rice with rice cooker",
+        "text": [
+          "Wash {3 cup} of rice before cooking for 2 times then put rice in a rice cooker and then add water for about {=1 in} above the rice. Turn on the switch until it switches off automatically by itself about 20 minutes."
+        ]
+      },
+      {
+        "title": "Spring rolls – Preparations (for sweet chili sauce)",
+        "text": [
+          "Mix water {+1 cup}, sugar {+1 cup}, vinegar {+2 tbsp}, salt {+1 tsp} together in a pot, simmer over medium heat until the sauce thickens.",
+          "Add garlic {+1 tbsp} and red spur chili {+1 tbsp} and boil for 3 minutes turn off the heat and allow to cold."
+        ]
+      },
+      {
+        "title": "Spring rolls – Preparations (filling of spring rolls)",
+        "text": [
+          "Heat the oil {+2 tbsp} into the wok over medium heat and fry garlic {+5} cloves, chicken {+100 g}, mushroom {+50 g} and tofu {+50 g} until cooked.",
+          "Add sugar {+1 tsp}, fish sauce {+1 tbsp}, light soy sauce {+1 tbsp}, and oyster sauce {+2 tbsp} and mix together.",
+          "Put bean sprouts or cabbage {+200 g}, garlic chives {+50 g}, carrots {+20 g}, and glass noodle {+50 g}. Stir until all ingredients are cooked then remove and allow to cold."
+        ]
+      },
+      {
+        "title": "How to roll spring rolls",
+        "text": [
+          "Place the spring rolls sheet in front of you, with one corner at the bottom.",
+          "Add filling in the bottom part of the wrapper in a thin log shape, leave the bottom few centimeters clear.",
+          "Lift the wrapper over filling and tuck it in under the filling and roll tightly until middle of wrapper.",
+          "Fold over the left side and the right side and brush with beaten egg along top part and fold a little in both side and rolling up until finish.",
+          "Deep fry in plenty of oil {+4 cup} over medium heat until crispy and golden brown and serve hot with sweet chili sauce."
+        ]
+      },
+      {
+        "title": "Thai fresh spring roll",
+        "text": [
+          "Heat the cooking oil {+2 tbsp} in wok then add garlic {+5} cloves, shallot {+2}, sweet pickled radish {+1 tbsp}, chicken {+200 g}, tofu {+50 g} stir until chicken cooked.",
+          "Season with sugar {+1 tsp}, light soy sauce {+2 tsp}, fish sauce {+1 tsp}, and oyster sauce {+1 tbsp} and mix well together.",
+          "Dip rice paper {+5} into water and drain then place rice paper on tray add vegetables and add filling on vegetables and wrap it tight together and cut into bite size serve with spicy sauce or sweet chili sauce."
+        ]
+      },
+      {
+        "title": "Papaya Salad",
+        "text": [
+          "Put garlic {+3} cloves and chilies {+3-5} into mortar and pound well then add long bean {+1} and palm sugar {+2 tsp}, fish sauce {+1 tbsp}, lime juice {+1 tbsp} and dried shrimp {+1 tbsp} and mix together until palm sugar dissolved.",
+          "Add tomato {+2/4}, shredded papaya {+100 g} and carrots {+50 g} beating until all ingredients mix well.",
+          "Arrange on a serving dish top with roasted peanuts {+1 tbsp} and fresh cabbage sticky rice and grilled chicken."
+        ]
+      },
+      {
+        "title": "Fried noodles Thai style (Pad Thai)",
+        "text": [
+          "Mix all sauce well in mixing bowl: tamarind paste {+2 tbsp}, fish sauce {+1/2 tbsp}, oyster sauce {+2 tbsp}, palm sugar {+1/2 tbsp}.",
+          "Heat the oil {+2 tbsp} in a wok on medium heat then add garlic {+3} cloves, shallots {+1}, and sweet radish {+1 tsp} and fry until fragrant.",
+          "Add chicken {+50 g}, tofu {+20 g}, dried shrimp {+1 tbsp} and stir until chicken is cooked. Add thin rice noodles {+50 g} and water {+3 tbsp}, stir until noodles tender and add Pad-Thai sauce and mix well together.",
+          "Push noodles on a side wok break the egg {+1} in when the egg is cooked mix noodles and egg together then add bean sprout, garlic chives, carrot {+20 g} then mix again.",
+          "Turn off the heat and serve with fresh bean sprout, chives, and you can add chili powder, lime juice, grounded peanut season to taste."
+        ]
+      },
+      {
+        "title": "Stir fried chicken with cashew nuts",
+        "text": [
+          "Add {2 tbsp} cooking oil in wok on medium heat then add garlic {+3} cloves, large red dried chili {+1} and chicken {+50 g} fry until fragrant and chicken is cooked.",
+          "Add onion {+2/4}, carrot {+20 g}, baby corn {+20 g}, bell pepper {+20 g} and season with sugar {+1 tsp}, fish sauce {+1/2 tbsp}, soy sauce {+1/2 tbsp}, oyster sauce {+1 tbsp}, Thai chili paste {+1 tsp}.",
+          "Stir until all ingredients are cooked then add spring onion {+2}, roasted cashew nuts {+2 tbsp} then turn off the heat and serve with rice."
+        ]
+      },
+      {
+        "title": "Fried rice with pineapple",
+        "text": [
+          "Heat cooking oil {+2 tbsp} in wok on medium heat, add garlic {+5} cloves and onion {+1 tbsp} fried until fragrant then add chicken or prawn {+150 g} fried until is cooked.",
+          "Break the egg {+1} in and beat it until cook for 80% then add cooked jasmine rice {+100 g} and all seasoning then add vegetable.",
+          "Add pineapple {+20 g}, spring onion {+2} stalks, roasted cashew nuts {+20} and mix well then turn heat off."
+        ]
+      },
+      {
+        "title": "Hot and sour seafood stir-fried",
+        "text": [
+          "Heat the oil in wok on medium heat then add garlic {+3} cloves, chilies {+3-5}, lemongrass {+1} stalk, galangal {+2} pieces, and kaffir lime leaves {+5} stir until fragrant.",
+          "Add seafood {+100 g} and vegetables season with sugar {+1 tsp}, Thai chili paste in oil {+2 tsp}, fish sauce {+1 tbsp} and lime juice {+1 tbsp} and mix well together until it cooked then turn heat off."
+        ]
+      },
+      {
+        "title": "Hot and sour prawn creamy soup",
+        "text": [
+          "Boil water {+2 cup} in pot over high heat, then add lemongrass {+2} stalks, galangal {+5} pieces, shallot {+2} and boil for 5 minutes.",
+          "Add onion {+2/4}, tomatoes {+2/4}, mushroom {+20 g} and season with sugar {+1 tsp}, fish sauce {+1 tbsp}, chili paste in oil {+1-2 tsp} and mix together.",
+          "When it boiling add fresh prawn {+100 g}, evaporated milk {+1/2 cup}, chilies {+5-10}, lime juice {+1 tbsp}, and kaffir lime leaves {+5} then boil for few second until prawn is cooked.",
+          "Pour into a bowl and garnish with coriander, spring onion {+2 tbsp} and saw leaf coriander {+1 tbsp}."
+        ]
+      },
+      {
+        "title": "Chicken in coconut milk soup",
+        "text": [
+          "Boil coconut milk {+2 cup} in a pot over medium heat then add lemongrass {+2} stalks, galangal {+5} pieces, shallot {+2} and boil for 5 minutes.",
+          "When it boiling add chicken {+100 g} and cook until chicken done then add onion {+2/4}, tomatoes {+2/4}, straw mushroom {+20 g} and season with sugar {+1 tsp}, fish sauce {+1 tbsp} and mix together.",
+          "Then add lime juice {+1 tbsp}, chilies {+5-10}, kaffir lime leaves {+5}, coriander, spring onion {+2 tbsp} and turn heat off."
+        ]
+      },
+      {
+        "title": "Tom Zabb (Local Spicy Soup)",
+        "text": [
+          "Boil water {+2 cup} in pot over high heat, then add lemongrass {+2} stalks, galangal {+5} pieces, chilies {+5-10}, kaffir lime leaves {+5}, shallot {+2} and boil for 5 minutes.",
+          "Add chicken or pork or beef {+100 g} then leave it cook for 2 minutes then add tomatoes {+2/4}, mushroom {+20 g}, onion {+2/4}.",
+          "Season with sugar {+1 tsp}, fish sauce {+2 tbsp}, chili powder {+1 tsp} and mix well together.",
+          "After vegetables and meat all cook add hot basil leaves {+1 tbsp}, coriander and lime juice {+1 1/2 tbsp} then turn heat off."
+        ]
+      },
+      {
+        "title": "Stuffed cabbage clear soup",
+        "text": [
+          "Mix minced chicken {+50 g}, glass noodles {+50 g}, pepper {+1/2 tsp}, {1 tsp} sugar, {1 tsp} light soy sauce, {1 tsp} fish sauce, {2 tsp} oyster sauce and mix well together.",
+          "Fill the ingredient into boiled cabbage {+10} pieces and tied with boil spring onion {+10} pieces.",
+          "Boil {2 cup} of water in a pot over medium heat then season with {1 tsp} sugar, {2 tsp} light soy sauce, {1 tsp} salt and {2 tsp} oyster sauce, then put carrot {+20 g}, mushroom {+20 g}, and cabbage boil for 5 minutes.",
+          "Pour into a bowl and topping with coriander and spring onion."
+        ]
+      },
+      {
+        "title": "Deep fried fish topped with sweet and sour sauce",
+        "text": [
+          "Heat cooking oil on medium heat then mix sea bass fish {+300 g} with rice flour {+1 cup} and deep fried into hot oil until crispy and take it out put in plate.",
+          "Deep fried hot basil leaves {+3 tbsp} into medium heat until crispy and set a side.",
+          "Put {2 tbsp} cooking oil in wok on medium heat then add garlic {+5} cloves, red chilies {+5}, shallot {+2} and fried until fragrant.",
+          "Add bell pepper, pineapple {+100 g} and season with fish sauce {+2 tbsp}, tamarind paste {+2 tbsp}, water {+2 tbsp}, palm sugar {+1 tbsp} and continuously stir until sauce it's thicken then turn heat off.",
+          "Pour sweet and sour sauce on top with deep fried sea bass fish and topped with crispy hot basil leaves."
+        ]
+      },
+      {
+        "title": "Baked prawns with vermicelli",
+        "text": [
+          "Mix all seasoning together, put glass noodles {+150 g} and prawn {+200 g} then mix well again.",
+          "In the pot, put cooking oil {+2 tbsp} on medium heat then add garlic {+5} cloves, coriander roots {+2} pieces, ginger {+5} pieces, black pepper {+1 tsp} and fried until fragrant.",
+          "Add glass noodle, prawn or chicken or mushroom and all the seasoning sauce.",
+          "Leave it cook on medium heat for 3-5 mins then add celery cover for another 1 minute."
+        ]
+      },
+      {
+        "title": "Green curry paste",
+        "text": [
+          "Combine coriander seeds {+1 tsp}, cumin {+1/2 tsp}, black pepper {+1 tsp} in a mortar, pound well.",
+          "Add chilies {+10} and salt {+1/2 tsp} together and pound well, then add remaining ingredients except shrimp paste and pound again.",
+          "After everything smooth add shrimp paste {+1 tsp}, continue pound until smooth and fine."
+        ]
+      },
+      {
+        "title": "Red curry paste",
+        "text": [
+          "Combine coriander seeds {+1 tsp}, cumin {+1/2 tsp}, black pepper {+1 tsp} in a mortar, pound well.",
+          "Add boiled chilies {+5} and salt {+1/2 tsp} together and pound well, then add remaining ingredients except shrimp paste and pound again.",
+          "After everything smooth add shrimp paste {+1 tsp}, continue pound until smooth and fine."
+        ]
+      },
+      {
+        "title": "Massamun curry paste",
+        "text": [
+          "Put cumin {+1 tsp}, coriander seed {+1 tsp}, white pepper {+1} and cloves {+1/2 tsp} in mortar and pound well, then add lemongrass {+1 tsp}, galangal {+1 tsp}, chili {+5-10} and salt {+1/2 tsp} together.",
+          "When it almost smooth add garlic {+5} cloves and shallots {+5} and shrimp paste {+1 tsp} and pound well until it smooth and fine.",
+          "Fry massamun paste with {2 tbsp} cooking oil together until fragrant and let it cool."
+        ]
+      },
+      {
+        "title": "Phanaeng curry paste",
+        "text": [
+          "Put chilies {+5}, salt {+1 tsp}, coriander seed {+1 tsp}, white pepper {+1 tsp} and pound well.",
+          "Add galangal {+1 tbsp}, lemongrass {+1 tbsp}, kaffir lime rind {+1 tsp}, coriander root {+1 tsp}, turmeric {+1/2 tsp}, garlic {+1 tbsp}, and shallot {+1 tbsp} and continue pounding.",
+          "Add shrimp paste {+1 tsp} and peanut {+1 tbsp} and pound well until smooth and fine."
+        ]
+      },
+      {
+        "title": "Khaw soi curry paste",
+        "text": [
+          "Put chilies {+5}, salt {+1 tsp}, coriander seeds {+1 tsp} into mortar and pound together.",
+          "Add lemongrass {+1 tbsp}, galangal {+1 tbsp}, ginger {+1 tsp}, shallot {+5} and garlic {+10} cloves and pounding until smooth."
+        ]
+      },
+      {
+        "title": "Green curry",
+        "text": [
+          "Stir green curry paste {+1 tbsp} with coconut cream {+1/2 cup} over medium heat until fragrant and the oil surfaces then add chicken {+100 g} stir until chicken done.",
+          "Gradually add {1 cup} coconut milk, add eggplant {+50 g} season with fish sauce {+1-2 tbsp} and palm sugar {+2 tsp} when the eggplant are cook add sweet basil {+2 tbsp}, kaffir lime leaves {+3}, red spur chilies {+2} and pea eggplant {+1 tbsp} then turn heat off."
+        ]
+      },
+      {
+        "title": "Steamed red curry with seafood in coconut",
+        "text": [
+          "Heat {2 tbsp} cooking oil in wok add red curry paste {+1 tbsp} and fried until fragrant then add coconut cream.",
+          "Add boil seafood {+100 g} and season with palm sugar {+1 tsp}, fish sauce {+1 tsp} then add young coconut meat {+1/2 cup}.",
+          "break egg {+1} in and mixing very well then add sweet basil, kaffir lime leaves {+1/2 tsp}, red spur chili sliced then turn heat off.",
+          "serve it on coconut and topped with coconut cream, kaffir lime leaves and red chili sliced."
+        ]
+      },
+      {
+        "title": "Massamun curry",
+        "text": [
+          "Heat coconut cream {+1/2 cup} in the wok add massamun curry paste {+1 tbsp} stir until fragrant.",
+          "Add chicken {+100 g} continue stir until chicken done. Gradually add coconut milk {+1 cup}.",
+          "Season to taste with palm sugar {+2 tsp}, fish sauce {+1-2 tbsp}, tamarind paste {+1 tbsp} then add roasted cinnamon {+1} stick, roasted cardamom pods {+5}, roasted star anise {+3} and roasted peanut {+2 tbsp} stew for 20 minutes on medium heat."
+        ]
+      },
+      {
+        "title": "Chiang mai curry with egg noodles (Khow soi)",
+        "text": [
+          "Heat {1 cup} of cooking oil in wok on medium heat then add fresh egg noodle {+50 g} and mix with oil for 10 seconds and take out.",
+          "Boil {1 cup} of water on high heat and boil egg noodles {+100 g} for 3-5 mins until soft and bring to cold water, drain and put into bowl.",
+          "Heat the coconut cream {+1/2 cup} in wok over low heat then add khow-soi paste {+1 tbsp} and stir continuously until fragrant then add chicken {+100 g} and keep stir until chicken done.",
+          "Gradually add coconut milk {+2 cup} then turn heat up to medium heat and season to taste with sugar {+2 tsp} and fish sauce {+1 tbsp} and mix well together.",
+          "After chicken is tender turn heat off.",
+          "Put boiled egg noodles into bowl then pour curry onto noodles top with deep fried egg noodles and garnish with coriander and spring onion {+1 tbsp} serve with shallot sliced {+2}, pickled cabbage {+2 tbsp} and lime."
+        ]
+      },
+      {
+        "title": "Panaeng with Chicken",
+        "text": [
+          "Heat {2 tbsp} cooking oil in wok over low heat then add panaeng paste {+1 tbsp} stir until fragrant.",
+          "Add chicken {+100 g} and gradually add remaining coconut milk {+1 cup} then season with palm sugar {+1 tsp}, fish sauce {+2 tsp} and stir together until chicken cooked.",
+          "Put kaffir lime leaves {+1 tbsp} and red spur chilies sliced {+1 tsp} then turn heat off."
+        ]
+      },
+      {
+        "title": "Sticky rice with mango – Preparations (Sweet sticky rice)",
+        "text": [
+          "Add {1 cup} of coconut cream, palm sugar {+2 tbsp}, pandan leaves {+3} on medium heat and stir until sugar dissolved.",
+          "Add cooked sticky rice {+500 g} in coconut cream and stir continuously until sticky rice absorb then turn heat off and move to a bowl cover the lid for 10 minutes before serving."
+        ]
+      },
+      {
+        "title": "Sticky rice with mango – Preparations (Salted coconut cream)",
+        "text": [
+          "Add {1/2 cup} of coconut cream, rice flour {+1 tsp}, salt {+1 tsp}, pandan leaves {+2} and mix well until all flour dissolved.",
+          "Turn medium heat and keep stirring until coconut thicken and turn heat off."
+        ]
+      }
+    ],
+    "notes": [
+      "Papaya Salad: You can use cucumber or fruits such as apple, pineapple, grapes, guava for substitute.",
+      "Green curry paste: If you would like to make green curry paste more green in color just add chili leaf or sweet basil or coriander leaf in your paste and pound together until everything smooth.",
+      "Red curry paste: If you like spicy should add medium dried chilies in your paste and pound together until everything smooth.",
+      "Green curry: You can eat green curry with rice or fermented rice noodles. Moreover you can make fried rice green curry or eat together with spaghetti.",
+      "Massamun curry: You can make massamun curry with beef or any kind of meat.",
+      "Khow soi: If you like spicy you can top with chili in oil by put chili powder into hot oil and mix together.",
+      "Sticky rice with mango: You can use fresh milk instead of coconut cream and you can use another fruit such as banana, lychee or jackfruit are substitute with mango.",
+      "Natural coloring: Green = Pandan leaf (blending pandan leaves with water and drain)",
+      "Natural coloring: Violet = Butterfly pea flower (boil flower with water for 5 minute and drain)",
+      "Natural coloring: Orange = Carrot juice",
+      "Natural coloring: Pink = Beetroot juice"
+    ]
+  },
+  "flags": [
+    {
+      "message": "Thai fresh spring roll: the mushrooms are listed but no step uses them (probably fried with the filling in step 1).",
+      "quote": "{100 g} mushroom, thin sliced"
+    },
+    {
+      "message": "Stuffed cabbage clear soup: the garlic is listed but no step uses it (probably part of the filling).",
+      "quote": "{2} cloves garlic, finely chopped"
+    },
+    {
+      "message": "Massamun curry paste: the source says \"1 white paper\". Corrected to white pepper, but the unit is missing (perhaps 1 tsp).",
+      "quote": "{1} white pepper"
+    },
+    {
+      "message": "Khaw soi curry paste: shrimp paste, kaffir lime rind and curry powder are listed but no step adds them.",
+      "quote": "Add lemongrass {+1 tbsp}, galangal {+1 tbsp}, ginger {+1 tsp}, shallot {+5} and garlic {+10} cloves and pounding until smooth."
+    },
+    {
+      "message": "Steamed red curry: the steps use sweet basil and sliced red spur chili, but neither is in the ingredient list.",
+      "quote": "break egg {+1} in and mixing very well then add sweet basil, kaffir lime leaves {+1/2 tsp}, red spur chili sliced then turn heat off."
+    },
+    {
+      "message": "Massamun curry: potato, onion and carrot are listed but no step says when to add them.",
+      "quote": "{100 g} potato, boiled and cut bite size pieces"
+    },
+    {
+      "message": "Sticky rice with mango: mango is not in the ingredient list and no amount is given.",
+      "quote": "{500 g} cooked sticky rice"
+    }
+  ],
+  "images": [
+    "image-1.webp",
+    "image-2.webp",
+    "image-3.webp",
+    "image-4.webp"
+  ]
+}

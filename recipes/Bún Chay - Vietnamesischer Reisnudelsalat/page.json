@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Vorbereitungszeit: 5 Minuten",
+    "Zubereitungszeit: 10 Minuten",
+    "Gesamtzeit: 15 Minuten"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{1} Karotte ca. {=80 g}",
+        "{50 g} Reisnudeln",
+        "{1/4} Gurke",
+        "{80 g} Eisbergsalat oder Romanasalat",
+        "{130 g} Sprossen, Sojabohnen- oder Mungbohnen-Keimlinge",
+        "{1} kleine rote Zwiebel oder {1} Frühlingszwiebel",
+        "frischer Koriander",
+        "frisches Thai-Basilikum",
+        "frische Minze",
+        "{2 tbsp} Erdnüsse, gehackt",
+        "{2 tbsp} Röstzwiebeln",
+        "{1 tsp} Sriracha (optional)",
+        "{2} Spalten Limetten (optional)",
+        "heißes Wasser für die Reisnudeln"
+      ]
+    },
+    {
+      "title": "Für den Tofu",
+      "items": [
+        "{200 g} Tofu",
+        "{1 tsp} Öl zum Anbraten",
+        "{1 tbsp} Sesam",
+        "{2 tsp} Sojasoße oder glutenfrei: Tamari",
+        "{1 tsp} Sesamöl",
+        "{1 tsp} Knoblauchpulver"
+      ]
+    },
+    {
+      "title": "Für das Dressing",
+      "items": [
+        "{3 tbsp} vegane Fischsoße oder Sojasoße, glutenfrei: Tamari",
+        "{3 tbsp} Limettensaft",
+        "{3 tbsp} Zucker",
+        "{6 tbsp} Wasser",
+        "{1} Zehe Knoblauch",
+        "{1 tsp} Chili, frisch und gehackt oder Chiliflocken"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tofu anbraten",
+      "text": [
+        "Tofu {+200 g} würfeln und in etwas Öl {+1 tsp} von jeder Seite kross anbraten."
+      ]
+    },
+    {
+      "title": "Soße anrühren",
+      "text": [
+        "Sojasoße {+2 tsp}, Sesamöl {+1 tsp} und Knoblauchpulver {+1 tsp} verrühren."
+      ]
+    },
+    {
+      "title": "Tofu marinieren",
+      "text": [
+        "Platte ausschalten und die Soße über den angebratenen Tofu geben, wenden und Soße einziehen lassen. Zuletzt mit Sesam {+1 tbsp} bestreuen und nochmals wenden. Der sollte nun gut am Tofu kleben."
+      ]
+    },
+    {
+      "title": "Reisnudeln zubereiten",
+      "text": [
+        "Reisnudeln {+50 g} nach Packungsanleitung zubereiten (i.d.R. mit heißem Wasser übergießen und ca. 10 min ziehen lassen)."
+      ]
+    },
+    {
+      "title": "Gemüse und Kräuter vorbereiten",
+      "text": [
+        "Salat {+80 g} in mundgerechte Stücke, Gurke {+1/4} in Stifte schneiden. Karotte {+1} raspeln oder einen Julienne-Schneider verwenden. Rote Zwiebel/Frühlingszwiebel {+1} in Ringe schneiden und Kräuter zupfen."
+      ]
+    },
+    {
+      "title": "Dressing verrühren",
+      "text": [
+        "Für das Dressing alle Zutaten verrühren."
+      ]
+    },
+    {
+      "title": "Anrichten",
+      "text": [
+        "Reisnudeln, Gemüse und Tofu anrichten, Erdnüsse {+2 tbsp} und Röstzwiebeln {+2 tbsp} darüber streuen und Dressing darüber geben. Optional: Mit je 1/2 TL Sriracha und 1 Limetten-Spalte servieren."
+      ]
+    }
+  ]
+}

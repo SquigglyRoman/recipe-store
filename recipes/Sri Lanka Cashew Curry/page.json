@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Total Time: 1 hour, plus overnight soaking"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{2 cup} raw cashews, soaked in water overnight",
+        "{1 tbsp} virgin coconut oil",
+        "{1} small onion, finely chopped",
+        "{1} garlic clove, finely chopped",
+        "{1} {=2 in} piece ginger, peeled, finely chopped",
+        "{2 tsp} homemade or store-bought unroasted Sri Lankan curry powder",
+        "{1/2 tsp} ground turmeric",
+        "{1/2 tsp} paprika",
+        "{1 1/4 tsp} kosher salt, plus more",
+        "{1 1/4 cup} unsweetened coconut milk",
+        "{1 1/2 cup} water",
+        "Lime wedges (for serving)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the aromatics",
+      "text": [
+        "Drain and rinse cashews; set aside. Heat coconut oil {+1 tbsp} in a large Dutch oven or other heavy pot over medium. Add onion {+1}, garlic {+1}, and ginger and cook, stirring occasionally, until onion is softened and translucent, 5–7 minutes."
+      ]
+    },
+    {
+      "title": "Toast the spices",
+      "text": [
+        "Add curry powder {+2 tsp}, turmeric {+1/2 tsp}, paprika {+1/2 tsp}, and {1 1/4 tsp} salt to pot and cook, stirring to coat aromatics, until toasted and fragrant, about 2 minutes."
+      ]
+    },
+    {
+      "title": "Simmer the curry",
+      "text": [
+        "Add {1 1/2 cup} water to pot, scraping up any browned bits stuck to bottom with a wooden spoon. Stir in coconut milk {+1 1/4 cup} and reserved cashews {+2 cup} and bring just to a boil. Reduce heat so mixture is at a rapid simmer and cook, stirring occasionally and adjusting heat as needed, until cashews soften slightly and liquid is reduced by two thirds, 25–35 minutes. Remove from heat and let cashew curry sit 10 minutes (sauce will continue to thicken as it cools). Squeeze in lime juice; taste and season with more salt if needed."
+      ]
+    }
+  ],
+  "notes": [
+    "Don’t stress over the texture of the cashews. After their overnight soak and simmer, they’ll be plenty soft—and you can’t really overcook them."
+  ]
+}

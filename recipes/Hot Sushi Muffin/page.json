@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 8,
+    "unit": "muffins"
+  },
+  "ingredients": [
+    {
+      "items": [
+        "{100 g} sushi rice",
+        "{100 ml} water",
+        "{2 tsp} rice vinegar",
+        "{1 tsp} sugar",
+        "{1/2 tsp} salt",
+        "{200 g} salmon",
+        "{2} sheets nori",
+        "Mayonnaise (to taste)",
+        "{2 tbsp} soy sauce",
+        "Hot sauce (to taste)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the rice",
+      "text": [
+        "Rinse rice {+100 g} until the water runs clear. Add {100 ml} water, bring to a boil, then lower heat and cover. Once the water is absorbed, remove from heat, cover with a towel and lid, and let sit for 15 minutes."
+      ]
+    },
+    {
+      "title": "Make sushi seasoning",
+      "text": [
+        "Mix rice vinegar {+2 tsp}, sugar {+1 tsp}, and salt {+1/2 tsp} until dissolved."
+      ]
+    },
+    {
+      "title": "Season the rice",
+      "text": [
+        "Pour the vinegar mixture over the rice, gently fold, and let cool completely."
+      ]
+    },
+    {
+      "title": "Prep the salmon",
+      "text": [
+        "Cut salmon {+200 g} into small cubes. Mix with soy sauce {+2 tbsp}, hot sauce, and mayonnaise."
+      ]
+    },
+    {
+      "title": "Prep the nori",
+      "text": [
+        "Cut each nori sheet into 4 squares ({8} total)."
+      ]
+    },
+    {
+      "title": "Assemble",
+      "text": [
+        "Wet your hands, place rice on each nori square, then press into a muffin tin. Add salmon mixture on top."
+      ]
+    },
+    {
+      "title": "Bake",
+      "text": [
+        "Place in oven at {=180 °C} for 15 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "You can swap salmon for tuna or shrimp.",
+    "Add avocado or cream cheese for extra flavor."
+  ]
+}
