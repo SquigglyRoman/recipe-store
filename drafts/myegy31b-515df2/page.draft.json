@@ -1,0 +1,23 @@
+{
+  "name": "Barista Haferdrink Mylky",
+  "tags": [
+    "Vegan"
+  ],
+  "categories": [
+    "breakfast"
+  ],
+  "carbs": [],
+  "kitchens": [],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "ingredients": [],
+    "steps": []
+  },
+  "flags": [
+    {
+      "message": "The recipe could not be converted: the source is the raw, compressed code of a PDF saved as text, with no readable recipe content. Ingredients and steps are intentionally empty. The name comes from the file name in the link; the tag and category are placeholders based on it. Please upload the original PDF file itself, or screenshots of it."
+    }
+  ],
+  "images": []
+}
