@@ -1,0 +1,86 @@
+{
+  "name": "Barista-Haferdrink im Mylky",
+  "tags": [
+    "Vegan",
+    "Grundrezept"
+  ],
+  "categories": [
+    "breakfast"
+  ],
+  "carbs": [],
+  "kitchens": [],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "yield": {
+      "amount": 1.3,
+      "unit": "Liter"
+    },
+    "meta": [
+      "NECTARBAR"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "{120 g} normale Haferflocken",
+          "{1 tsp} Sonnenblumenlecithin, leicht gehäuft",
+          "{1.5 tbsp} MCT-Öl oder neutrales Öl",
+          "{1} gute Prise Salz",
+          "N1 + N2: je {2} Tropfen Haferdrink-Enzyme",
+          "{1.3 l} Wasser"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Wassertemperatur",
+        "text": [
+          "Ca. {1.3 l} Wasser auf {=70-75 °C} bringen.",
+          "Ohne Thermometer oder Wasserkocher mit Temperatureinstellung: {900 ml} kochendes Wasser + {400 ml} Wasser bei Zimmertemperatur mischen."
+        ]
+      },
+      {
+        "title": "Zutaten vorbereiten",
+        "text": [
+          "Haferflocken {+120 g}, Lecithin {+1 tsp}, Öl {+1.5 tbsp} und Salz in den Filterkorb geben."
+        ]
+      },
+      {
+        "title": "Wasser + N1 zugeben",
+        "text": [
+          "Das heiße Wasser {+1.3 l} in den Mylky geben.",
+          "{2} Tropfen N1 direkt ins Wasser geben.",
+          "Deckel schließen und 1 Minute laufen lassen und 30 Minuten stehen lassen."
+        ]
+      },
+      {
+        "title": "N2 zugeben",
+        "text": [
+          "Deckel öffnen und N2: {2} Tropfen direkt in die Flüssigkeit geben.",
+          "Wieder 1 Minute laufen lassen. Dann weitere 30–40 Minuten stehen lassen."
+        ]
+      },
+      {
+        "title": "Variante 1: Frisch",
+        "text": [
+          "Den fertigen Haferdrink direkt in saubere Flaschen füllen und kühl stellen. Innerhalb von 1–3 Tagen aufbrauchen. Vor Gebrauch schütteln."
+        ]
+      },
+      {
+        "title": "Variante 2: Haltbarmachen",
+        "text": [
+          "Den fertigen Haferdrink direkt nach der Zubereitung in einen Topf geben. Unter Rühren auf ca. {=90-95 °C} erhitzen oder sehr kurz unter Rühren aufkochen.",
+          "Heiß in sehr saubere Flaschen füllen. Sofort verschließen und bei Raumtemperatur abkühlen lassen. Nach ca. 90 Minuten in den Kühlschrank stellen.",
+          "Ungeöffnet und gekühlt ist der Drink dadurch mehrere Wochen haltbar. Nach dem Öffnen innerhalb von 2–4 Tagen aufbrauchen. Vor Gebrauch schütteln."
+        ]
+      }
+    ],
+    "notes": [
+      "Tipps zum Aufschäumen: Für den besten Schaum empfehlen wir Variante 1: Frisch. Denn durch das Erhitzen beim Haltbarmachen kann die Schäumbarkeit etwas nachlassen. Zum Aufschäumen am besten den gekühlten Haferdrink verwenden. Zum Aufschäumen eignet sich ein Stab-Aufschäumer oder ein elektrisches Aufschäum-Gerät. Geschmack und Schäumbarkeit können je nach Haferflockenmarke variieren.",
+      "Pro-Tipp für mehr Schaum: Für einen höheren Proteingehalt können optional {5-10 g} Süßlupinenmehl ergänzt werden. Das Lupinenmehl direkt am Anfang zusammen mit den Haferflocken in den Filterkorb geben. Süßlupinenmehl kann einen leichten Eigengeschmack mitbringen. Daher am besten mit weniger starten und bei Bedarf erhöhen ({1 tsp} gehäuft bis {1 tbsp} gehäuft).",
+      "Hinweis zum Filtern: Sollten im fertigen Haferdrink noch feine Rückstände vom Hafer enthalten sein oder das Ergebnis für Kaffee nicht fein genug sein, kann der Drink noch einmal gefiltert werden."
+    ]
+  },
+  "flags": [],
+  "images": []
+}
