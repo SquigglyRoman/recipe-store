@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit: ca. 10 Minuten",
+    "Gesamtzeit: ca. 10 Minuten",
+    "Schwierigkeitsgrad: simpel",
+    "Kcal p. P.: ca. 600",
+    "Rezept von: kimberly-tils"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{500 g} Weintrauben",
+        "{1} Kopf Brokkoli",
+        "{200 g} Erdnüsse",
+        "{1} kl. Glas Mayonnaise, ca. {250 g}",
+        "Salz und Pfeffer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brokkoli schneiden",
+      "text": [
+        "Den Brokkoli in kleine Röschen schneiden."
+      ]
+    },
+    {
+      "title": "Salat mischen und würzen",
+      "text": [
+        "Anschließend Brokkoli und Trauben waschen und in eine Schüssel geben. Mayonnaise und Erdnüsse hinzugeben und verrühren. Mit Salz und Pfeffer nach Belieben würzen."
+      ]
+    }
+  ]
+}
