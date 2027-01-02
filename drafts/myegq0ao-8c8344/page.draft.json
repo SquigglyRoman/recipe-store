@@ -1,0 +1,124 @@
+{
+  "name": "Kung Pao Tofu",
+  "tags": [
+    "Tofu",
+    "Asiatisch",
+    "Chinesisch",
+    "Sichuan"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "en",
+    "yield": {
+      "amount": 4,
+      "unit": "servings"
+    },
+    "meta": [
+      "Prep Time: 10 minutes",
+      "Cook Time: 30 minutes",
+      "Total Time: 40 minutes",
+      "Author: Caitlin Shoemaker"
+    ],
+    "ingredients": [
+      {
+        "title": "For the Tofu",
+        "items": [
+          "{400 g} block extra firm tofu, pressed",
+          "{1 tbsp} avocado oil or another high-heat cooking oil",
+          "{1 tbsp} low-sodium tamari or soy sauce",
+          "{29 g} cornstarch"
+        ]
+      },
+      {
+        "title": "For the Stir Fry and Sauce",
+        "items": [
+          "{1 tsp} Sichuan peppercorns, optional",
+          "{1 tbsp} avocado oil",
+          "{2 tbsp} low-sodium tamari or soy sauce",
+          "{2 tbsp} hoisin sauce",
+          "{2 tbsp} unseasoned rice vinegar",
+          "{1 tsp} dark soy sauce, optional, for color",
+          "{120 ml} water",
+          "{1 tbsp} cornstarch",
+          "{3} green onions, chopped; white and green parts separated",
+          "{3} cloves garlic, minced",
+          "{1 in} fresh ginger, peeled and grated (~{2 tsp})",
+          "{1} red bell pepper, large dice",
+          "{1} green bell pepper, large dice",
+          "{80 g} roasted unsalted peanuts",
+          "{5-10} dried red chiles, cut in half for more spice",
+          "{1 tsp} toasted sesame oil",
+          "rice (optional)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prep",
+        "text": [
+          "Preheat the oven to {=425 °F} and line a baking sheet with a silicone mat or parchment paper. Tear the tofu {+400 g} into bite-sized chunks for a more meat-like shape and texture, or cut into small cubes."
+        ]
+      },
+      {
+        "title": "Tofu",
+        "text": [
+          "Add the tofu to a medium bowl and add in the oil {+1 tbsp} and tamari {+1 tbsp}. Toss with a spatula until evenly coated, then sprinkle the cornstarch {+29 g} on top and toss again. Transfer to a baking sheet and spread out the tofu pieces so they aren’t touching. Bake on the top rack of the oven for 30 minutes, flipping the tofu halfway through."
+        ]
+      },
+      {
+        "title": "Toast the Peppercorns (Optional)",
+        "text": [
+          "Bring a large sauté pan or wok to medium heat. Add the whole peppercorns {+1 tsp} and toast for 1 to 2 minutes, until fragrant. Remove from the pan, crush using a mortar and pestle, and set aside."
+        ]
+      },
+      {
+        "title": "Stir-Fry Sauce",
+        "text": [
+          "In a large glass measuring cup or jar add the soy sauce {+2 tbsp}, rice vinegar {+2 tbsp}, hoisin sauce {+2 tbsp}, dark soy sauce {+1 tsp} (if using), water {+120 ml}, and cornstarch {+1 tbsp}. Whisk until the cornstarch is dissolved, then set aside."
+        ]
+      },
+      {
+        "title": "Aromatics & Veggies",
+        "text": [
+          "Add the avocado oil {+1 tbsp} to the same pan over medium heat. Once warm, add the white parts of the green onion, garlic {+3}, and ginger {+1 in}; sauté for 1 to 2 minutes. Toss in the green and red bell peppers {+1} each, peanuts {+80 g}, chiles {+5-10}, and crushed peppercorns. Mix well and sauté for 3 to 5 minutes."
+        ]
+      },
+      {
+        "title": "Make it Saucy",
+        "text": [
+          "Give the stir fry sauce a final whisk, then add to the pan with the veggies. Bring the sauce to a simmer and cook for an additional 2 to 3 minutes, until the sauce has thickened to your liking."
+        ]
+      },
+      {
+        "title": "Serve & Store",
+        "text": [
+          "Turn the heat to low, then stir in the baked tofu and sesame oil {+1 tsp}. Serve the Kung Pao Tofu and vegetables over rice (or as desired), then top with the reserved green onions and serve warm. Leftovers will keep in the fridge for up to 5 days."
+        ]
+      }
+    ],
+    "notes": [
+      "Pressed Tofu: use a tofu press to remove the excess liquid from your tofu, or wrap the tofu in a clean towel or paper towels, place a heavy object on top, and let sit for at least 30 minutes.",
+      "Peanut Free: use cashews for a fun twist!",
+      "Gluten-Free: use gluten-free hoisin sauce and gf soy sauce or tamari."
+    ]
+  },
+  "flags": [
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Preheat the oven to {=425 °F} and line a baking sheet with a silicone mat or parchment paper. Tear the tofu {+400 g} into bite-sized chunks for a more meat-like shape and texture, or cut into small cubes."
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ]
+}
