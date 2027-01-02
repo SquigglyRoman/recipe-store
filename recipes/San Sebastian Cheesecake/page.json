@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 10,
+    "unit": "servings"
+  },
+  "meta": [
+    "Zubereitungszeit: 10 Minuten",
+    "Koch/Backzeit: 31-32 Minuten",
+    "Autor: Kiki"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{680 g} Doppelrahmfrischkäse, z.B. Philadelphia",
+        "{430 g} Schlagsahne",
+        "{5} Eier (entspricht {250-260 g} Gesamtgewicht)",
+        "{180 g} Zucker",
+        "{3 tbsp} Vanilleextrakt",
+        "{30 g} Speisestärke",
+        "{1/2} Zitrone"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Ofen und Form vorbereiten",
+      "text": [
+        "Backofen vorheizen ({=240 °C} Umluft oder {=255-260 °C} Ober- und Unterhitze).",
+        "Eine Springform von {=20 cm} Durchmesser mit Backpapier auskleiden."
+      ]
+    },
+    {
+      "title": "Masse anrühren",
+      "text": [
+        "Doppelrahmfrischkäse {+680 g} (in Zimmertemperatur) und Zucker {+180 g} ca. 15 Sekunden cremig rühren.",
+        "Speisestärke {+30 g} in die cremige Masse sieben und unterrühren.",
+        "Zimmerwarme Eier {+5} in einer separaten Schüssel aufschlagen und verquirlen.",
+        "Eier nacheinander auf niedriger Stufe in die cremige Masse unterrühren.",
+        "Zitronensaft, Vanilleextrakt {+3 tbsp} und die zimmerwarme Sahne {+430 g} dazugeben und ebenfalls unterrühren."
+      ]
+    },
+    {
+      "title": "Teig einfüllen",
+      "text": [
+        "Teig in die Springform füllen. Die Form (vorsichtig) auf die Arbeitsfläche klopfen.",
+        "Durch das Klopfen verteilt sich alles gleichmäßig und die Bläschen verschwinden."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Für ca. 31 Minuten im vorgeheizten Ofen backen.",
+        "Ganz wichtig: Den Cheesecake direkt nach der Backzeit aus dem Ofen holen.",
+        "Der Cheesecake kann und soll von außen sehr dunkel werden."
+      ]
+    },
+    {
+      "title": "Abkühlen und servieren",
+      "text": [
+        "Ca. 4 Stunden bei Zimmertemperatur abkühlen lassen.",
+        "Kuchen von der Form lösen und servieren."
+      ]
+    }
+  ]
+}
