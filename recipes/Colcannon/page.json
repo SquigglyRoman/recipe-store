@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 6,
+    "unit": "servings"
+  },
+  "meta": [
+    "Prep Time: 15 mins",
+    "Cook Time: 15 mins",
+    "Total Time: 30 mins",
+    "Difficulty: Easy",
+    "Author: Nora from Savory Nothings"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{2 lb} russet potatoes peeled and cut into chunks",
+        "{1 tbsp} butter plus more for mashing and serving",
+        "{3 oz} chopped bacon",
+        "{1} small cabbage cored and sliced (Savoy cabbage is best; use kale if not available; white cabbage may be used if neither kale nor Savoy cabbage are available)",
+        "{3} green onions sliced",
+        "{2/3 cup} whole milk OR cream for extra decadence",
+        "salt & pepper to taste",
+        "water"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Potatoes",
+      "text": [
+        "Cook potatoes {+2 lb} until fork-tender. Drain well, allow to steam off. Return to pot."
+      ]
+    },
+    {
+      "title": "Bacon/cabbage",
+      "text": [
+        "While potatoes are cooking, melt butter {+1 tbsp} in wide skillet over medium heat. Add bacon {+3 oz} and cook until browned. Add cabbage {+1} and cook until wilted, about 5 minutes. Stir in spring onions {+3} and cook for another 3-4 minutes."
+      ]
+    },
+    {
+      "title": "Mash",
+      "text": [
+        "Add cabbage/bacon mix to cooked and drained potatoes in pot. Add milk {+2/3 cup}, a pat of butter, salt and pepper and mash until creamy. Serve immediately."
+      ]
+    }
+  ]
+}
