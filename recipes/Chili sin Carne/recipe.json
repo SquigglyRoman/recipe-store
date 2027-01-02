@@ -3,12 +3,17 @@
   "tags": [
     "Vegan",
     "Bohnen",
-    "Tomaten",
-    "Reis"
+    "Tomaten"
   ],
   "categories": [
     "lunch",
     "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Mexikanisch"
   ],
   "pdf": "2024_10_27 14_34 Office Lens.pdf",
   "image": "thumbnail.webp"

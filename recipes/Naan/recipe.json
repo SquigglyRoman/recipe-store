@@ -13,6 +13,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "Naan.pdf",
   "image": "thumbnail.webp"
 }

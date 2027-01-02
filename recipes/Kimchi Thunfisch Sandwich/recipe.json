@@ -9,6 +9,13 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Amerikanisch",
+    "Koreanisch"
+  ],
   "pdf": "TunaMelt.pdf",
   "image": "thumbnail.webp"
 }

@@ -1,14 +1,17 @@
 {
   "name": "Dan Dan Nudeln",
   "tags": [
-    "Nudeln",
-    "Asiatisch",
-    "Chinesisch",
     "Sichuan"
   ],
   "categories": [
     "lunch",
     "dinner"
+  ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Chinesisch"
   ],
   "pdf": "Dan Dan Noodles.pdf",
   "image": "thumbnail.webp"

@@ -9,6 +9,10 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Blini.pdf",
   "image": "thumbnail.webp"
 }

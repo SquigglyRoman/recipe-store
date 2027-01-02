@@ -10,6 +10,10 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Arabisch"
+  ],
   "pdf": "RoteBeteFalafel.pdf",
   "image": "thumbnail.webp"
 }

@@ -9,6 +9,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Amerikanisch"
+  ],
   "pdf": "StrawberryCookies.pdf",
   "image": "thumbnail.webp"
 }

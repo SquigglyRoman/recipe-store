@@ -9,6 +9,10 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [],
   "pdf": "Croissant Sourdough Bread.pdf",
   "image": "thumbnail.webp"
 }

@@ -8,6 +8,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Kartoschka.pdf",
   "image": "thumbnail.webp"
 }

@@ -11,6 +11,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Deutsch",
+    "Koreanisch"
+  ],
   "pdf": "Gochujang Spätzle.pdf",
   "image": "thumbnail.webp"
 }

@@ -13,6 +13,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "SesamDressing.pdf",
   "image": "thumbnail.webp"
 }

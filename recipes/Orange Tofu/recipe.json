@@ -11,6 +11,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis",
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "OrangeTofu.pdf",
   "image": "thumbnail.webp"
 }

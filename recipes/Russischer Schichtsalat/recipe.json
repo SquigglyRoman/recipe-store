@@ -8,6 +8,10 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Schichtsalat.pdf",
   "image": "thumbnail.webp"
 }

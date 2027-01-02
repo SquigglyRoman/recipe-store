@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [
+    "Irisch"
+  ],
   "pdf": "Colcannon - Savory Nothings.pdf",
   "image": "thumbnail.webp"
 }

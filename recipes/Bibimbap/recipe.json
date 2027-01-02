@@ -1,15 +1,18 @@
 {
   "name": "Bibimbap",
   "tags": [
-    "Reis",
-    "Asiatisch",
-    "Koreanisch",
     "Chili",
     "Vegan"
   ],
   "categories": [
     "lunch",
     "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Koreanisch"
   ],
   "pdf": "Bimbimbap.pdf",
   "image": "thumbnail.webp"

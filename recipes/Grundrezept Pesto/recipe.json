@@ -11,6 +11,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Pesto.pdf",
   "image": "thumbnail.webp"
 }

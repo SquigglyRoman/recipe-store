@@ -9,6 +9,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Türkisch"
+  ],
   "pdf": "Katmer.pdf",
   "image": "thumbnail.webp"
 }

@@ -9,6 +9,13 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Asiatisch",
+    "Russisch"
+  ],
   "pdf": "Funtchosa.pdf",
   "image": "thumbnail.webp"
 }

@@ -14,6 +14,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Vegan Butternut Squash Lasagna with Caramelized Onions and Rosemary - Wandering Chickpea.pdf",
   "image": "thumbnail.webp"
 }

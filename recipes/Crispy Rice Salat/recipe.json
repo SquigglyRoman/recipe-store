@@ -11,6 +11,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Asiatisch"
+  ],
   "pdf": "CRISPY RICE SALAD WITH CREAMY SWEET CHILLI DRESSING.pdf",
   "image": "thumbnail.webp"
 }

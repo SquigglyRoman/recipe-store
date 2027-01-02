@@ -2,12 +2,15 @@
   "name": "Mitarashi Dango",
   "tags": [
     "Vegan",
-    "Japanisch",
     "Klebreismehl",
     "Sojasauce"
   ],
   "categories": [
     "dessert"
+  ],
+  "carbs": [],
+  "kitchens": [
+    "Japanisch"
   ],
   "pdf": "Anlagen Rezept_Mitarashi-Dango_Druckansicht.pdf",
   "image": "thumbnail.webp"

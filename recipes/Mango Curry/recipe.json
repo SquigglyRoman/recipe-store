@@ -11,6 +11,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Thailändisch"
+  ],
   "pdf": "Mango Curry.pdf",
   "image": "thumbnail.webp"
 }

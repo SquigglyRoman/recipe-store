@@ -10,6 +10,11 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis",
+    "Nudeln"
+  ],
+  "kitchens": [],
   "pdf": "VeganePilze.pdf",
   "image": "thumbnail.webp"
 }

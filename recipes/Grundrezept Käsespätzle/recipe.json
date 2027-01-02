@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Käsespätzle.pdf",
   "image": "thumbnail.webp"
 }

@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Asiatisch"
+  ],
   "pdf": "Adobo.pdf",
   "image": "thumbnail.webp"
 }

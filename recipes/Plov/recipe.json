@@ -13,6 +13,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Veganer Plov - Veggie Einhorn.pdf",
   "image": "thumbnail.webp"
 }

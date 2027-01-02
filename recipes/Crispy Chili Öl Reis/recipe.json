@@ -10,6 +10,12 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Asiatisch"
+  ],
   "pdf": "Crispy Chili Oil Reis.pdf",
   "image": "thumbnail.webp"
 }

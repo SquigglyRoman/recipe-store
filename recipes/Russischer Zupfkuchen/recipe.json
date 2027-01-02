@@ -8,6 +8,11 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch",
+    "Russisch"
+  ],
   "pdf": "Zupfkuchen.pdf",
   "image": "thumbnail.webp"
 }

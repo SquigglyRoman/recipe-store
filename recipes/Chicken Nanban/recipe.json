@@ -1,13 +1,15 @@
 {
   "name": "Chicken Nanban",
-  "tags": [
-    "Japanisch",
-    "Asiatisch",
-    "Reis"
-  ],
+  "tags": [],
   "categories": [
     "lunch",
     "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
   ],
   "pdf": "source.pdf",
   "image": "thumbnail-1798802304278.webp",

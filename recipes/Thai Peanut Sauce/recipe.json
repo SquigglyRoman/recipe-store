@@ -9,6 +9,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Thailändisch"
+  ],
   "pdf": "unnamed.pdf",
   "image": "thumbnail.webp"
 }

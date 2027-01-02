@@ -12,6 +12,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Amerikanisch"
+  ],
   "pdf": "New York Cheesecake mit Shortbread.pdf",
   "image": "thumbnail.webp"
 }

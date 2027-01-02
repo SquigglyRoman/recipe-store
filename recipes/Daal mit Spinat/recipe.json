@@ -1,9 +1,7 @@
 {
   "name": "Daal mit Spinat",
   "tags": [
-    "Indisch",
     "Curry",
-    "Reis",
     "Linsen",
     "Spinat",
     "Kochkurs"
@@ -11,6 +9,12 @@
   "categories": [
     "lunch",
     "dinner"
+  ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Indisch"
   ],
   "pdf": "Dal mit Spinat.pdf",
   "image": "thumbnail.webp"

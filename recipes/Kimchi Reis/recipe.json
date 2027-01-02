@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "Kimchi Reis.pdf",
   "image": "thumbnail.webp"
 }

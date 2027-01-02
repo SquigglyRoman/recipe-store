@@ -2,11 +2,14 @@
   "name": "Eierkekse",
   "tags": [
     "Süß",
-    "Russisch",
     "Kekse"
   ],
   "categories": [
     "dessert"
+  ],
+  "carbs": [],
+  "kitchens": [
+    "Russisch"
   ],
   "pdf": "Печенье _Айгуль_.pdf",
   "image": "thumbnail.webp"

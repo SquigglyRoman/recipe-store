@@ -11,6 +11,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "KoreanPotatoes.pdf",
   "image": "thumbnail.webp"
 }

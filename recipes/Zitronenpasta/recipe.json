@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Zitronennudeln.pdf",
   "image": "thumbnail.webp"
 }

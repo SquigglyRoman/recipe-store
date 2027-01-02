@@ -12,6 +12,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis",
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "CHINESE TOMATO EGGS.pdf",
   "image": "thumbnail.webp"
 }

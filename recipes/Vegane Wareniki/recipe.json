@@ -11,6 +11,14 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Teig"
+  ],
+  "kitchens": [
+    "Polnisch",
+    "Russisch",
+    "Ukrainisch"
+  ],
   "pdf": "Wareniki.pdf",
   "image": "thumbnail.webp"
 }

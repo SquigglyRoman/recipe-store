@@ -8,6 +8,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [],
   "pdf": "Reisfrikadellen.pdf",
   "image": "thumbnail.webp"
 }

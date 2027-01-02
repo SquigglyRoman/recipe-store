@@ -9,6 +9,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Teig"
+  ],
+  "kitchens": [
+    "Balkan"
+  ],
   "pdf": "Burek.pdf",
   "image": "thumbnail.webp"
 }

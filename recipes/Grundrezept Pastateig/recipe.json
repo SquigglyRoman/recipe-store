@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Pastateig.pdf",
   "image": "thumbnail.webp"
 }

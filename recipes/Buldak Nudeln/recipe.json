@@ -10,6 +10,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "BuldakNudeln.pdf",
   "image": "thumbnail.webp"
 }

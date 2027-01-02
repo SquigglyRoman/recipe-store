@@ -13,6 +13,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "Vegan Tsukemen (Dipping Ramen) - Gastroplant.pdf",
   "image": "thumbnail.webp"
 }

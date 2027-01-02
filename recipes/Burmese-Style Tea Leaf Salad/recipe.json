@@ -10,6 +10,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Burmesisch"
+  ],
   "pdf": "Burmese-Style Tea Leaf Salad.pdf",
   "image": "thumbnail.webp"
 }

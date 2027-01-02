@@ -11,6 +11,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "JapanischesCurry.pdf",
   "image": "thumbnail.webp"
 }

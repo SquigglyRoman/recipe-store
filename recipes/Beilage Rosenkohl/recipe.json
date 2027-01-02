@@ -9,6 +9,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Rosenkohl.pdf",
   "image": "thumbnail.webp"
 }

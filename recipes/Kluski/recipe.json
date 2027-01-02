@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [
+    "Polnisch"
+  ],
   "pdf": "Kluski.pdf",
   "image": "thumbnail.webp"
 }

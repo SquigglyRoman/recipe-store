@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Vietnamesisch"
+  ],
   "pdf": "Sommerrollen.pdf",
   "image": "thumbnail.webp"
 }

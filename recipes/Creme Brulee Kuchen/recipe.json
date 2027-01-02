@@ -9,6 +9,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Französisch"
+  ],
   "pdf": "CremeBruleeKuchen.pdf",
   "image": "thumbnail.webp"
 }

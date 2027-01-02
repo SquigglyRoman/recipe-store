@@ -12,6 +12,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "Creamy Miso Udon - Bites of Beri.pdf",
   "image": "thumbnail.webp"
 }

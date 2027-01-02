@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Ukrainisch"
+  ],
   "pdf": "Halushki Recipe (Traditional Ukrainian Dumplings) - Momsdish.pdf",
   "image": "thumbnail.webp"
 }

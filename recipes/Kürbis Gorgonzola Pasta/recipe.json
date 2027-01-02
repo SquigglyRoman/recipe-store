@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Kürbis Gorgonzola Nudeln.pdf",
   "image": "thumbnail.webp"
 }

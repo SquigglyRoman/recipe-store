@@ -8,6 +8,12 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Teig"
+  ],
+  "kitchens": [
+    "Amerikanisch"
+  ],
   "pdf": "Apfeltasche.pdf",
   "image": "thumbnail.webp"
 }

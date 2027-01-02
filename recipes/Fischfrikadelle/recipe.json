@@ -8,6 +8,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Fischfrikadelle.pdf",
   "image": "thumbnail.webp"
 }

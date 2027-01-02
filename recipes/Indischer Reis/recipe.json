@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "Gelber Muglai Reis.pdf",
   "image": "thumbnail.webp"
 }

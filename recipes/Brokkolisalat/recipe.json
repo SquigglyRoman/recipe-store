@@ -10,6 +10,8 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [],
   "pdf": "Brokkolisalat.pdf",
   "image": "thumbnail.webp"
 }

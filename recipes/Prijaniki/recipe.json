@@ -8,6 +8,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Prijaniki.pdf",
   "image": "thumbnail.webp"
 }

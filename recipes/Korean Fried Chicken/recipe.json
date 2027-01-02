@@ -10,6 +10,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "KFC.pdf",
   "image": "thumbnail.webp"
 }

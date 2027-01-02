@@ -18,6 +18,13 @@
     "dinner",
     "dessert"
   ],
+  "carbs": [
+    "Reis",
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Thailändisch"
+  ],
   "pdf": "Anlagen DOC-20260505-WA0018..pdf",
   "image": "thumbnail.webp"
 }

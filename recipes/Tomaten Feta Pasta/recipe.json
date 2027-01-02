@@ -9,6 +9,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [],
   "pdf": "FetaPasta.pdf",
   "image": "thumbnail.webp"
 }

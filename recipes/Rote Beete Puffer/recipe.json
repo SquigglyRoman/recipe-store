@@ -9,6 +9,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [],
   "pdf": "Rote Beete Puffer.pdf",
   "image": "thumbnail.webp"
 }

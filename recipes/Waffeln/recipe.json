@@ -9,6 +9,10 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "recipe.pdf",
   "image": "thumbnail.webp"
 }

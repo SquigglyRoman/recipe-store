@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "Rezept20004500.pdf",
   "image": "thumbnail.webp"
 }

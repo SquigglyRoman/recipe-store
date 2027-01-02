@@ -8,6 +8,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Süßkartoffeln"
+  ],
+  "kitchens": [],
   "pdf": "Gratin.pdf",
   "image": "thumbnail.webp"
 }

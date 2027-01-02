@@ -8,6 +8,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Amerikanisch"
+  ],
   "pdf": "Kaesekuchen.pdf",
   "image": "thumbnail.webp"
 }

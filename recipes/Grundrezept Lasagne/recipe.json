@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Lasagne.pdf",
   "image": "thumbnail.webp"
 }

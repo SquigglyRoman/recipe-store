@@ -11,6 +11,12 @@
   "categories": [
     "lunch"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Türkisch"
+  ],
   "pdf": "Veganer Döner Teller.pdf",
   "image": "thumbnail.webp"
 }

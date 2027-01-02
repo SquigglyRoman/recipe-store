@@ -10,6 +10,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "Hot Sushi Muffins.pdf",
   "image": "thumbnail.webp"
 }

@@ -12,6 +12,10 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [],
   "pdf": "Fried Cheese Baguette.pdf",
   "image": "thumbnail.webp"
 }

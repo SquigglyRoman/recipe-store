@@ -10,6 +10,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln",
+    "Teig"
+  ],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Chefkoch Rezept_ Russische Piraschki von Alir.pdf",
   "image": "thumbnail.webp"
 }

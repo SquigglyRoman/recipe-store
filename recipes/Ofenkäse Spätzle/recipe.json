@@ -12,6 +12,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Ofen-Käsespätzli.pdf",
   "image": "thumbnail.webp"
 }

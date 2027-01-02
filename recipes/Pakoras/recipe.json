@@ -11,6 +11,12 @@
   "categories": [
     "lunch"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "Zwiebel und Kartoffel Pakoras.pdf",
   "image": "thumbnail.webp"
 }

@@ -15,6 +15,11 @@
     "dinner",
     "dessert"
   ],
+  "carbs": [
+    "Süßkartoffeln",
+    "Teig"
+  ],
+  "kitchens": [],
   "pdf": "Menufaktur_20260307.pdf",
   "image": "thumbnail.webp"
 }

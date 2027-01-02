@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Thailändisch"
+  ],
   "pdf": "ThaiNoodles.pdf",
   "image": "thumbnail.webp"
 }

@@ -12,6 +12,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Türkisch"
+  ],
   "pdf": "Manti Nudeln Gericht mit traditionellen Saucen _ Miras Food.pdf",
   "image": "thumbnail.webp"
 }

@@ -10,6 +10,12 @@
   "categories": [
     "lunch"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "CurryPan.pdf",
   "image": "thumbnail.webp"
 }

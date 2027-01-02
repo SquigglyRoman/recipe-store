@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "Sushi.pdf",
   "image": "thumbnail.webp"
 }

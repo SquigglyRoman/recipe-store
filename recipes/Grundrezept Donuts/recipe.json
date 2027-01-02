@@ -8,6 +8,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Amerikanisch"
+  ],
   "pdf": "Donuts.pdf",
   "image": "thumbnail.webp"
 }

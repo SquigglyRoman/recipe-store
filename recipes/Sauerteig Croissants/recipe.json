@@ -8,6 +8,12 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Französisch"
+  ],
   "pdf": "SourdoughCroissants.pdf",
   "image": "thumbnail.webp"
 }

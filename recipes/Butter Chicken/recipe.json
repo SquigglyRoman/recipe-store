@@ -11,6 +11,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "ButterChicken.pdf",
   "image": "thumbnail.webp"
 }

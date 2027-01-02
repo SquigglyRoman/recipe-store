@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Wirsingspätzle.pdf",
   "image": "thumbnail.webp"
 }

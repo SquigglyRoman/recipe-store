@@ -9,6 +9,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Teig"
+  ],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "Tteokbokki.pdf",
   "image": "thumbnail.webp"
 }

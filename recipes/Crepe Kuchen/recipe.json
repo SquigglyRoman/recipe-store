@@ -9,6 +9,11 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Französisch",
+    "Japanisch"
+  ],
   "pdf": "Crepe Cake Recipe - Cakes by MK.pdf",
   "image": "thumbnail.webp"
 }

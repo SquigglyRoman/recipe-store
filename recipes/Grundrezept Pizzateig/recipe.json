@@ -8,6 +8,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Teig"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "Pizzateig.pdf",
   "image": "thumbnail.webp"
 }

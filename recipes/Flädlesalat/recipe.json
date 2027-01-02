@@ -8,6 +8,10 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "Flädlesala1.pdf",
   "image": "thumbnail.webp"
 }

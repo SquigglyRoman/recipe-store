@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "SriLankaCurry.pdf",
   "image": "thumbnail.webp"
 }

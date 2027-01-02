@@ -10,6 +10,8 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [],
   "pdf": "Karottensalat.pdf",
   "image": "thumbnail.webp"
 }

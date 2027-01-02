@@ -10,6 +10,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Koreanisch"
+  ],
   "pdf": "KimchiJigae.pdf",
   "image": "thumbnail.webp"
 }

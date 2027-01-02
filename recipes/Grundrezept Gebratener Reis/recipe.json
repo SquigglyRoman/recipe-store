@@ -9,6 +9,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "FriedRice.pdf",
   "image": "thumbnail.webp"
 }

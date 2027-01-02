@@ -11,6 +11,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "Asianudeln.pdf",
   "image": "thumbnail.webp"
 }

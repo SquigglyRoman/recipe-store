@@ -9,6 +9,10 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [],
   "pdf": "KichererbsenBagel.pdf",
   "image": "thumbnail.webp"
 }

@@ -10,6 +10,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "KungPaoTofu.pdf",
   "image": "thumbnail.webp"
 }

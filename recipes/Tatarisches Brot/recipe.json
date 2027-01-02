@@ -10,6 +10,13 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Brot",
+    "Teig"
+  ],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Tatarisches Brot.pdf",
   "image": "thumbnail.webp"
 }

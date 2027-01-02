@@ -9,6 +9,10 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Arabisch"
+  ],
   "pdf": "Falafel.pdf",
   "image": "thumbnail.webp"
 }

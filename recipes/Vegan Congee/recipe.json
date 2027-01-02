@@ -10,6 +10,12 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Chinesisch"
+  ],
   "pdf": "Vegan Congee (Instant Pot option) - Evergreen Kitchen.pdf",
   "image": "thumbnail.webp"
 }

@@ -12,6 +12,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln",
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
   "pdf": "recipe.pdf",
   "image": "thumbnail.webp"
 }

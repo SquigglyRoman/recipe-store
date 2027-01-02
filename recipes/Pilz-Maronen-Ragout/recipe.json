@@ -14,6 +14,12 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Kartoffeln"
+  ],
+  "kitchens": [
+    "Deutsch"
+  ],
   "pdf": "🌱 Pilz.pdf",
   "image": "thumbnail.webp"
 }

@@ -8,6 +8,12 @@
   "categories": [
     "breakfast"
   ],
+  "carbs": [
+    "Brot"
+  ],
+  "kitchens": [
+    "Mexikanisch"
+  ],
   "pdf": "Quesadilla.pdf",
   "image": "thumbnail.webp"
 }

@@ -9,6 +9,12 @@
   "categories": [
     "dinner"
   ],
+  "carbs": [
+    "Reis"
+  ],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "SushiBake.pdf",
   "image": "thumbnail.webp"
 }

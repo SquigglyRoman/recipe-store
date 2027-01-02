@@ -12,6 +12,13 @@
     "lunch",
     "dinner"
   ],
+  "carbs": [
+    "Reis",
+    "Brot"
+  ],
+  "kitchens": [
+    "Indisch"
+  ],
   "pdf": "Baked Bean Curry _ Lonumedhu.pdf",
   "image": "thumbnail.webp"
 }

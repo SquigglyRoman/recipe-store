@@ -9,6 +9,11 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Italienisch",
+    "Russisch"
+  ],
   "pdf": "Tiramisu.pdf",
   "image": "thumbnail.webp"
 }

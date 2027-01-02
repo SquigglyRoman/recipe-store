@@ -9,6 +9,10 @@
   "categories": [
     "dessert"
   ],
+  "carbs": [],
+  "kitchens": [
+    "Japanisch"
+  ],
   "pdf": "MatchaLatte.pdf",
   "image": "thumbnail.webp"
 }
