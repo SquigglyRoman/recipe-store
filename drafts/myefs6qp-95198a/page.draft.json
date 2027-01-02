@@ -1,0 +1,78 @@
+{
+  "name": "Borsch",
+  "tags": [
+    "Eintopf",
+    "Suppe",
+    "Rote Beete",
+    "Russisch"
+  ],
+  "categories": [
+    "dinner"
+  ],
+  "carbs": [
+    "Kartoffeln",
+    "Brot"
+  ],
+  "kitchens": [
+    "Russisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "de",
+    "ingredients": [
+      {
+        "items": [
+          "{1 kg} Kartoffeln",
+          "Brühe",
+          "{300 g} Sauerkraut",
+          "Zwiebeln",
+          "Möhren, gerieben",
+          "{3} kleine Rote Beete, gerieben (je mehr, desto besser)",
+          "Paprika",
+          "Öl zum Braten",
+          "Tomatenpaste",
+          "Knoblauch",
+          "Essig",
+          "Salz",
+          "Pfeffer",
+          "Koriander",
+          "Paprikapulver",
+          "Mayonnaise (optional)",
+          "Brot (optional)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Kartoffeln und Sauerkraut kochen",
+        "text": [
+          "Kartoffeln ({1 kg}) in Brühe aufgießen.",
+          "Sobald sie gekocht sind, Sauerkraut ({300 g}) dazugeben."
+        ]
+      },
+      {
+        "title": "Gemüse braten",
+        "text": [
+          "In einer Pfanne braten: Zwiebeln, geriebene Möhren, geriebene Rote Beete ({3} kleine, je mehr, desto besser) und Paprika.",
+          "Einen Schuss Tomatenpaste hinzufügen.",
+          "Nach einiger Zeit klein gehackten Knoblauch und etwas Essig dazugeben."
+        ]
+      },
+      {
+        "title": "Zusammenfügen und würzen",
+        "text": [
+          "Ausschalten, dann die gebratenen Sachen in die Brühe tun.",
+          "Gewürze: Salz, Pfeffer, Koriander, Paprikapulver."
+        ]
+      },
+      {
+        "title": "Servieren",
+        "text": [
+          "Mit Mayonnaise und Brot servieren."
+        ]
+      }
+    ]
+  },
+  "flags": [],
+  "images": []
+}
