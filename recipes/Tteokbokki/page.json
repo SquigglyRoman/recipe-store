@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "ingredients": [
+    {
+      "items": [
+        "{1 tsp} olive oil",
+        "{2-3} garlic cloves, minced",
+        "{1 1/2 cup} of heavy cream (or combination of cream and milk)",
+        "{1-2 tbsp} Gochujang (depending on spice level)",
+        "{1-2 tbsp} Gochugaru (depending on spice level)",
+        "{1-2} sheets of fish cakes (optional)",
+        "{1/2 cup} broccoli florets (optional)",
+        "{1 tbsp} soy sauce",
+        "{1 tbsp} sugar (or more to taste)",
+        "{2 cup} rice cakes",
+        "Optional garnish: green onions or sesame seeds",
+        "cold water"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the rice cakes",
+      "text": [
+        "Soak the rice cakes {+2 cup} in cold water to help soften if frozen or separate if they are stuck together."
+      ]
+    },
+    {
+      "title": "Prep the ingredients",
+      "text": [
+        "Meanwhile, prep the remaining ingredients."
+      ]
+    },
+    {
+      "title": "Start the sauce",
+      "text": [
+        "Heat the oil {+1 tsp} in pan and sauté the garlic {+2-3} for about 20 seconds. Add the heavy cream {+1 1/2 cup} (or combo of cream/milk), gochujang {+1-2 tbsp}, gochugaru {+1-2 tbsp} and bring to boil while whisking to mix gochujang."
+      ]
+    },
+    {
+      "title": "Simmer",
+      "text": [
+        "Add the fish cakes {+1-2}, optional broccoli {+1/2 cup}, soy sauce {+1 tbsp}, sugar {+1 tbsp} and rice cakes and mix together. Reduce heat to medium and simmer for about 5-7 minutes or until the rice cakes are soft and the sauce has thickened, stirring often."
+      ]
+    },
+    {
+      "title": "Season and serve",
+      "text": [
+        "Taste and adjust seasonings, if needed and top with green onions or sesame seeds before serving."
+      ]
+    }
+  ]
+}
