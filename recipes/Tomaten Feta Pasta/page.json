@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Dauer: 30 min",
+    "Schwierigkeit: einfach"
+  ],
+  "ingredients": [
+    {
+      "title": "Für die Pasta",
+      "items": [
+        "{250 g} Pasta nach Wahl, roh",
+        "{250 g} Fetakäse, im Block",
+        "{250 g} Cherrytomaten",
+        "{2} Knoblauchzehen",
+        "{4 tbsp} Olivenöl",
+        "{2 tbsp} brauner Zucker",
+        "Salz, Pfeffer, Chili nach Geschmack",
+        "{2} Zweig(e) Rosmarin, frisch",
+        "{2} Zweig(e) Thymian, frisch",
+        "Wasser"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Die Pasta zubereiten",
+      "text": [
+        "Cherrytomaten {+250 g} anpieksen und gemeinsam mit dem Fetakäse {+250 g} in eine Auflaufform oder Ähnliches geben. Mit Knoblauch {+2}, Salz, Pfeffer, Zucker {+2 tbsp} und Kräutern würzen und etwas Olivenöl {+4 tbsp} dazugeben. Bei {=180 °C} Umluft für 30 Minuten im Ofen garen.",
+        "Während der Feta backt, Nudelwasser aufstellen und Nudeln {+250 g} nach Wahl al dente garen.",
+        "Die Pasta gemeinsam mit dem warmen Feta und den geschmorten Tomaten vermengen und direkt servieren und genießen."
+      ]
+    }
+  ]
+}
