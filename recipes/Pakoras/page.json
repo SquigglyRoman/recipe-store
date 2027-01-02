@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 6,
+    "unit": "servings"
+  },
+  "ingredients": [
+    {
+      "title": "Pakoras",
+      "items": [
+        "{4} Zwiebeln - halbiert und in Scheiben geschnitten",
+        "{2} frische grüne Chilis - in feine Ringe geschnitten (optional)",
+        "{250 g} Kichererbsenmehl und etwas mehr",
+        "{50 g} Reismehl",
+        "{1 tbsp} Öl",
+        "Öl zum Frittieren",
+        "Wasser",
+        "Ketchup oder Chutney (optional)"
+      ]
+    },
+    {
+      "title": "Aus der Curry-Magic Dose",
+      "items": [
+        "{2 tsp} Currypulver (od. je {1 tsp} gemahlener Koriander & Kurkuma)",
+        "{1 tsp} gemahlener Chili",
+        "{2 tsp} Kreuzkümmel Samen (optional)",
+        "{2 tsp} Bockshornkleeblätter oder frischer Koriander grob gehackt",
+        "{2 tsp} Salz"
+      ]
+    },
+    {
+      "title": "Minze-Koriander-Soße",
+      "items": [
+        "{40 g} Minze",
+        "{60 g} Koriandergrün",
+        "{1-2} Knoblauchzehen – geputzt",
+        "{1} kleines Stück Ingwer",
+        "{2 tbsp} Zitronensaft",
+        "{3-4} grüne Chilischoten - Kerne entfernen, wenn es nicht zu scharf sein soll",
+        "Salz",
+        "{3-4 tbsp} Joghurt",
+        "{1 tsp} Zucker",
+        "Wasser"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Zwiebeln würzen",
+      "text": [
+        "Die in Scheiben geschnittenen Zwiebeln {+4} mit {1 tsp} Salz, Currypulver {+2 tsp}, Chilipulver {+1 tsp}, Kreuzkümmel {+2 tsp} und Bockshornklee/Koriander {+2 tsp} in eine Schüssel geben, gut durchmischen und 10 Minuten beiseitestellen."
+      ]
+    },
+    {
+      "title": "Mehle mischen",
+      "text": [
+        "In der Zwischenzeit Kichererbsen Mehl {+250 g}, Reismehl {+50 g} und Salz mit einem Schneebesen vermischen, sodass alle Mehlklumpen gelöst sind."
+      ]
+    },
+    {
+      "title": "Teig zubereiten",
+      "text": [
+        "Die Zwiebeln werden sehr feucht wirken, da sie wegen des Salzes Wasser ausscheiden. Mehlmischung nach und nach zugeben, {1 tbsp} Öl zufügen und mit den Händen gut vermengen, bis der Teig feucht und cremig am Gemüse haftet. Wenn nötig, etwas Wasser hinzufügen. 20 Minuten ruhen lassen."
+      ]
+    },
+    {
+      "title": "Frittieren",
+      "text": [
+        "Öl in einem Wok/Pfanne bei mittlerer Hitze erhitzen. Ein Holzstäbchen oder einen Löffel hineinhalten, wenn kleine Bläschen aufsteigen, ist es heiß genug. Die Teigmischung portionsweise mit zwei Gabeln im heißen Fett in kleine flache Nester legen und goldbraun backen - dabei vorsichtig wenden."
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": [
+        "Auf Küchenpapier abtropfen lassen und heiß mit Ketchup, Chutney oder Minze Soße servieren."
+      ]
+    },
+    {
+      "title": "Koriandergrün vorbereiten",
+      "text": [
+        "Koriandergrün {+60 g}, noch im Bund, vom unteren Drittel der Stiele abschneiden, Gummiband rausnehmen und in einer Schüssel mit Wasser waschen. Grob hacken."
+      ]
+    },
+    {
+      "title": "Minze vorbereiten",
+      "text": [
+        "Minze {+40 g} waschen und die Blätter vom Stiel befreien. Stiel wegschmeißen und Minze grob hacken."
+      ]
+    },
+    {
+      "title": "Soße mixen",
+      "text": [
+        "Alle Zutaten bis auf den Joghurt im Mixer sehr fein verarbeiten; bei Bedarf ein bisschen Wasser zufügen. Danach Joghurt {+3-4 tbsp} unterrühren. Nur noch 2–3-mal kurz pulsieren (sonst wird der Joghurt zu flüssig)."
+      ]
+    }
+  ],
+  "notes": [
+    "Variation mit allen Gemüsen, die man in Stifte schneiden kann (Karotten, Süßkartoffel etc.), sind möglich.",
+    "Variation: Mit Broccoli, Blumenkohl, Kartoffelscheiben oder anderen Gemüsesorten",
+    "{200 g} Kichererbsen-Mehl, {50 g} Reismehl, Salz, {1 tbsp} Öl und die oberen Gewürze mit einem Schneebesen zusammenrühren, sodass alle Mehlklumpen gelöst sind. So viel Wasser langsam zufügen, bis ein dickflüssiger Brei entsteht. 20 Minuten ruhen lassen. Das in dünne Scheiben/kleine Stückchen geschnittene Gemüse stückchenweise in den Teig tauchen und ausbacken. Mit Minze und Koriandersoße servieren."
+  ]
+}
