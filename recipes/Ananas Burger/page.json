@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Vorbereitungszeit: ca. 10 Minuten",
+    "Grillzeit: ca. 6 Minuten"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{4} Burgerbrötchen",
+        "{4} Burgerpatties",
+        "{4} Salatblätter",
+        "{4} Scheiben Käse",
+        "{8} Scheiben Bacon",
+        "{4} Scheiben Ananas",
+        "Etwas BBQ Sauce"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Grillen",
+      "text": [
+        "Die Burger-Patties {+4} bei direkter Hitze von jeder Seite zwei Minuten grillen und anschließend noch etwas ruhen lassen. Dabei den Käse {+4} schon auf die Patties legen, damit dieser leicht schmelzen kann. Den Bacon {+8} ebenfalls schön kross werden lassen. Die Ananasscheiben {+4} zwei Minuten grillen."
+      ]
+    },
+    {
+      "title": "Burger belegen",
+      "text": [
+        "Die Brötchenhälften mit BBQ-Sauce bestreichen. Mit Salatblatt, Burgerpatty und Ananas belegen. Den krossen Bacon obenauf drapieren. Die andere Brötchenhälfte obenauf und fertig ist unser Hawaii-Burger. Genussvolles Reinbeißen!"
+      ]
+    }
+  ]
+}
