@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Hugh Fearnley-Whittingstall"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{1 kg} Süßkartoffeln",
+        "{2 tbsp} Sonnenblumenöl",
+        "{1} rote Chili",
+        "{3} Knoblauchzehen",
+        "{250 ml} Sahne",
+        "{150 g} ungesüßte Erdnussbutter mit Stückchen",
+        "{1} Limette",
+        "Salz, Pfeffer",
+        "Öl zum Einfetten",
+        "Blattsalat (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Vorbereiten",
+      "text": [
+        "Ofen auf {=190 °C} vorheizen und eine große Gratinform einölen. Knoblauch {+3} und Chili {+1} fein hacken. Süßkartoffeln {+1 kg} schälen und in Scheiben schneiden. Alles in einer großen Schüssel mit {1 tbsp} Öl, der Sahne {+250 ml} sowie etwas Salz und Pfeffer wenden."
+      ]
+    },
+    {
+      "title": "Erste Schicht",
+      "text": [
+        "Die Hälfte der Süßkartoffelscheiben gleichmäßig in die Gratinform schichten. Sie sollten möglichst flach liegen."
+      ]
+    },
+    {
+      "title": "Erdnussmischung und zweite Schicht",
+      "text": [
+        "Erdnussbutter {+150 g} mit {1 tbsp} Öl sowie Saft und Schale der Limette {+1} mischen. Diese Mischung in Tupfen auf die Süßkartoffeln in der Form setzen. Gleichmäßig mit den restlichen Süßkartoffelscheiben abdecken. Mit dem eventuell in der Schüssel verbliebenen Rest der Sahnemischung beträufeln."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Form mit Folie abdecken und im Ofen 20 Minuten backen, dann die Folie entfernen und weitere 30 Minuten backen, bis die Süßkartoffeln ganz weich sind und die Oberfläche knusprig braun ist. Damit sie noch knuspriger wird, einige Minuten unter den Backofengrill schieben, dabei aber nicht aus den Augen lassen. Heiß servieren."
+      ]
+    }
+  ],
+  "notes": [
+    "Dazu passt ein knackiger Blattsalat als Kontrast zu dem süßen, gehaltvollen Gratin."
+  ]
+}
