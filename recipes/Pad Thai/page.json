@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit: ca. 10 Minuten",
+    "Ruhezeit: ca. 30 Minuten",
+    "Koch-/Backzeit: ca. 15 Minuten",
+    "Gesamtzeit: ca. 55 Minuten",
+    "Schwierigkeitsgrad: normal",
+    "Rezept von: Chefkoch_Moe"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{6} Garnele(n)",
+        "{100 g} Tofu",
+        "{2} Ei(er)",
+        "{1} Zwiebel(n), rote",
+        "{1} Frühlingszwiebel(n)",
+        "{1} Knoblauchzehe(n)",
+        "{60 g} Sojasprossen, frische",
+        "{1} Limette(n)",
+        "{150 g} Reisnudeln, breite",
+        "{30 g} Erdnüsse, gehackt",
+        "{2 tbsp} Tamarindensauce",
+        "{1 tbsp} Ketchup",
+        "{1 tbsp} Chiliflocken",
+        "{1 tbsp} Pflanzenfett, neutrales",
+        "Wasser"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Nudeln einweichen",
+      "text": [
+        "Die Nudeln {+150 g} in kaltem Wasser für ca. 30 Minuten einweichen."
+      ]
+    },
+    {
+      "title": "Anbraten",
+      "text": [
+        "Den Tofu {+100 g} in fingerdicke Würfel, die Zwiebel {+1} in feine Streifen schneiden und zusammen mit den Garnelen {+6} und dem gehackten Knoblauch {+1} scharf in einer Pfanne anbraten."
+      ]
+    },
+    {
+      "title": "Nudeln und Eier dazugeben",
+      "text": [
+        "Die eingeweichten Nudeln, die Tamarindensauce {+2 tbsp} und den Ketchup {+1 tbsp} dazugeben und kurz mit durchbraten. Die Eier {+2} dazugeben und in den heißen Nudeln stocken lassen."
+      ]
+    },
+    {
+      "title": "Anrichten",
+      "text": [
+        "Sojasprossen {+60 g}, gehackte Erdnüsse {+30 g}, in feine Ringe geschnittene Frühlingszwiebeln {+1} und den Limettensaft unterheben und anrichten."
+      ]
+    }
+  ]
+}
