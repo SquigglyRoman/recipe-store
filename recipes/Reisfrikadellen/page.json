@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit ca. 30 Minuten",
+    "Ruhezeit ca. 15 Minuten",
+    "Koch-/Backzeit ca. 30 Minuten",
+    "Gesamtzeit ca. 1 Stunde 15 Minuten",
+    "Rezept von: matze1660"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{1 l} Gemüsebrühe",
+        "{150 g} Reis",
+        "{150 g} Emmentaler",
+        "{2} Möhre(n)",
+        "{2} m.-große Zwiebel(n)",
+        "{2} Ei(er)",
+        "Salz und Pfeffer",
+        "{3 tbsp} Kräuter, gemischte, TK",
+        "n. B. Semmelbrösel",
+        "n. B. Butterschmalz"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Reis kochen",
+      "text": [
+        "Die Brühe {+1 l} aufkochen lassen. Den Reis {+150 g} hineingeben und 15 Min. kochen lassen. Er sollte noch etwas \"al dente\" sein. Den Reis abgießen und abkühlen lassen."
+      ]
+    },
+    {
+      "title": "Käse und Gemüse vorbereiten",
+      "text": [
+        "Den Käse {+150 g} raspeln. Die Möhren {+2} putzen und raspeln. Die Zwiebeln {+2} fein würfeln."
+      ]
+    },
+    {
+      "title": "Masse zubereiten und formen",
+      "text": [
+        "Reis, Käse, Möhren, Zwiebeln und Eier {+2} miteinander verrühren. Pfeffer (ruhig reichlich), Salz und Kräuter {+3 tbsp} einrühren. Semmelbrösel einrühren, bis die Masse etwas Konsistenz hat. Alles ca. 15 Min. quellen lassen. Prüfen, ob die Masse unter Druck in den Händen zu einer Frikadelle geformt werden kann. Wenn ja, anschließend die Frikadellen noch leicht in Semmelbröseln wälzen."
+      ]
+    },
+    {
+      "title": "Frikadellen braten",
+      "text": [
+        "In reichlich Butterschmalz bei geringer Hitze die Frikadellen vorsichtig von beiden Seiten goldbraun braten. Nach dem Braten auf Küchenkrepp das Fett abtropfen lassen."
+      ]
+    }
+  ],
+  "notes": [
+    "Man kann natürlich auch einen Rest vom Vortag nehmen. Dann aber später mit dem Salz nicht sparen. Der Reis sollte schon schön würzig sein.",
+    "Ob man Käse und Möhren fein oder grob raspelt, bleibt dem eigenen Gusto überlassen."
+  ]
+}
