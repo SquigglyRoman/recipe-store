@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 8,
+    "unit": "Stück"
+  },
+  "meta": [
+    "Vorbereitung: 45 Min.",
+    "Zubereitung: 15 Min.",
+    "Ruhezeit: 1 Std. 30 Min.",
+    "Gesamtzeit: 2 Std. 30 Min."
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{150 g} Mehl - Type 550",
+        "{50 g} Mehl - Type 405",
+        "{3 g} Salz",
+        "{15 g} Zucker",
+        "{3 g} Trockenhefe",
+        "{125 ml} Milch",
+        "{10 g} Ungesalzene Butter",
+        "{160 g} Japanisches Curry vom Vorabend",
+        "{1} Ei",
+        "{40 g} Panko Paniermehl",
+        "{1 l} Öl zum Frittieren",
+        "Mehl zum Bemehlen",
+        "Petersilie (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig anrühren",
+      "text": [
+        "Sammle alle Zutaten und messe sie ab.",
+        "Vermische mit einem Schneebesen die beiden Mehle (Typ 550 - {150 g} und Typ 405 - {50 g}), das Salz ({3 g}) und den Zucker ({15 g}) in eine große Schüssel.",
+        "Erhitze die Milch ({125 ml}) in der Mikrowelle oder Topf auf {=35-40 °C}, das brauchen wir zur Aktivierung der Hefe.",
+        "Schütte die warme Milch und die Hefe {+3 g} in die Schüssel.",
+        "Verrühre den Teig mit dem Teigschaber.",
+        "Solange bis die Masse gut gebunden wirkt."
+      ]
+    },
+    {
+      "title": "Teig kneten",
+      "text": [
+        "Dann knete den Teig mit bemehlten Händen für 1-2 Minuten.",
+        "Forme einen groben Ball.",
+        "Drücke eine Kuhle in den Teig, schneide die Butter ({10 g}) in kleine Stücke und lege sie hinein.",
+        "Ziehe den Teig über die Butter.",
+        "Knete den Teig, der jetzt leicht ölig und glitschig wirkt. Nicht noch mehr Mehl darüber geben, sondern auch nur für 1-2 Minuten kneten bis die Butter eingearbeitet ist.",
+        "Danach auf einer bemehlten Arbeitsfläche für insgesamt 5 Minuten kneten (siehe nächster Schritt). Nicht überkneten, sonst geht der Teig nicht auf!",
+        "Beim Kneten ziehe dabei den Teig immer wieder auseinander, um die Elastizität des Teiges zu erhöhen.",
+        "Schlage den Teig auf die Arbeitsfläche und ziehe ihn so noch einmal zu dir hin und auseinander."
+      ]
+    },
+    {
+      "title": "Erste Gare",
+      "text": [
+        "Sobald der Teig eine glatte Oberfläche bekommen hat, lege ihn in eine Schüssel, decke ihn mit Klarsichtfolie ab und stelle ihn für ~60 Minuten in den Backofen bei {=35-38 °C}.",
+        "Sobald der Teig die doppelte Größe erreicht hat, hol ihn aus dem Ofen heraus. Nicht zu groß werden lassen, sonst geht der Teig beim zweiten Mal nicht auf!",
+        "Bemehle einen Finger und steche in die Mitte des Teiges. Wenn das Loch stehen bleibt, ist der Teig fertig gegangen."
+      ]
+    },
+    {
+      "title": "Teig teilen und ruhen lassen",
+      "text": [
+        "Messe das Gewicht des Teiges ({350-400 g}) ab und merke dir es. Wir müssen es nachher durch acht teilen.",
+        "Teile den Teig in zwei Stücke.",
+        "Jedes Stück in vier weitere Teile.",
+        "Messe jedes Teil ab, bis alle Acht das gleiche Gewicht besitzen.",
+        "Forme aus jedem Stück eine grobe Kugel. Nicht kneten!",
+        "Lege die Kugeln auf ein mit Backpapier ausgelegtes Backblech und decke sie mit Klarsichtfolie ab. Lass diese für 15 Minuten bei Raum-Temperatur ruhen."
+      ]
+    },
+    {
+      "title": "Scheiben ausrollen",
+      "text": [
+        "Drücke eine Kugel mit wenig Kraft auf die Arbeitsfläche.",
+        "Rolle die Scheibe auf {=9 cm} Durchmesser ohne viel Druck aus.",
+        "Lege sie auf ein mit Backpapier belegtes Blech und decke es mit Klarsichtfolie ab. Lass den Teig weitere 10 Minuten bei Zimmer-Temperatur ruhen.",
+        "Dünne die Ränder jeder Scheibe auf {=10 cm} Durchmesser aus. Damit die Ränder dünner und die Mitte dicker werden."
+      ]
+    },
+    {
+      "title": "Füllen und verschließen",
+      "text": [
+        "Lege mit einem Esslöffel 1 EL Curry in die Mitte des Teiges.",
+        "Falte zwei Seiten über das Curry. Das Curry nicht anfassen, sonst schließt sich der Teig nicht!!!",
+        "Drücke die Ränder gut zusammen.",
+        "Falte die Ränder wie eine Brottüte über, damit das Curry Pan beim Frittieren nicht aufgeht."
+      ]
+    },
+    {
+      "title": "Zweite Gare",
+      "text": [
+        "Lege jedes Curry Pan mit der Naht nach unten unter ein feuchtes Tuch auf ein Backblech.",
+        "Decke es mit Klarsichtfolie ab und lass den Teig für weitere 60 Minuten bei {=35-38 °C} gehen bis die 1.5 fache Größe erreicht wurde."
+      ]
+    },
+    {
+      "title": "Panieren und frittieren",
+      "text": [
+        "Lege ein Gitter und den Topf mit dem Öl {+1 l} bereit und erhitze es auf {=170 °C}.",
+        "Schütte das Panko {+40 g} in ein kleines Blech oder Teller und verrühre das Ei {+1} in einer Schüssel.",
+        "Sobald das Curry Pan aufgegangen ist, bestreiche es mit der Eimasse.",
+        "Rolle es im Panko.",
+        "Lege es mit der Naht nach unten in das heiße Fett und drehe es nach 5 Sekunden um. So verschließen sich die Ränder besser.",
+        "Frittiere die Curry Pan für insgesamt 2-3 Minuten.",
+        "Sobald eine Seite braun ist (meist nach einer Minute), dreh das Curry Pan.",
+        "Wenn beide Seiten braun sind, auf das Gitter legen und das nächste Curry Pan frittieren."
+      ]
+    },
+    {
+      "title": "Servieren",
+      "text": [
+        "Warm oder Kalt genießen. Mit Petersilie überstreuen. Fertig! Guten Appetit (Itadakimasu)!"
+      ]
+    }
+  ]
+}
