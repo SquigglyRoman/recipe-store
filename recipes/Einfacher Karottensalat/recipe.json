@@ -11,7 +11,9 @@
     "dinner"
   ],
   "carbs": [],
-  "kitchens": [],
+  "kitchens": [
+    "Russisch"
+  ],
   "pdf": "Karottensalat.pdf",
   "image": "thumbnail.webp"
 }

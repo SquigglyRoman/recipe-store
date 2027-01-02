@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "language": "de",
+  "ingredients": [
+    {
+      "items": [
+        "{2-3} große Karotten",
+        "{3-5} Zwiebeln",
+        "Salz",
+        "Öl",
+        "Mayonnaise (ggf.)",
+        "Chili (ggf.)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Salat zubereiten",
+      "text": [
+        "Karotten feinreiben. Zwiebeln feinwürfeln und in reichlich Öl anbraten, bis die Enden braun und blasig sind. Zwiebeln salzen. Zwiebeln und heißes Öl über Karotten gießen. Ggf. mit Mayonnaise und Chili abschmecken."
+      ]
+    }
+  ]
+}
