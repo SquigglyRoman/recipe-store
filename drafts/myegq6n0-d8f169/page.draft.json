@@ -1,0 +1,151 @@
+{
+  "name": "Linsen Bolognese",
+  "tags": [
+    "Nudeln",
+    "Linsen",
+    "Tomaten"
+  ],
+  "categories": [
+    "lunch",
+    "dinner"
+  ],
+  "carbs": [
+    "Nudeln"
+  ],
+  "kitchens": [
+    "Italienisch"
+  ],
+  "page": {
+    "version": 1,
+    "language": "en",
+    "yield": {
+      "amount": 6,
+      "unit": "servings"
+    },
+    "meta": [
+      "Prep Time: 10 mins",
+      "Cook Time: 45 mins",
+      "Total Time: 55 mins",
+      "Calories: 434kcal",
+      "Author: Nisha Vora"
+    ],
+    "ingredients": [
+      {
+        "items": [
+          "{1 1/2 tbsp} olive oil",
+          "{1} large onion, diced",
+          "{4} garlic cloves, minced",
+          "{1 tsp} dried oregano",
+          "{1 tsp} dried thyme (or use more oregano)",
+          "{1 1/2 tsp} kosher salt, plus more to taste",
+          "Freshly ground black pepper to taste",
+          "{1} ({=150 g}) tube of tomato paste (see note 1)",
+          "{120 ml} dry red wine (optional, see note 2)",
+          "{720 ml} vegetable broth",
+          "{185 g} red lentils, soaked (see step #1)",
+          "{32 g} walnuts (or pecans), crushed finely",
+          "{1} ({=410 g}) can of crushed tomatoes or whole peeled tomatoes, crushed by hand (see note 3)",
+          "{340-454 g} long, wide pasta (such as tagliatelle, pappardelle, or fettuccine; or tube pasta such as rigatoni or penne rigate; or gnocchi) (see note 4)",
+          "{1 tbsp} high-quality balsamic vinegar (see note 5)",
+          "Flat-leaf Italian parsley or fresh basil, chopped or slivered (optional)",
+          "Water",
+          "Sugar (optional, instead of balsamic vinegar)"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Soak lentils and prep",
+        "text": [
+          "Soak the {1 cup} of lentils in water for 30 minutes, or up to 60 minutes. Meanwhile, prep all the other ingredients (i.e., chop the onions and garlic, chop the walnuts, etc.)"
+        ]
+      },
+      {
+        "title": "Cook the onions",
+        "text": [
+          "Heat a {=12 in} deep sauté pan or Dutch oven on medium-high heat. Add the olive oil {+1 1/2 tbsp}, and once it’s shimmering, add the onions {+1} and season with a pinch of salt. Stir occasionally and cook the onions until a light brown fond starts to form on the surface of the pan, about 5 minutes. Add a few spoons of water to deglaze the pan, and stir. Continue cooking the onions, adding more water every few minutes and stirring frequently to prevent burning, until the onions are softened and golden brown, 9-10 minutes."
+        ]
+      },
+      {
+        "title": "Add garlic and spices",
+        "text": [
+          "Add the garlic {+4}, thyme {+1 tsp}, oregano {+1 tsp}, {1 1/2 tsp} kosher salt, and pepper to taste. Stir frequently and cook for 60-90 seconds."
+        ]
+      },
+      {
+        "title": "Caramelize tomato paste",
+        "text": [
+          "Stir in the tomato paste {+150 g} and cook for 2-3 minutes to caramelize, stirring very frequently, until it’s darker red in color."
+        ]
+      },
+      {
+        "title": "Deglaze with wine",
+        "text": [
+          "Optional: If using the red wine {+120 ml}, pour the wine into the pan and deglaze, scraping up any browned bits. Cook for 1-2 minutes, until the smell of alcohol has burned off and the mixture is jammy."
+        ]
+      },
+      {
+        "title": "Add broth, lentils and walnuts",
+        "text": [
+          "Pour in the broth {+720 ml} to deglaze the pan, stirring any browned bits on the bottom of the pot and stirring the broth into the tomato paste to combine. Add the lentils {+185 g} and walnuts {+32 g}, and stir to incorporate. Heat until the mixture comes to a boil, then reduce the heat to medium-low to maintain a rapid simmer for 20 minutes, stirring occasionally."
+        ]
+      },
+      {
+        "title": "Simmer with tomatoes",
+        "text": [
+          "Add the crushed tomatoes {+410 g} and simmer for another 15-20 minutes, or until the lentils are tender but still al dente, stirring occasionally to prevent burning and sticking.",
+          "If using crushed tomatoes, you may need to add a little water or lower the heat as needed to prevent burning.",
+          "I prefer to cook for 20 minutes for a more developed flavor."
+        ]
+      },
+      {
+        "title": "Cook the pasta",
+        "text": [
+          "Meanwhile, bring a large pot of water to a boil and salt generously. Add the pasta {+340-454 g} and cook until just al dente. Reserve a ladle or so of pasta water (may not need it). Drain the pasta but do not rinse it."
+        ]
+      },
+      {
+        "title": "Season the bolognese",
+        "text": [
+          "Taste the bolognese for seasonings, adding more salt and pepper to taste. Finish with the balsamic vinegar {+1 tbsp} (or sugar, see note 5), and stir to combine."
+        ]
+      },
+      {
+        "title": "Toss and serve",
+        "text": [
+          "Add the hot cooked pasta to the bolognese and toss until well coated in the sauce, adding a bit of pasta water as needed to ensure the sauce coats the noodles. Garnish with chopped parsley or basil, if using.",
+          "Note: If you're not serving all of the bolognese at this time, transfer the amount of bolognese sauce you'd like to eat to the pasta pot. Add the hot cooked pasta, turn the heat to medium, and toss to coat. Store the leftover bolognese sauce separately in the fridge."
+        ]
+      }
+    ]
+  },
+  "flags": [
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Soak the {1 cup} of lentils in water for 30 minutes, or up to 60 minutes. Meanwhile, prep all the other ingredients (i.e., chop the onions and garlic, chop the walnuts, etc.)"
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Heat a {=12 in} deep sauté pan or Dutch oven on medium-high heat. Add the olive oil {+1 1/2 tbsp}, and once it’s shimmering, add the onions {+1} and season with a pinch of salt. Stir occasionally and cook the onions until a light brown fond starts to form on the surface of the pan, about 5 minutes. Add a few spoons of water to deglaze the pan, and stir. Continue cooking the onions, adding more water every few minutes and stirring frequently to prevent burning, until the onions are softened and golden brown, 9-10 minutes."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Add the garlic {+4}, thyme {+1 tsp}, oregano {+1 tsp}, {1 1/2 tsp} kosher salt, and pepper to taste. Stir frequently and cook for 60-90 seconds."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Stir in the tomato paste {+150 g} and cook for 2-3 minutes to caramelize, stirring very frequently, until it’s darker red in color."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Optional: If using the red wine {+120 ml}, pour the wine into the pan and deglaze, scraping up any browned bits. Cook for 1-2 minutes, until the smell of alcohol has burned off and the mixture is jammy."
+    },
+    {
+      "message": "This step differs from the text of the source.",
+      "quote": "Pour in the broth {+720 ml} to deglaze the pan, stirring any browned bits on the bottom of the pot and stirring the broth into the tomato paste to combine. Add the lentils {+185 g} and walnuts {+32 g}, and stir to incorporate. Heat until the mixture comes to a boil, then reduce the heat to medium-low to maintain a rapid simmer for 20 minutes, stirring occasionally."
+    }
+  ],
+  "images": [
+    "image-1.webp"
+  ]
+}
