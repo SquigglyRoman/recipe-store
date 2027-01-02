@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 4,
+    "unit": "servings"
+  },
+  "meta": [
+    "Prep Time: 10 Minutes",
+    "Cook Time: 30 Minutes",
+    "Total Time: 40 minutes",
+    "Author: Caitlin Shoemaker"
+  ],
+  "ingredients": [
+    {
+      "title": "For the Tofu",
+      "items": [
+        "{2} {=14 oz} blocks extra firm tofu, pressed",
+        "{2 tbsp} avocado oil",
+        "{2 tbsp} low sodium tamari or soy sauce",
+        "{6 tbsp} cornstarch"
+      ]
+    },
+    {
+      "title": "For the Orange Sauce",
+      "items": [
+        "{4 tsp} toasted sesame oil",
+        "{=1 in} knob of ginger, peeled and grated",
+        "{6} cloves garlic, finely minced or grated",
+        "{1/2 tsp} red chili flakes (optional)",
+        "{2 cup} freshly squeezed orange juice, strained",
+        "{2/3 cup} loosely packed brown sugar",
+        "{1/2 cup} reduced-sodium tamari",
+        "{6 tbsp} vinegar",
+        "{2 tsp} orange zest (about {2} small oranges)",
+        "{2 tbsp} cornstarch",
+        "{4 tbsp} cold water"
+      ]
+    },
+    {
+      "title": "For Serving (optional)",
+      "items": [
+        "Cooked rice or noodles",
+        "Steamed or stir-fried vegetables",
+        "Green onions, thinly sliced",
+        "Sesame seeds, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prep",
+      "text": [
+        "Preheat the oven to {=425 °F} and line a baking sheet with a silicone mat or parchment paper. Tear the tofu into bite-sized chunks for a more chicken-like texture, or cut into small cubes."
+      ]
+    },
+    {
+      "title": "Tofu",
+      "text": [
+        "Add the tofu to a medium bowl and add in the oil {+2 tbsp} and tamari {+2 tbsp}. Toss with a spatula until evenly coated, then sprinkle the cornstarch {+6 tbsp} on top and toss again. Transfer to a baking sheet and spread out the tofu pieces so they aren’t touching. Bake on the top rack of the oven for 30 minutes, flipping the tofu halfway through."
+      ]
+    },
+    {
+      "title": "Sauce",
+      "text": [
+        "Once the tofu has gone into the oven, begin prepping the sauce. Warm the sesame oil {+4 tsp} in a medium pan over medium heat. Once warm, add the garlic {+6}, ginger, and optional red chili flakes {+1/2 tsp}. Sauté for 60 seconds, then add in the orange juice {+2 cup}, brown sugar {+2/3 cup}, tamari {+1/2 cup}, vinegar {+6 tbsp}, and orange zest {+2 tsp}. Bring to a simmer over medium heat and cook for 3 to 5 minutes. Mix the cornstarch {+2 tbsp} with the water {+4 tbsp} until dissolved, then add the slurry to the sauce and simmer for another 3 to 5 minutes, or until the sauce has thickened and can coat the back of a spoon."
+      ]
+    },
+    {
+      "title": "Serve",
+      "text": [
+        "Remove the tofu from the oven and add it to the pan, coating all sides of the tofu in the glossy orange sauce. Serve warm, over rice or as desired. Leftovers will keep in the fridge for up to 5 days."
+      ]
+    }
+  ],
+  "notes": [
+    "Orange Sauce: reduce by half if you don’t want extra for drizzling."
+  ]
+}
