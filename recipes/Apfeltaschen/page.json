@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 6,
+    "unit": "servings"
+  },
+  "meta": [
+    "Arbeitszeit ca. 30 Minuten",
+    "Koch-/Backzeit ca. 20 Minuten",
+    "Gesamtzeit ca. 50 Minuten",
+    "Schwierigkeitsgrad normal",
+    "Rezept von: La_Cuisine_1990"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{12} Blätter Blätterteig, TK",
+        "{8} Äpfel",
+        "{150 ml} Wasser",
+        "{100 g} Zucker, brauner",
+        "{1 tsp} Zimtpulver",
+        "{1/2 tsp} Muskat",
+        "{2} Pck. Vanillezucker, Bourbon-",
+        "{1/2} Pck. Mandelstifte, oder Rosinen, kann aber auch weggelassen werden",
+        "{2 tbsp} Speisestärke",
+        "{1} Prise(n) Salz",
+        "Vanillesauce (optional)"
+      ]
+    },
+    {
+      "title": "Für die Glasur",
+      "items": [
+        "{150 g} Puderzucker",
+        "Wasser, n. B.",
+        "Pflanzenöl, zum Frittieren, evtl."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blätterteig auftauen und Ofen vorheizen",
+      "text": [
+        "Den TK-Blätterteig auspacken und auf Backpapier ca. 15 Minuten auftauen lassen. Den Backofen vorheizen ({=200 °C} Umluft)."
+      ]
+    },
+    {
+      "title": "Apfelkompott kochen",
+      "text": [
+        "In der Zwischenzeit die Äpfel {+8} schälen, entkernen und in kleine Würfel schneiden. Diese in einen Topf geben und {150 ml} Wasser, {100 g} braunen Zucker, {1 tsp} Zimt, {1/2 tsp} Muskat, {2} Pck. Bourbon-Vanillezucker und die Prise Salz zum Kochen bringen und auf kleiner Flamme gute 15 Minuten kochen. Nach der Kochzeit die Flüssigkeit mit einer Kelle entnehmen und in einer Schüssel mit einem Schneebesen mit den {2 tbsp} Speisestärke glatt rühren und wieder zurück in den Topf gießen. Kurz aufkochen lassen und den Topf vom Herd nehmen."
+      ]
+    },
+    {
+      "title": "Taschen füllen",
+      "text": [
+        "Die nun aufgetauten Blätterteigplatten einzeln auf ein Brett legen und mit 1-2 EL vom Apfelkompott belegen und vorsichtig den Teig umklappen und die Ränder gut festdrücken. Im Anschluss daran kann man den Rand noch mit einer Gabel weiter festdrücken - das gibt zudem ein schönes Muster. Wenn man die Teigblätter nicht umklappen möchte, kann man auch 3-4 EL von dem Apfelkompott auf die Teigfläche geben und diese dann mit einer weiteren Teigplatte zudecken und ebenfalls die Ränder gut andrücken."
+      ]
+    },
+    {
+      "title": "Backen und glasieren",
+      "text": [
+        "Nun werden die gefüllten Teigtaschen auf ein mit Backpapier ausgelegtes Blech gesetzt (ca. 6 pro Blech) und etwa 20 Minuten ausgebacken. Die Taschen werden schön aufgehen und fluffig. Nach dem Auskühlen aus Puderzucker {+150 g} und Wasser einen Zuckerguss herstellen und mit einem Pinsel vorsichtig auf die Apfeltaschen streichen."
+      ]
+    }
+  ],
+  "notes": [
+    "Dazu passt Vanillesauce. Das ggf. übrig gebliebene Apfelkompott schmeckt auch hervorragend auf einem Frischkäsebrötchen!",
+    "Man kann die Taschen auch (ohne Pfanne) frittieren. Dazu Pflanzenöl in eine hohe Pfanne geben und heiß werden lassen. Die Apfeltaschen einzeln hineingeben und von jeder Seite ca. 2-3 Minuten goldgelb frittieren. Anschließend auf Küchenpapier legen, damit das Öl abtropfen kann."
+  ]
+}
