@@ -2,5 +2,6 @@
   "kind": "url",
   "source": "https://www.maangchi.com/recipe/easy-kimchi",
   "created": "2027-01-02T14:05:33.137Z",
-  "status": "reading"
+  "status": "failed",
+  "error": "The site did not let us read it. Print the page to PDF and add that."
 }
