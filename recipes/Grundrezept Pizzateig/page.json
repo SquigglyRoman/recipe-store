@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "language": "de",
+  "yield": {
+    "amount": 3,
+    "max": 4,
+    "unit": "Pizzen"
+  },
+  "meta": [
+    "Arbeitszeit ca. 15 Minuten",
+    "Koch-/Backzeit ca. 30 Minuten",
+    "Gesamtzeit ca. 45 Minuten",
+    "Schwierigkeitsgrad simpel",
+    "Rezept von: bibberle"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{500 g} Mehl",
+        "{4 g} Hefe, frische",
+        "{2 tbsp} Olivenöl",
+        "{300 ml} Wasser, lauwarmes",
+        "{10 g} Salz"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Teig kneten und gehen lassen",
+      "text": [
+        "Alle Zutaten in eine Schüssel geben und mindestens 5 Min. gut durchkneten. Den Teig ca. 30 Min. gehen lassen. Anschließend in {3-4} Portionen teilen, die jeweils zu Kugeln geformt werden."
+      ]
+    },
+    {
+      "title": "Auswellen und belegen",
+      "text": [
+        "Nun kann es losgehen mit dem Auswellen und Belegen."
+      ]
+    },
+    {
+      "title": "Backen",
+      "text": [
+        "Der Teig ist für jegliche Weiterverarbeitung geeignet - ob im Backofen ({=220 °C}, ca. 15 - 20 Min.), auf einem Pizzastein ({=250 °C}, ca. 10 - 15 Min.) oder in einer Elektropfanne (Stufe 3, erste Seite 3 Min., dann wenden, belegen und noch einmal 3 Min. von der anderen Seite). Sofort servieren."
+      ]
+    }
+  ],
+  "notes": [
+    "Der Teig reicht für {3} oder {4} runde Pizzen oder ein Blech."
+  ]
+}
