@@ -135,44 +135,7 @@
       }
     ]
   },
-  "flags": [
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Den Reis {+600 g} vorbereiten und im Reiskocher oder im Topf kochen."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Kartoffeln {+250 g} und Karotten {+100 g} schälen und zusammen mit Zwiebeln {+300 g} in mundgerechte Stücke schneiden."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "In einem Topf mit etwas Öl das Gemüse bei mittlerer Hitze für ca. 5 Minuten unter gelegentlichem Rühren anbraten."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Wasser {+700 ml} in den Topf gießen und aufkochen lassen. Bei schwacher Hitze mit Deckel ca. 15 Minuten köcheln lassen, bis alles durchgegart ist."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Die Curry Würfel {+110 g} zum Topf geben, für ca. 5 Minuten weiter köcheln lassen und umrühren, bis sie komplett aufgelöst sind und eine dickflüssige Konsistenz entsteht. Das Curry ist nun servierbereit."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Für das Katsu nehmen wir das Fleisch und klopfen es, bis es ca. {=1-1.5 cm} dick wird. Dann würzen wir es gut mit Salz und Pfeffer. Das Fleisch wird dann paniert, zunächst mit Mehl, dann im verquirlten Ei, und schließlich mit Panko. Es sollte so gut wie möglich mit Panko bedeckt sein."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Vom Tofublock ca. {=1 cm} dicke Scheiben abschneiden und diese salzen. Mit Küchenpapier oder einem Tuch umwickeln, leicht beschweren und für min. 15 Minuten ruhen lassen. Mehl, Wasser und Salz für die Mehlmischung vermengen. Es sollte eine dickflüssige Konsistenz ergeben, die gut klebt. Die Tofuscheiben gut eintunken und dann gründlich in Panko wälzen."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Jetzt nur noch in einer Pfanne mit Öl bei mittlerer Hitze auf beiden Seiten jeweils 2-3 Minuten frittieren, bis sie goldbraun werden. In kleine Stücke schneiden."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Auf einem Teller heißen Reis, dann das Curry und zum Schluss das Katsu servieren. Optional mit Beni Shoga (japanischer roter eingelegter Ingwer) garnieren. Fertig!"
-    }
-  ],
+  "flags": [],
   "images": [
     "image-1.webp",
     "image-2.webp"

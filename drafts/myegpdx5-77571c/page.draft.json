@@ -99,28 +99,7 @@
       }
     ]
   },
-  "flags": [
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "The night before, soak the dried chickpeas {+200 g} in water. Make sure the water covers the chickpeas by {=2-3 in}, as they'll triple in size."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Drain and rinse the chickpeas and add them to your food processor, along with the onion {+80 g}, parsley {+60 g}, cilantro {+16 g}, pepper {+1}, garlic {+3}, cumin {+1 tsp}, salt {+1 tsp}, cardamom {+1/2 tsp} and black pepper {+1/4 tsp}."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Pulse the food processor several times until the mixture resembles the texture of coarse sand."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Transfer the falafel mixture to a bowl and add the chickpea flour {+2 tbsp} and baking soda {+1/2 tsp}. Stir together, then cover or add a lid and refrigerate the mixture for 30 minutes to one hour."
-    },
-    {
-      "message": "This step differs from the text of the source.",
-      "quote": "Use your hands, an ice cream scoop or falafel scoop to form the falafel into balls or patties. If you find the mixture is too wet, you can add another tablespoon of chickpea flour. If it's too dry and crumbly, you can add a teaspoon or two of water or lemon juice."
-    }
-  ],
+  "flags": [],
   "images": [
     "image-1.webp"
   ]
