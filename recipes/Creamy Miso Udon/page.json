@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "language": "en",
+  "yield": {
+    "amount": 2,
+    "unit": "servings"
+  },
+  "meta": [
+    "Prep Time: 10 mins",
+    "Cook Time: 15 mins",
+    "Total Time: 25 mins"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "{2} {=200 g}-packets pre-cooked udon noodles, vacuum-packaged or frozen",
+        "water for boiling",
+        "{1 tbsp} extra virgin olive oil, more as needed",
+        "{300 g} mushrooms of choice like baby bella, shimeji, oyster mushrooms, king oyster mushrooms",
+        "{0.5 tbsp} butter",
+        "{2} garlic cloves, minced",
+        "{1/2} shallot, finely diced",
+        "{120 ml} heavy cream, more as needed, feel free to replace with a lighter option",
+        "{120 ml} pasta water, more as needed",
+        "{2 tbsp} miso paste, white or brown",
+        "{25 g} grated parmesan cheese",
+        "salt and pepper to taste",
+        "chopped roasted nori, red pepper flakes as toppings"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the udon",
+      "text": [
+        "First, cook the udon noodles {+400 g} in a pot filled with boiling water according to the package instructions until al dente. Save some pasta water. Then drain immediately and set aside."
+      ]
+    },
+    {
+      "title": "Sear the mushrooms",
+      "text": [
+        "In the meantime, preheat some olive oil {+1 tbsp} in a large pan over medium-high heat. Then add the mushrooms {+300 g} and sear until browned. Don't toss the mushrooms too often to ensure that they brown nicely."
+      ]
+    },
+    {
+      "title": "Sauté the aromatics",
+      "text": [
+        "Lower the heat. Then add the butter {+0.5 tbsp}, garlic {+2}, and shallot {+1/2}. Sauté until fragrant."
+      ]
+    },
+    {
+      "title": "Make the sauce",
+      "text": [
+        "Now add the heavy cream {+120 ml}, pasta water {+120 ml}, miso paste {+2 tbsp}, and parmesan cheese {+25 g}. Stir to dissolve the miso paste. Season with salt and pepper to taste."
+      ]
+    },
+    {
+      "title": "Toss the noodles",
+      "text": [
+        "Next, add the cooked udon noodles to the pan. Toss until combined."
+      ]
+    },
+    {
+      "title": "Garnish and serve",
+      "text": [
+        "Garnish with chopped roasted nori and red pepper flakes. Serve and enjoy!"
+      ]
+    }
+  ]
+}
